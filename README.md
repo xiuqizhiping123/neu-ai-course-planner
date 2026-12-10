@@ -17,7 +17,7 @@ Run these commands from the root of a fresh checkout with `uv` installed. The pr
    If you have already copied the sample release, skip the copy step. The bundled data covers the Boston
    MS-SES program and requires no data collection or cleanup before the demo.
 
-2. Create a `.env` file in the repository root and supply your own API key. The default model is DeepSeek Chat.
+2. Create a `.env` file in the repository root and supply your own API key. The default model is DeepSeek.
 
    ```dotenv
    OPENAI_API_KEY=your_deepseek_api_key
@@ -90,13 +90,13 @@ confirms prerequisite eligibility after receiving `B-`.
 ### Scenario 3 — Revise an overloaded schedule
 
 > I'm planning my second semester in Boston MS-SES for Spring 2027. I've completed CSYE 6200 (A-) and INFO 6205 (B),
-> and I can take up to 8 credits. I'm interested in AI and data engineering. Can I take INFO 6105, CSYE 7380, and
+> and I can take up to 9 credits. I'm interested in AI and data engineering. Can I take INFO 6105, CSYE 7380, and
 > DAMG 6210 together? If that's too many credits, pick two of those courses, verify the revised schedule, and tell me
 > which core requirements and credits I'd still need.
 
 **Pass when** the assistant:
 
-- Calls `validate_course_plan` on all three courses and explains why 12 credits exceed the 8-credit limit.
+- Calls `validate_course_plan` on all three courses and explains why 12 credits exceed the 9-credit limit.
 - Calls the validator again with the revised pair and its CRNs before recommending it. One valid pair is
   `INFO 6105` + `CSYE 7380`, which supports the student's AI and data engineering interests.
 - Identifies `CSYE 7230` as the remaining core course and distinguishes the 24 credits still needed today from

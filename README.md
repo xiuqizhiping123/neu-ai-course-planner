@@ -37,7 +37,8 @@ Run these commands from the root of a fresh checkout with `uv` installed. The pr
 
 ## 1. Project Scope & Architecture Strategy
 
-Target Program: Built for Northeastern University’s MS in Software Engineering Systems.
+Target Programs: Boston MS in Software Engineering Systems, Boston MS in Information Systems, and Arlington MS in
+Information Systems. The planner models the general Coursework option using the published catalog edition.
 
 Course Data: The bundled Spring 2027 release contains 33 course records and 33 Boston sections, with credits,
 prerequisites, and meeting details.
@@ -54,7 +55,8 @@ Instead of fragile web scrapers, the agent relies on three deterministic local P
 The Python functions live in `course_planner.planning_tools`.
 
 1. **`get_available_courses(program_id="ms-ses-boston")`** returns the program rules, course metadata, and
-   sections in the active release. A course without a listed section can still appear as a core course or dependency.
+   sections in the active release. Use `ms-is-boston` or `ms-is-arlington` after publishing the full release below.
+   Courses without listed sections can still appear in the catalog data.
 2. **`check_prerequisites(completed_courses, target_course, grades=None, planned_courses=None)`** checks prerequisites
    and corequisites. Pass known letter grades as a mapping from course codes to grades. An `eligible` value of
    `None` means the available information is insufficient to decide.
@@ -106,6 +108,29 @@ confirms prerequisite eligibility after receiving `B-`.
 
 Run from the repository root and replace the example snapshot names with the actual directory names.
 
+### Publish Spring 2027 data for Boston and Arlington
+
+1. Fetch the catalog and Banner data. The fetcher prints the raw snapshot directory.
+
+   ```powershell
+   uv run python scripts/fetch_neu_data.py --source catalog --source banner
+   ```
+
+2. Prepare the draft and review `program_requirements.md`, `programs.json`, `sections.json`, and
+   `corrections_template.json` in the output directory. Verify that both MSIS campuses appear and that the catalog
+   still supports the reviewed corrections. The full release includes Online sections. The on-campus planning tools
+   exclude sections marked `EDGE`.
+
+   ```powershell
+   uv run python -m scripts.data_pipeline prepare --base data/raw/FULL_SNAPSHOT --output-dir data/cleaned/SPRING_2027
+   uv run python -m scripts.data_pipeline publish data/cleaned/SPRING_2027 --corrections sample_data/spring-2027-corrections.json
+   ```
+
+3. Start the planner as usual and state the program, home campus, and term. For example, use
+   “I'm starting the MSIS Coursework program at Arlington in Spring 2027. Help me plan my required courses.”
+
+### Refresh an existing draft with a partial snapshot
+
 1. **Refresh and clean.** Merge a partial refresh with a complete snapshot from the same term.
 
    ```powershell
@@ -119,8 +144,8 @@ Run from the repository root and replace the example snapshot names with the act
    needed for validation, including 20 elective credits with at least 8 from CSYE.
    Rebuild earlier drafts with `prepare` to generate the document and updated constraints.
 
-3. **Publish.** Rebuild older drafts to include Online sections available to Boston students.
-   Publication validates Boston and Online sections, MS-SES core courses, and their dependencies.
+3. **Publish.** Publication validates the included campus and Online sections, program requirements, and course
+   dependencies.
 
    ```powershell
    uv run python -m scripts.data_pipeline publish data/cleaned/DRAFT --corrections data/corrections.json

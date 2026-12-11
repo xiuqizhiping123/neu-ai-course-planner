@@ -14,7 +14,7 @@ COURSE_CODE = r"[A-Z]{2,6} [0-9]{4}[A-Z]?"
 NUMBER = r"[0-9]+(?:\.[0-9]+)?"
 COURSE_TITLE = re.compile(
     rf"({COURSE_CODE})\. (.+?)\.? "
-    rf"\(({NUMBER})(?:\s*[-–]\s*({NUMBER}))? Hours?\)\.?"
+    rf"\(({NUMBER})(?:\s*[-–,]\s*({NUMBER}))? Hours?\)\.?"
 )
 RULE_LABEL = re.compile(
     r"(Prerequisite|Corequisite)(?:\(s\)|s)?:\s*", re.IGNORECASE
@@ -27,6 +27,14 @@ CATALOG_YEAR = re.compile(r"\b([0-9]{4}-[0-9]{4}) Edition\b")
 BANNER_PAGE = re.compile(r"banner/([A-Z]+)-([0-9]+)\.json")
 BANNER_FACULTY = re.compile(r"banner/faculty-([0-9]+)-([0-9]+)\.json")
 PROGRAM_DOCUMENT = "program_requirements.md"
+PROGRAMS = {
+    "ms-ses-boston": ("Boston", "Software Engineering Systems, MS (Boston)"),
+    "ms-is-boston": ("Boston", "Information Systems, MSIS (Boston)"),
+    "ms-is-arlington": ("Arlington", "Information Systems, MSIS (Arlington)"),
+}
+ELECTIVE_SUBJECT = re.compile(
+    rf"([A-Z]{{2,6}})(?: \((?:except ({COURSE_CODE})|({COURSE_CODE}) excluded)\))?"
+)
 WEEKDAYS = (
     "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday",
 )
@@ -159,10 +167,11 @@ def extract_courses(page: CatalogHTML, source: dict[str, Any]) -> list[dict[str,
 
 
 def extract_program(
-    page: CatalogHTML, source: dict[str, Any]
+    page: CatalogHTML, source: dict[str, Any], courses: dict[str, dict[str, Any]],
 ) -> tuple[dict[str, Any], str]:
     groups: dict[str, list[str]] = {}
-    title = "Software Engineering Systems, MS (Boston)"
+    program_id = Path(source["path"]).stem
+    campus, title = PROGRAMS[program_id]
     document = [
         f"# {title}",
         f"{page.year} Academic Catalog",
@@ -171,7 +180,7 @@ def extract_program(
     heading = ""
     for tag, value in page.program:
         if tag in {"h2", "h3", "h4"}:
-            heading = value
+            heading = value.removesuffix(" Course List")
             document.append(f"{'#' * int(tag[1])} {value}")
         elif value != "Code | Title | Hours":
             groups.setdefault(heading, []).append(value)
@@ -189,9 +198,26 @@ def extract_program(
     )
     core = []
     for row in groups[keys[0]]:
-        match = re.fullmatch(rf"({COURSE_CODE})\s*\|\s*(.+)\s*\|\s*({NUMBER})", row)
-        if match:
-            core.append({"course_code": match[1], "credits": float(match[3])})
+        match = re.fullmatch(
+            rf"({COURSE_CODE}(?: and {COURSE_CODE})*)\s*\|\s*.+\s*\|\s*({NUMBER})", row
+        )
+        if match is None:
+            continue
+        codes = match[1].split(" and ")
+        hours = float(match[2])
+        if len(codes) == 1:
+            core.append({"course_code": codes[0], "credits": hours})
+            continue
+        grouped = [courses[code] for code in codes]
+        if (
+            any(course["credits_min"] != course["credits_max"] for course in grouped)
+            or sum(course["credits_min"] for course in grouped) != hours
+        ):
+            raise ValueError(f"Catalog hours do not match grouped core requirement: {row}")
+        core.extend(
+            {"course_code": course["course_code"], "credits": course["credits_min"]}
+            for course in grouped
+        )
     quotas = {}
     for row in groups[keys[1]]:
         quota = re.fullmatch(
@@ -204,31 +230,37 @@ def extract_program(
 
     restricted = groups.get("Restricted Electives", [])
     allowed = groups.get("Other Electives", [])
+    restriction = ELECTIVE_SUBJECT.fullmatch(restricted[1]) if len(restricted) == 2 else None
     if (
         not credits
         or not core
         or quotas.keys() != {"restricted", "other"}
-        or len(restricted) != 2
-        or not restricted[0].startswith("Complete restricted elective requirements")
-        or not re.fullmatch(r"[A-Z]{2,6}", restricted[1])
+        or restriction is None
+        or not restricted[0].startswith(("Complete restricted elective", "Complete courses"))
         or not allowed
-        or not allowed[0].startswith("Complete the remaining")
+        or not allowed[0].startswith(("Complete the remaining", "Complete courses"))
     ):
         raise ValueError(f"Unrecognized program requirements in {source['path']}")
     subjects = []
     exclusions = []
+    included_courses = []
     for row in allowed[1:]:
-        subject = re.fullmatch(
-            rf"([A-Z]{{2,6}})(?: \(({COURSE_CODE}) excluded\))?", row
-        )
-        if subject is None:
+        subject = ELECTIVE_SUBJECT.fullmatch(row)
+        course = re.fullmatch(rf"({COURSE_CODE}) \| .+", row)
+        if subject is not None:
+            subjects.append(subject[1])
+            excluded = subject[2] or subject[3]
+            if excluded:
+                exclusions.append(excluded)
+        elif course is not None:
+            included_courses.append(course[1])
+        else:
             raise ValueError(f"Unrecognized elective subject: {row}")
-        subjects.append(subject[1])
-        if subject[2]:
-            exclusions.append(subject[2])
-    if restricted[1] not in subjects or any(
-        code.startswith(f"{restricted[1]} ") for code in exclusions
-    ):
+    restricted_subject = restriction[1]
+    restricted_exclusion = restriction[2] or restriction[3]
+    if restricted_subject not in subjects or {
+        code for code in exclusions if code.startswith(f"{restricted_subject} ")
+    } != ({restricted_exclusion} if restricted_exclusion else set()):
         raise ValueError("Restricted electives must be a subset of eligible electives")
     required_credits = int(credits[1])
     elective_credits = sum(quotas.values())
@@ -236,8 +268,8 @@ def extract_program(
         raise ValueError("Core and elective credits do not add up")
 
     program = {
-        "program_id": "ms-ses-boston",
-        "campus": "Boston",
+        "program_id": program_id,
+        "campus": campus,
         "catalog_year": page.year,
         "option": "coursework",
         "total_required_credits": required_credits,
@@ -246,13 +278,15 @@ def extract_program(
         "required_courses": core,
         "electives": {
             "minimum_credits": elective_credits,
-            "minimum_credits_by_subject": {restricted[1]: quotas["restricted"]},
+            "minimum_credits_by_subject": {restricted_subject: quotas["restricted"]},
             "subjects": subjects,
             "excluded_courses": exclusions,
         },
         "document": PROGRAM_DOCUMENT,
         "source": {**source, "record": "#programrequirementstextcontainer"},
     }
+    if included_courses:
+        program["electives"]["included_courses"] = included_courses
     return program, "\n\n".join(document) + "\n"
 
 
@@ -308,6 +342,9 @@ def extract_section(row: dict[str, Any], source: dict[str, Any]) -> dict[str, An
         "campus": row.get("campusDescription"),
         "instructors": faculty_names(faculty),
         "instructional_method": row.get("instructionalMethodDescription"),
+        "section_attributes": [
+            attribute["code"] for attribute in row.get("sectionAttributes") or []
+        ],
         "schedule_type": row.get("scheduleTypeDescription"),
         "credits": row.get("creditHours"),
         "credits_min": row.get("creditHourLow"),
@@ -364,7 +401,7 @@ def review_items(
     return review
 
 
-def clean_snapshot(snapshot: Path, campus: str) -> dict[str, Any]:
+def clean_snapshot(snapshot: Path, campus: str | None = None) -> dict[str, Any]:
     manifest = json.loads((snapshot / "manifest.json").read_bytes())
     if manifest.get("complete") is not True:
         raise ValueError("Snapshot is incomplete")
@@ -373,8 +410,12 @@ def clean_snapshot(snapshot: Path, campus: str) -> dict[str, Any]:
     faculty_by_section: dict[tuple[str, str], list[str]] = {}
     crns: set[tuple[str, str]] = set()
     page_counts: dict[str, list[tuple[int, int, int]]] = {}
-    program = None
-    program_document = ""
+    program_pages = []
+    campuses = {campus.casefold()} if campus else {
+        PROGRAMS[Path(entry["path"]).stem][0].casefold()
+        for entry in manifest["files"]
+        if entry["source"] == "catalog" and Path(entry["path"]).stem in PROGRAMS
+    }
     for entry in sorted(manifest["files"], key=lambda item: item["path"]):
         path = entry["path"]
         match = BANNER_PAGE.fullmatch(path)
@@ -388,8 +429,8 @@ def clean_snapshot(snapshot: Path, campus: str) -> dict[str, Any]:
         source = {key: entry[key] for key in ("path", "url", "fetched_at", "sha256")}
         if catalog:
             page = CatalogHTML(content.decode("utf-8"))
-            if path == "catalog/ms-ses-boston.html":
-                program, program_document = extract_program(page, source)
+            if Path(path).stem in PROGRAMS:
+                program_pages.append((page, source))
             else:
                 for course in extract_courses(page, source):
                     code = course["course_code"]
@@ -429,18 +470,34 @@ def clean_snapshot(snapshot: Path, campus: str) -> dict[str, Any]:
                 if identity in crns:
                     raise ValueError(f"Duplicate Banner section: {identity}")
                 crns.add(identity)
-                if (row.get("campusDescription") or "").casefold() in {
-                    campus.casefold(), "online"
-                }:
-                    sections.append(extract_section(row, source))
+                banner_campus = row.get("campusDescription") or ""
+                campus_name = "Arlington" if banner_campus == "Arlington, VA" else banner_campus
+                if campus_name.casefold() in campuses | {"online"}:
+                    section = extract_section(row, source)
+                    section["campus"] = campus_name
+                    sections.append(section)
     validate_pages(page_counts)
-    if not courses or program is None or not sections:
-        raise ValueError(
-            f"Expected course, program and Banner section data for {campus}"
-        )
+    if not courses or not program_pages or not sections:
+        raise ValueError("Expected course, program and Banner section data")
     catalog_years = {course["catalog_year"] for course in courses.values()}
-    if catalog_years != {program["catalog_year"]}:
+    if len(catalog_years | {page.year for page, _ in program_pages}) != 1:
         raise ValueError("Catalog files use inconsistent editions")
+    programs, documents = zip(*(
+        extract_program(page, source, courses) for page, source in program_pages
+    ), strict=True)
+    # Retain named electives without admitting the rest of their subject into the release.
+    subjects = {
+        subject for program in programs for subject in program["electives"]["subjects"]
+    }
+    named = {
+        code for program in programs for code in program["electives"].get("included_courses", [])
+    }
+    named_only_subjects = {code.split()[0] for code in named} - subjects
+    sections = [
+        section for section in sections
+        if section["course_code"].split()[0] not in named_only_subjects
+        or section["course_code"] in named
+    ]
     if len({term for term, _ in crns}) != 1:
         raise ValueError("Banner pages use inconsistent terms")
     for section in sections:
@@ -450,8 +507,8 @@ def clean_snapshot(snapshot: Path, campus: str) -> dict[str, Any]:
     return {
         "courses": [courses[code] for code in sorted(courses)],
         "sections": sections,
-        "programs": [program],
-        PROGRAM_DOCUMENT: program_document,
+        "programs": list(programs),
+        PROGRAM_DOCUMENT: "\n\n".join(document.rstrip() for document in documents) + "\n",
         "review": review_items(courses, sections),
     }
 
@@ -489,7 +546,7 @@ def main() -> None:
     args = parser.parse_args()
     output = args.output_dir or Path("data/cleaned") / args.snapshot.name
     try:
-        datasets = clean_snapshot(args.snapshot, "Boston")
+        datasets = clean_snapshot(args.snapshot)
         write_results(output, datasets)
     except (OSError, ValueError, KeyError, TypeError) as error:
         parser.exit(1, f"Cleaning failed: {error}\n")

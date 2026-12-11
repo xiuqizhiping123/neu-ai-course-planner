@@ -9,6 +9,7 @@ from shutil import copyfile
 from tempfile import TemporaryDirectory
 from typing import Any
 
+from course_planner.catalog_data import is_elective
 from scripts.data_cleaning import (
     BANNER_FACULTY,
     BANNER_PAGE,
@@ -146,6 +147,7 @@ def publication_scope(
     required = {row["course_code"] for row in datasets["sections"]}
     for program in datasets["programs"]:
         required.update(course["course_code"] for course in program["required_courses"])
+        required.update(program["electives"].get("included_courses", []))
     pending = list(required)
     included: set[str] = set()
     used_external: set[str] = set()
@@ -213,7 +215,7 @@ def prepare(snapshots: list[Path], output: Path) -> None:
     with TemporaryDirectory() as temp:
         merged = Path(temp)
         inputs = overlay_snapshots(snapshots, merged)
-        datasets = clean_snapshot(merged, "Boston")
+        datasets = clean_snapshot(merged)
     datasets["inputs"] = inputs
     datasets["corrections_template"] = correction_template(datasets)
     write_results(output, datasets)
@@ -257,8 +259,14 @@ def publish(draft: Path, corrections_path: Path | None, output: Path) -> Path:
             blockers.append(f"{program_id}: core and elective credits do not add up")
     if blockers:
         raise ValueError("Publication blocked:\n  " + "\n  ".join(blockers))
+    # Keep catalog metadata for completed electives even when they do not have a section.
     datasets["courses"] = [
-        row for row in datasets["courses"] if row["course_code"] in included
+        row if row["course_code"] in included else {**row, "catalog_only": True}
+        for row in datasets["courses"]
+        if row["course_code"] in included or any(
+            is_elective(row["course_code"], program["electives"])
+            for program in datasets["programs"]
+        )
     ]
     datasets["external_courses"] = [external[code] for code in sorted(used_external)]
     datasets["publication"] = {

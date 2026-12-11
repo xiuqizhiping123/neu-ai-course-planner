@@ -69,7 +69,8 @@ def test_publish_checks_active_dependencies_and_preserves_prior_release(tmp_path
         "course_code": "CSYE 6200", "prerequisites": pending, "corequisites": none,
     }
     unrelated = {**active, "course_code": "TELE 6350"}
-    write_json(draft / "courses.json", [active, unrelated])
+    unscheduled_elective = {**active, "course_code": "INFO 5200"}
+    write_json(draft / "courses.json", [active, unrelated, unscheduled_elective])
     write_json(draft / "sections.json", [{"course_code": "CSYE 6200"}])
     write_json(draft / "programs.json", [{
         "program_id": "ms-ses-boston",
@@ -101,8 +102,10 @@ def test_publish_checks_active_dependencies_and_preserves_prior_release(tmp_path
     published = publish(draft, corrections, runtime)
     data = load_runtime_data(runtime)
 
-    assert [item["course_code"] for item in data["courses"]] == ["CSYE 6200"]
+    assert [item["course_code"] for item in data["courses"]] == ["CSYE 6200", "INFO 5200"]
     assert data["courses"][0]["prerequisites"]["expression"] == leaf
+    assert data["courses"][1]["prerequisites"] == pending
+    assert data["courses"][1]["catalog_only"] is True
     assert data["external_courses"] == patch["external_courses"]
     assert (published / "program_requirements.md").is_file()
     assert publish(draft, corrections, runtime) == published

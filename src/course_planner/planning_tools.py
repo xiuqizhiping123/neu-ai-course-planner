@@ -1,4 +1,4 @@
-"""Deterministic tools for the published Boston MS-SES Coursework catalog."""
+"""Deterministic tools for published Coursework programs and their sections."""
 
 from collections import Counter, defaultdict
 from datetime import date
@@ -7,7 +7,7 @@ from typing import Any
 from langchain_core.tools import tool
 from pydantic import BaseModel, ConfigDict, Field, StrictFloat, StrictInt
 
-from course_planner.catalog_data import load_runtime_data
+from course_planner.catalog_data import is_elective, load_runtime_data
 
 DEFAULT_PROGRAM = "ms-ses-boston"
 GRADE_RANK = {
@@ -35,7 +35,7 @@ class StudentProfile(BaseModel):
         description="Optional mapping from course code to letter grade (F through A+).",
     )
     max_credits: StrictInt | StrictFloat | None = Field(
-        default=None,
+        default=9,
         ge=0,
         description="Optional maximum credit limit for the term (nonnegative number).",
     )
@@ -100,6 +100,7 @@ def _sections(data: dict[str, Any], program: dict[str, Any]) -> list[dict[str, A
     return [
         row for row in data["sections"]
         if row["campus"].casefold() in {campus, "online"}
+        and "EDGE" not in row.get("section_attributes", [])
     ]
 
 
@@ -113,7 +114,7 @@ def get_available_courses(program_id: str = DEFAULT_PROGRAM) -> dict[str, Any]:
     Returns:
         Dictionary with ``program`` (degree requirements and credit/grade rules),
         ``courses`` (catalog metadata and prerequisites), and ``sections``
-        (Boston or Online sections in the active release with snapshot seat counts).
+        (sections for the program campus and Online, with snapshot seat counts).
     """
     if not program_id.strip():
         raise ValueError("program_id must be a non-empty string.")
@@ -124,7 +125,11 @@ def get_available_courses(program_id: str = DEFAULT_PROGRAM) -> dict[str, Any]:
     for row in _sections(data, program):
         low, high = _credit_range(courses[row["course_code"]], row)
         sections.append({**row, "credits_min": low, "credits_max": high})
-    return {"program": program, "courses": data["courses"], "sections": sections}
+    return {
+        "program": program,
+        "courses": [row for row in data["courses"] if not row.get("catalog_only")],
+        "sections": sections,
+    }
 
 
 def _evaluate(
@@ -331,11 +336,8 @@ def _degree_progress(
             if code not in courses:
                 unverified_transcript.append(code)
                 continue
-            subject = code.split()[0]
-            if (
-                subject in electives["subjects"]
-                and code not in electives["excluded_courses"]
-            ):
+            if is_elective(code, electives):
+                subject = code.split()[0]
                 minimum, _ = _credit_range(courses[code], sections.get(code))
                 subject_credits[subject] += minimum
     elective_credits = sum(subject_credits.values())

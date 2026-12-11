@@ -8,6 +8,13 @@ from typing import Any
 DEFAULT_DATA_ROOT = Path(__file__).resolve().parents[2] / "data" / "runtime"
 
 
+def is_elective(code: str, electives: dict[str, Any]) -> bool:
+    subject = code.split()[0]
+    return code not in electives.get("excluded_courses", []) and (
+        subject in electives["subjects"] or code in electives.get("included_courses", [])
+    )
+
+
 def load_runtime_data(root: Path = DEFAULT_DATA_ROOT) -> dict[str, Any]:
     """Read a consistent release, including approved historical course codes."""
     pointer = json.loads((root / "current.json").read_bytes())

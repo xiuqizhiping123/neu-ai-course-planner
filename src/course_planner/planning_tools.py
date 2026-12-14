@@ -311,9 +311,12 @@ def _degree_progress(
 ) -> dict[str, Any]:
     core = {row["course_code"] for row in program["required_courses"]}
     electives = program["electives"]
+    restricted = electives.get("restricted_electives")
     core_grade = program["minimum_core_grade"]
     sections = {row["course_code"]: row for row in selected}
     subject_credits: dict[str, float] = defaultdict(float)
+    restricted_only_credits = 0.0
+    overlapping_credits = 0.0
     core_credits = 0.0
     pending_core_grades = []
     missing_core = []
@@ -336,12 +339,31 @@ def _degree_progress(
             if code not in courses:
                 unverified_transcript.append(code)
                 continue
-            if is_elective(code, electives):
+            counts_as_other = is_elective(code, electives)
+            counts_as_restricted = restricted is not None and code in restricted["courses"]
+            if not counts_as_other and not counts_as_restricted:
+                continue
+            minimum, _ = _credit_range(courses[code], sections.get(code))
+            if counts_as_other:
                 subject = code.split()[0]
-                minimum, _ = _credit_range(courses[code], sections.get(code))
                 subject_credits[subject] += minimum
+                if counts_as_restricted:
+                    overlapping_credits += minimum
+            elif counts_as_restricted:
+                restricted_only_credits += minimum
     elective_credits = sum(subject_credits.values())
-    return {
+    remaining_restricted = 0.0
+    if restricted is not None:
+        restricted_minimum = restricted["minimum_credits"]
+        restricted_applied = min(restricted_minimum, restricted_only_credits + overlapping_credits)
+        remaining_restricted = restricted_minimum - restricted_applied
+        # Fill the restricted quota with restricted-only credits first.
+        other_used_for_restricted = max(0, restricted_applied - restricted_only_credits)
+        other_minimum = electives["minimum_credits"] - restricted_minimum
+        elective_credits = restricted_applied + min(
+            other_minimum, elective_credits - other_used_for_restricted
+        )
+    progress = {
         "missing_core_courses": missing_core,
         "core_grades_needed": pending_core_grades,
         "unverified_transcript_courses": unverified_transcript,
@@ -358,6 +380,9 @@ def _degree_progress(
             for subject, minimum in electives["minimum_credits_by_subject"].items()
         },
     }
+    if restricted is not None:
+        progress["remaining_restricted_elective_credits"] = remaining_restricted
+    return progress
 
 
 @tool

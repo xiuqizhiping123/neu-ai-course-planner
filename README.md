@@ -37,8 +37,8 @@ Run these commands from the root of a fresh checkout with `uv` installed. The pr
 
 ## 1. Project Scope & Architecture Strategy
 
-Target Programs: Boston MS in Software Engineering Systems, Boston MS in Information Systems, and Arlington MS in
-Information Systems. The planner models the general Coursework option using the published catalog edition.
+The full Spring 2027 release covers on-campus MSIS at eight campuses and MS-SES at three campuses. It includes Project
+and Thesis paths at each campus and Coursework paths at the US campuses.
 
 Course Data: The bundled Spring 2027 release contains 33 course records and 33 Boston sections, with credits,
 prerequisites, and meeting details.
@@ -55,7 +55,8 @@ Instead of fragile web scrapers, the agent relies on three deterministic local P
 The Python functions live in `course_planner.planning_tools`.
 
 1. **`get_available_courses(program_id="ms-ses-boston")`** returns the program rules, course metadata, and
-   sections in the active release. Use `ms-is-boston` or `ms-is-arlington` after publishing the full release below.
+   sections in the active release. Coursework uses the campus program ID. Append `-project` or `-thesis` for those paths,
+   for example `ms-ses-toronto-project`.
    Courses without listed sections can still appear in the catalog data.
 2. **`check_prerequisites(completed_courses, target_course, grades=None, planned_courses=None)`** checks prerequisites
    and corequisites. Pass known letter grades as a mapping from course codes to grades. An `eligible` value of
@@ -63,7 +64,7 @@ The Python functions live in `course_planner.planning_tools`.
 3. **`validate_course_plan(student_profile, proposed_courses, section_crns=None)`** checks one term for applicable
    prerequisites, corequisites, duplicates, known time conflicts and a supplied credit limit. The student profile
    accepts `completed_courses`, `grades`, `max_credits`, and `program_id`. Pass a course-to-CRN mapping to pin
-   sections. The result includes selected sections, a credit range, and projected coursework progress. Check
+   sections. The result includes selected sections, a credit range, and projected degree progress. Check
    `schedule_complete` for missing meeting times. Seat counts reflect the snapshot.
 
 ---
@@ -108,7 +109,7 @@ confirms prerequisite eligibility after receiving `B-`.
 
 Run from the repository root and replace the example snapshot names with the actual directory names.
 
-### Publish Spring 2027 data for Boston and Arlington
+### Publish Spring 2027 data for the on-campus MSIS and MS-SES programs
 
 1. Fetch the catalog and Banner data. The fetcher prints the raw snapshot directory.
 
@@ -117,7 +118,7 @@ Run from the repository root and replace the example snapshot names with the act
    ```
 
 2. Prepare the draft and review `program_requirements.md`, `programs.json`, `sections.json`, and
-   `corrections_template.json` in the output directory. Verify that both MSIS campuses appear and that the catalog
+   `corrections_template.json` in the output directory. Verify that the expected campuses and degree paths appear and that the catalog
    still supports the reviewed corrections. The full release includes Online sections. The on-campus planning tools
    exclude sections marked `EDGE`.
 

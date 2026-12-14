@@ -9,6 +9,7 @@ import hashlib
 import json
 import re
 import sys
+from collections.abc import Callable
 from datetime import UTC, datetime
 from http.client import HTTPException
 from http.cookiejar import CookieJar
@@ -20,8 +21,26 @@ CATALOG = "https://catalog.northeastern.edu"
 PROGRAM_CATALOG = f"{CATALOG}/graduate/engineering/multidisciplinary"
 PROGRAM_PAGES = {
     "ms-ses-boston": "software-engineering-systems-ms",
+    "ms-ses-arlington": "software-engineering-systems-ms-arl",
+    "ms-ses-toronto": "software-engineering-systems-ms-tor",
     "ms-is-boston": "information-systems-msis",
     "ms-is-arlington": "information-systems-msis-arl",
+    "ms-is-miami": "information-systems-msis-mia",
+    "ms-is-portland": "information-systems-msis-ptl",
+    "ms-is-seattle": "information-systems-msis-sea",
+    "ms-is-silicon-valley": "information-systems-msis-sjo",
+    "ms-is-toronto": "information-systems-msis-tor",
+    "ms-is-vancouver": "information-systems-msis-van",
+}
+BANNER_CAMPUSES = {
+    "Boston": "Boston",
+    "Arlington, VA": "Arlington",
+    "Miami, FL": "Miami",
+    "Portland, Maine": "Portland",
+    "Seattle, WA": "Seattle",
+    "Silicon Valley, CA": "Silicon Valley",
+    "Toronto, Canada": "Toronto",
+    "Vancouver, Canada": "Vancouver",
 }
 BANNER = "https://nubanner.neu.edu/StudentRegistrationSsb/ssb"
 SEARCHNEU = "https://searchneu.com/catalog"
@@ -55,6 +74,7 @@ class Snapshot:
         *,
         opener: OpenerDirector | None = None,
         form: dict[str, str] | None = None,
+        validate: Callable[[bytes], None] | None = None,
     ) -> bytes:
         client = opener if opener is not None else self.opener
         request = Request(
@@ -68,6 +88,8 @@ class Snapshot:
             final_url = response.geturl()
             content_type = response.headers.get("Content-Type")
             status = response.status
+        if validate is not None:
+            validate(data)
         target = self.directory / filename
         target.parent.mkdir(exist_ok=True)
         target.write_bytes(data)
@@ -172,7 +194,7 @@ def fetch_banner_subject(snapshot: Snapshot, subject: str) -> None:
             ):
                 raise ValueError(f"Unexpected or repeated Banner section {crn}: {url}")
             seen_crns.add(crn)
-            if row.get("campusDescription") in {"Boston", "Arlington, VA"}:
+            if row.get("campusDescription") in BANNER_CAMPUSES:
                 local_crns.append(crn)
         offset += len(rows)
 

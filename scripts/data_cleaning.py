@@ -10,6 +10,11 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from typing import Any
 
+if __package__:
+    from scripts.fetch_neu_data import BANNER_CAMPUSES
+else:
+    from fetch_neu_data import BANNER_CAMPUSES
+
 COURSE_CODE = r"[A-Z]{2,6} [0-9]{4}[A-Z]?"
 NUMBER = r"[0-9]+(?:\.[0-9]+)?"
 COURSE_TITLE = re.compile(
@@ -29,8 +34,16 @@ BANNER_FACULTY = re.compile(r"banner/faculty-([0-9]+)-([0-9]+)\.json")
 PROGRAM_DOCUMENT = "program_requirements.md"
 PROGRAMS = {
     "ms-ses-boston": ("Boston", "Software Engineering Systems, MS (Boston)"),
+    "ms-ses-arlington": ("Arlington", "Software Engineering Systems, MS (Arlington)"),
+    "ms-ses-toronto": ("Toronto", "Software Engineering Systems, MS (Toronto)"),
     "ms-is-boston": ("Boston", "Information Systems, MSIS (Boston)"),
     "ms-is-arlington": ("Arlington", "Information Systems, MSIS (Arlington)"),
+    "ms-is-miami": ("Miami", "Information Systems, MSIS (Miami)"),
+    "ms-is-portland": ("Portland", "Information Systems, MSIS (Portland)"),
+    "ms-is-seattle": ("Seattle", "Information Systems, MSIS (Seattle)"),
+    "ms-is-silicon-valley": ("Silicon Valley", "Information Systems, MSIS (Silicon Valley)"),
+    "ms-is-toronto": ("Toronto", "Information Systems, MSIS (Toronto)"),
+    "ms-is-vancouver": ("Vancouver", "Information Systems, MSIS (Vancouver)"),
 }
 ELECTIVE_SUBJECT = re.compile(
     rf"([A-Z]{{2,6}})(?: \((?:except ({COURSE_CODE})|({COURSE_CODE}) excluded)\))?"
@@ -168,7 +181,7 @@ def extract_courses(page: CatalogHTML, source: dict[str, Any]) -> list[dict[str,
 
 def extract_program(
     page: CatalogHTML, source: dict[str, Any], courses: dict[str, dict[str, Any]],
-) -> tuple[dict[str, Any], str]:
+) -> tuple[list[dict[str, Any]], str]:
     groups: dict[str, list[str]] = {}
     program_id = Path(source["path"]).stem
     campus, title = PROGRAMS[program_id]
@@ -186,10 +199,10 @@ def extract_program(
             groups.setdefault(heading, []).append(value)
             document.append(f"- {value}" if tag in {"tr", "li"} else value)
 
-    keys = ("Core Requirements", "Coursework Option", "Program Credit/GPA Requirements")
+    keys = ("Core Requirements", "Program Credit/GPA Requirements")
     if not all(key in groups for key in keys):
         raise ValueError(f"Missing required program headings in {source['path']}")
-    summary = " ".join(groups[keys[2]])
+    summary = " ".join(groups[keys[1]])
     credits = re.search(r"([0-9]+) total semester hours required", summary)
     gpa = re.search(rf"Minimum ({NUMBER}) GPA required", summary)
     core_grade = re.search(
@@ -218,76 +231,145 @@ def extract_program(
             {"course_code": course["course_code"], "credits": course["credits_min"]}
             for course in grouped
         )
-    quotas = {}
-    for row in groups[keys[1]]:
-        quota = re.fullmatch(
-            r"Complete ([0-9]+) semester hours from the (restricted|other) "
-            r"electives course list below\. \| ([0-9]+)", row
-        )
-        if quota is None or quota[1] != quota[3] or quota[2] in quotas:
-            raise ValueError(f"Unrecognized coursework requirement: {row}")
-        quotas[quota[2]] = int(quota[1])
-
-    restricted = groups.get("Restricted Electives", [])
-    allowed = groups.get("Other Electives", [])
-    restriction = ELECTIVE_SUBJECT.fullmatch(restricted[1]) if len(restricted) == 2 else None
-    if (
-        not credits
-        or not core
-        or quotas.keys() != {"restricted", "other"}
-        or restriction is None
-        or not restricted[0].startswith(("Complete restricted elective", "Complete courses"))
-        or not allowed
-        or not allowed[0].startswith(("Complete the remaining", "Complete courses"))
-    ):
+    if not credits or not core:
         raise ValueError(f"Unrecognized program requirements in {source['path']}")
+    program = {
+        "program_id": program_id,
+        "campus": campus,
+        "catalog_year": page.year,
+        "option": "coursework",
+        "total_required_credits": int(credits[1]),
+        "minimum_gpa": float(gpa[1]) if gpa else None,
+        "minimum_core_grade": core_grade[1] if core_grade else None,
+        "required_courses": core,
+        "document": PROGRAM_DOCUMENT,
+        "source": {**source, "record": "#programrequirementstextcontainer"},
+    }
+    try:
+        programs = program_options(program, groups)
+    except ValueError as error:
+        raise ValueError(f"{source['path']}: {error}") from error
+    for option in programs:
+        core_credits = sum(course["credits"] for course in option["required_courses"])
+        if core_credits + option["electives"]["minimum_credits"] != int(credits[1]):
+            raise ValueError(f"Core and elective credits do not add up in {source['path']}")
+    return programs, "\n\n".join(document) + "\n"
+
+
+def elective_list(rows: list[str]) -> dict[str, list[str]]:
     subjects = []
     exclusions = []
     included_courses = []
-    for row in allowed[1:]:
+    for row in rows:
         subject = ELECTIVE_SUBJECT.fullmatch(row)
-        course = re.fullmatch(rf"({COURSE_CODE}) \| .+", row)
+        course = re.fullmatch(rf"({COURSE_CODE}(?: and {COURSE_CODE})*) \| .+", row)
         if subject is not None:
             subjects.append(subject[1])
             excluded = subject[2] or subject[3]
             if excluded:
                 exclusions.append(excluded)
         elif course is not None:
-            included_courses.append(course[1])
+            included_courses.extend(course[1].split(" and "))
         else:
-            raise ValueError(f"Unrecognized elective subject: {row}")
-    restricted_subject = restriction[1]
-    restricted_exclusion = restriction[2] or restriction[3]
-    if restricted_subject not in subjects or {
-        code for code in exclusions if code.startswith(f"{restricted_subject} ")
-    } != ({restricted_exclusion} if restricted_exclusion else set()):
-        raise ValueError("Restricted electives must be a subset of eligible electives")
-    required_credits = int(credits[1])
-    elective_credits = sum(quotas.values())
-    if sum(course["credits"] for course in core) + elective_credits != required_credits:
-        raise ValueError("Core and elective credits do not add up")
-
-    program = {
-        "program_id": program_id,
-        "campus": campus,
-        "catalog_year": page.year,
-        "option": "coursework",
-        "total_required_credits": required_credits,
-        "minimum_gpa": float(gpa[1]) if gpa else None,
-        "minimum_core_grade": core_grade[1] if core_grade else None,
-        "required_courses": core,
-        "electives": {
-            "minimum_credits": elective_credits,
-            "minimum_credits_by_subject": {restricted_subject: quotas["restricted"]},
-            "subjects": subjects,
-            "excluded_courses": exclusions,
-        },
-        "document": PROGRAM_DOCUMENT,
-        "source": {**source, "record": "#programrequirementstextcontainer"},
-    }
+            raise ValueError(f"Unrecognized elective: {row}")
+    if not subjects and not included_courses:
+        raise ValueError("Empty elective list")
+    electives = {"subjects": subjects, "excluded_courses": exclusions}
     if included_courses:
-        program["electives"]["included_courses"] = included_courses
-    return program, "\n\n".join(document) + "\n"
+        electives["included_courses"] = included_courses
+    return electives
+
+
+def option_electives(
+    groups: dict[str, list[str]], quotas: dict[str, int], option: str,
+) -> dict[str, Any]:
+    by_subject: dict[str, int] = {}
+    electives: dict[str, Any]
+    if "Electives" in groups:
+        if quotas.keys() != {"info", "listed"}:
+            raise ValueError(f"Incomplete listed elective quotas for {option}")
+        electives = elective_list(groups["Electives"])
+        by_subject["INFO"] = quotas["info"]
+    else:
+        if quotas.keys() != {"restricted", "other"} and not (
+            option == "thesis" and quotas.keys() == {"other"}
+        ):
+            raise ValueError(f"Incomplete restricted and other elective quotas for {option}")
+        allowed = groups.get("Other Electives", [])
+        if not allowed or not allowed[0].startswith(("Complete the remaining", "Complete courses")):
+            raise ValueError("Missing other elective list")
+        electives = elective_list(allowed[1:])
+        if "restricted" in quotas:
+            restricted = groups.get("Restricted Electives", [])
+            if not restricted or not restricted[0].startswith((
+                "Complete restricted elective", "Complete the restricted elective", "Complete courses",
+            )):
+                raise ValueError("Missing restricted elective list")
+            rules = elective_list(restricted[1:])
+            subjects = rules["subjects"]
+            if len(subjects) == 1 and not rules.get("included_courses"):
+                subject = subjects[0]
+                exclusions = {
+                    code for code in electives["excluded_courses"] if code.startswith(f"{subject} ")
+                }
+                if subject not in electives["subjects"] or exclusions != set(rules["excluded_courses"]):
+                    raise ValueError("Restricted subject differs from the eligible elective subject")
+                by_subject[subject] = quotas["restricted"]
+            elif not subjects and rules.get("included_courses"):
+                electives["restricted_electives"] = {
+                    "minimum_credits": quotas["restricted"],
+                    "courses": rules["included_courses"],
+                }
+            else:
+                raise ValueError("Unrecognized restricted elective list")
+    electives["minimum_credits"] = sum(quotas.values())
+    electives["minimum_credits_by_subject"] = by_subject
+    return electives
+
+
+def program_options(
+    program: dict[str, Any], groups: dict[str, list[str]],
+) -> list[dict[str, Any]]:
+    options = [
+        option for option in ("coursework", "project", "thesis")
+        if f"{option.title()} Option" in groups
+    ]
+    if options not in (["coursework"], ["project", "thesis"], ["coursework", "project", "thesis"]):
+        raise ValueError(f"Incomplete options for {program['program_id']}")
+    programs = []
+    for option in options:
+        required_courses = list(program["required_courses"])
+        quotas: dict[str, int] = {}
+        for row in groups[f"{option.title()} Option"]:
+            requirement = re.fullmatch(rf"({COURSE_CODE}) \| .+ \| ({NUMBER})", row)
+            if requirement:
+                required_courses.append({"course_code": requirement[1], "credits": float(requirement[2])})
+                continue
+            if option == "thesis" and row.startswith("In addition to completing the thesis course"):
+                continue
+            quota = re.fullmatch(
+                r"Complete ([0-9]+) semester hours( of INFO courses)? from the "
+                r"(?:(restricted|other) )?[Ee]lectives course list below\. \| ([0-9]+)", row,
+            )
+            if quota is None or quota[1] != quota[4] or (quota[2] and quota[3]):
+                raise ValueError(f"Unrecognized {option} requirement: {row}")
+            key = "info" if quota[2] else quota[3] or "listed"
+            if key in quotas:
+                raise ValueError(f"Duplicate {option} requirement: {row}")
+            quotas[key] = int(quota[1])
+        added = len(required_courses) - len(program["required_courses"])
+        if added != {"coursework": 0, "project": 1, "thesis": 2}[option]:
+            raise ValueError(f"Incomplete {option} required courses for {program['program_id']}")
+        programs.append({
+            **program,
+            "program_id": program["program_id"] if option == "coursework" else (
+                f"{program['program_id']}-{option}"
+            ),
+            "option": option,
+            "required_courses": required_courses,
+            "electives": option_electives(groups, quotas, option),
+        })
+    return programs
 
 
 def normalize_meeting(meeting: dict[str, Any]) -> dict[str, Any]:
@@ -471,7 +553,7 @@ def clean_snapshot(snapshot: Path, campus: str | None = None) -> dict[str, Any]:
                     raise ValueError(f"Duplicate Banner section: {identity}")
                 crns.add(identity)
                 banner_campus = row.get("campusDescription") or ""
-                campus_name = "Arlington" if banner_campus == "Arlington, VA" else banner_campus
+                campus_name = BANNER_CAMPUSES.get(banner_campus, banner_campus)
                 if campus_name.casefold() in campuses | {"online"}:
                     section = extract_section(row, source)
                     section["campus"] = campus_name
@@ -482,9 +564,10 @@ def clean_snapshot(snapshot: Path, campus: str | None = None) -> dict[str, Any]:
     catalog_years = {course["catalog_year"] for course in courses.values()}
     if len(catalog_years | {page.year for page, _ in program_pages}) != 1:
         raise ValueError("Catalog files use inconsistent editions")
-    programs, documents = zip(*(
+    program_groups, documents = zip(*(
         extract_program(page, source, courses) for page, source in program_pages
     ), strict=True)
+    programs = [program for group in program_groups for program in group]
     # Retain named electives without admitting the rest of their subject into the release.
     subjects = {
         subject for program in programs for subject in program["electives"]["subjects"]

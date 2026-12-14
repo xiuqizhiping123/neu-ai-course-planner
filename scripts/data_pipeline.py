@@ -147,7 +147,9 @@ def publication_scope(
     required = {row["course_code"] for row in datasets["sections"]}
     for program in datasets["programs"]:
         required.update(course["course_code"] for course in program["required_courses"])
-        required.update(program["electives"].get("included_courses", []))
+        electives = program["electives"]
+        required.update(electives.get("included_courses", []))
+        required.update(electives.get("restricted_electives", {}).get("courses", []))
     pending = list(required)
     included: set[str] = set()
     used_external: set[str] = set()
@@ -241,14 +243,21 @@ def publish(draft: Path, corrections_path: Path | None, output: Path) -> Path:
         total = program["total_required_credits"]
         minimum = electives["minimum_credits"]
         subject_requirements = electives["minimum_credits_by_subject"]
+        restricted = electives.get("restricted_electives")
         if (
             not total
             or not program["required_courses"]
             or not minimum
-            or not subject_requirements
-            or not subject_requirements.keys() <= set(electives["subjects"])
+            or not subject_requirements.keys() <= (
+                set(electives["subjects"])
+                | {code.split()[0] for code in electives.get("included_courses", [])}
+            )
             or any(credits <= 0 for credits in subject_requirements.values())
             or sum(subject_requirements.values()) > minimum
+            or restricted is not None and (
+                not restricted["courses"] or subject_requirements
+                or not 0 < restricted["minimum_credits"] <= minimum
+            )
             or program["document"] != PROGRAM_DOCUMENT
             or not datasets[PROGRAM_DOCUMENT].strip()
         ):

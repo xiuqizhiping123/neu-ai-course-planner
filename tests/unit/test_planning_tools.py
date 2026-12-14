@@ -178,3 +178,40 @@ def test_msis_sections_and_electives_follow_program_campus(catalog: dict[str, An
                 **request, "student_profile": profile,
                 "section_crns": {"INFO 5100": unavailable},
             })["valid"]
+
+
+def test_toronto_ses_project_does_not_double_count_restricted_credits(catalog: dict[str, Any]):
+    course = next(row for row in catalog["courses"] if row["course_code"] == "CSYE 6200")
+    catalog["courses"].extend({**course, "course_code": code} for code in (
+        "CSYE 7200", "CSYE 7215", "CSYE 7220",
+    ))
+    program_id = "ms-ses-toronto-project"
+    catalog["programs"].append({
+        **catalog["programs"][0], "program_id": program_id, "campus": "Toronto",
+        "total_required_credits": 20,
+        "electives": {
+            "subjects": [], "excluded_courses": [],
+            "included_courses": ["CSYE 7220"],
+            "minimum_credits": 16, "minimum_credits_by_subject": {},
+            "restricted_electives": {
+                "minimum_credits": 4,
+                "courses": ["CSYE 7200", "CSYE 7215", "CSYE 7220"],
+            },
+        },
+    })
+    catalog["sections"].append({**catalog["sections"][-1], "campus": "Toronto"})
+    for completed, remaining, restricted in (
+        ([], 16, 4),
+        (["CSYE 7220"], 12, 0),
+        (["CSYE 7200", "CSYE 7215"], 12, 0),
+        (["CSYE 7200", "CSYE 7220"], 8, 0),
+    ):
+        result = planning_tools.validate_course_plan.invoke({
+            "student_profile": {"program_id": program_id, "completed_courses": completed},
+            "proposed_courses": ["CSYE 6200"],
+        })
+        assert result["valid"]
+        progress = result["graduation_progress"]
+        assert progress["remaining_elective_credits"] == remaining
+        assert progress["remaining_total_credits"] == remaining
+        assert progress["remaining_restricted_elective_credits"] == restricted

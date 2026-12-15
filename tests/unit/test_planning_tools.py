@@ -69,6 +69,43 @@ def catalog(monkeypatch: pytest.MonkeyPatch) -> dict[str, Any]:
     return data
 
 
+def test_advising_matches_program_campus_and_entry_cohort(catalog: dict[str, Any]):
+    catalog["programs"].extend([
+        {"program_id": "ms-ses-toronto-project", "campus": "Toronto"},
+        {"program_id": "ms-is-seattle", "campus": "Seattle"},
+        {"program_id": "ms-is-arlington", "campus": "Arlington"},
+    ])
+    tool = next(
+        tool for tool in planning_tools.PLANNING_TOOLS
+        if tool.name == "get_first_semester_guidance"
+    )
+    advising = tool.invoke
+    toronto = advising({"program_id": "ms-ses-toronto-project", "entry_term": "202730"})
+    assert toronto["first_semester_guidance"]["required_courses"] == ["CSYE 6200"]
+    assert toronto["first_semester_guidance"]["source_pdf"].endswith(
+        "ses-welcome-toronto.pdf"
+    )
+
+    seattle = advising({"program_id": "ms-is-seattle", "entry_term": "202730"})
+    assert "MS Information Systems" in seattle["program_guidance"]
+    assert seattle["first_semester_guidance"]["required_courses"] == [
+        "INFO 5100", "INFO 5101",
+    ]
+    assert "INFO 6215" in seattle["first_semester_guidance"]["recommended_electives"]
+
+    boston = advising({"program_id": "ms-ses-boston", "entry_term": "202730"})
+    assert boston["program_guidance"] == toronto["program_guidance"]
+    assert boston.keys() == toronto.keys()
+    assert boston["first_semester_guidance"]["source_pdf"] == "docs/ses-welcome.pdf"
+    assert advising({"program_id": "ms-ses-boston"})["first_semester_guidance"] is None
+    assert advising({
+        "program_id": "ms-ses-boston", "entry_term": "202830",
+    })["first_semester_guidance"] is None
+    assert advising({
+        "program_id": "ms-is-arlington", "entry_term": "202730",
+    })["first_semester_guidance"] is None
+
+
 def test_prerequisite_or_distinguishes_unknown_grade_from_failure(catalog: dict[str, Any]):
     check = planning_tools.check_prerequisites.invoke
     request = {"completed_courses": ["info 5100"], "target_course": "CSYE 6225"}

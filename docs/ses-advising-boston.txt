@@ -57,6 +57,7 @@ Co-op preparation
 
 Official references
 
+- Boston MS-SES Spring 2027 registration guide: https://coe.northeastern.edu/wp-content/uploads/pdfs/coe/gse/registration/ses-welcome.pdf
 - University academic calendar: https://catalog.northeastern.edu/graduate/academic-policies-procedures/academic-calendar/
 - COE registration policy: https://catalog.northeastern.edu/graduate/engineering/academic-policies-procedures/course-registration-withdrawal/
 - MS-SES program: https://seis.northeastern.edu/academics/ms-swes/
@@ -69,51 +70,3 @@ Official references
 - OGS summer enrollment: https://international.northeastern.edu/ogs/summer-enrollment-for-semester-based-students/
 - OGS reduced course load: https://international.northeastern.edu/ogs/current-students/understanding-visa-requirements/reduced-course-load/
 - OGS final term: https://international.northeastern.edu/ogs/current-students/understanding-visa-requirements/final-term/
-
-First-semester plan
-
-This section applies to students entering the Boston program in Spring 2027.
-Source: Spring 2027 Course Registration Guidance (docs/ses-welcome.txt).
-
-- Start with CSYE 6200 (Concepts of Object-Oriented Design), the required
-  first-semester course for this cohort.
-- Pair CSYE 6200 with one recommended elective that fits the student's goals
-  and experience. Schedule CSYE 7230 (Software Engineering) and INFO 6205
-  (Program Structure and Algorithms) from the second semester onward, subject
-  to prerequisites and course availability.
-- Use Boston sections for first-semester recommendations. If a schedule works
-  only with an Online section, label it as provisional and have the student
-  confirm with program advising that the section is allowed for this cohort.
-- If CSYE 6200 cannot fit, explain the blocker and suggest checking with program
-  advising before proceeding with an elective-only schedule.
-
-Recommended electives
-
-- CSYE 7280: User experience design and testing, including usability and QA.
-- DAMG 6210: Database design and data management. Suitable for students new to
-  databases and interested in data management or business intelligence.
-- INFO 6105: Data science and machine learning. Best suited to students with
-  prior programming or development experience. Check the prerequisite and
-  concurrent enrollment rules before pairing it with CSYE 6200.
-- INFO 6150: Front-end web development and user interfaces. Suitable for
-  students with limited programming experience who want to learn JavaScript
-  and HTML.
-
-AI learning roadmap for continuing students
-
-- INFO 6105 covers model training and evaluation and is a useful ML foundation.
-  For a student who needs more Python practice, DAMG 6105 is a foundation
-  option. Use INFO 6205 for algorithmic depth and plan CSYE 7230 around
-  availability so the remaining core requirements stay on track.
-- CSYE 7380 fits an interest in generative models, including transformers and
-  practical model-building. Check its own prerequisites. Prior ML study can be
-  useful preparation even when the catalog offers another eligibility route.
-- CSYE 7105 fits an interest in parallel ML and performance. DAMG 7245 fits an
-  interest in large-scale data pipelines and deployment. INFO 7390 focuses on
-  data integration, transformation, and architecture. Recheck each course's
-  prerequisites and preserve alternative qualifying paths. For example, the
-  2026–2027 catalog allows DAMG 6105 or INFO 6105 with a B for CSYE 7105 and
-  DAMG 7245, while INFO 7390 requires INFO 6105 with a B.
-
-Use the published catalog tools for prerequisites, campus, class times, CRNs,
-and seats. The welcome guide's section listings describe a point in time.

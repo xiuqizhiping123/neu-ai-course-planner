@@ -1,5 +1,7 @@
 """Deterministic tools for published Coursework programs and their sections."""
 
+import json
+import re
 from collections import Counter, defaultdict
 from datetime import date
 from typing import Any
@@ -7,9 +9,11 @@ from typing import Any
 from langchain_core.tools import tool
 from pydantic import BaseModel, ConfigDict, Field, StrictFloat, StrictInt
 
-from course_planner.catalog_data import is_elective, load_runtime_data
+from course_planner.catalog_data import DEFAULT_DATA_ROOT, is_elective, load_runtime_data
+from course_planner.syllabus_tools import read_syllabus
 
 DEFAULT_PROGRAM = "ms-ses-boston"
+ADVISING_ROOT = DEFAULT_DATA_ROOT.parent / "advising"
 GRADE_RANK = {
     grade: index
     for index, grade in enumerate(
@@ -129,6 +133,37 @@ def get_available_courses(program_id: str = DEFAULT_PROGRAM) -> dict[str, Any]:
         "program": program,
         "courses": [row for row in data["courses"] if not row.get("catalog_only")],
         "sections": sections,
+    }
+
+
+@tool
+def get_first_semester_guidance(
+    program_id: str, entry_term: str | None = None
+) -> dict[str, Any]:
+    """Read first-semester course recommendations for a specific intake.
+
+    Args:
+        program_id: Published program ID, including the campus and degree option.
+        entry_term: Six-digit Banner term when the student entered the program.
+            Omit when unknown. Spring 2027 is '202730'.
+    """
+    if entry_term is not None:
+        entry_term = entry_term.strip()
+        if not re.fullmatch(r"[0-9]{6}", entry_term):
+            raise ValueError("Use a six-digit Banner entry term, e.g. '202730'.")
+    program = _program(load_runtime_data(), program_id)
+    base_id = program["program_id"].removesuffix("-project").removesuffix("-thesis")
+    template = (
+        "ses-advising.txt" if base_id.startswith("ms-ses-") else "info-advising.txt"
+    )
+    guides = json.loads((ADVISING_ROOT / "campus-advising.json").read_bytes())
+    cohort = guides["entry_terms"].get(entry_term, {}).get(base_id)
+    return {
+        "program_id": program["program_id"],
+        "campus": program["campus"],
+        "entry_term": entry_term,
+        "program_guidance": (ADVISING_ROOT / template).read_text(encoding="utf-8"),
+        "first_semester_guidance": cohort,
     }
 
 
@@ -495,6 +530,8 @@ def validate_course_plan(
 
 PLANNING_TOOLS = [
     get_available_courses,
+    get_first_semester_guidance,
     check_prerequisites,
     validate_course_plan,
+    read_syllabus,
 ]

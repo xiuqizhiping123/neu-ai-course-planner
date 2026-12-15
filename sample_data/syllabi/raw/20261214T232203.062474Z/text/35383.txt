@@ -1,0 +1,447 @@
+Page | 1 
+ 
+DAMG 6210: Data Management and Database Design 
+[Spring 2027] 
+ 
+Course Information  
+Course Title: Data Management and Database Design 
+Course Number: DAMG 6210  
+Term and Year: Spring 2027 
+Credit Hour: 4 SH 
+CRN: 35383 
+Course Format: On-Ground 
+ 
+Instructor Information  
+Full Name: Syed Farhan Mazhar 
+Email Address: s.mazhar@northeastern.edu 
+Office Hours: Friday 4:00 pm – 6:00 pm 
+ 
+Instructor Biography 
+Syed Farhan Mazhar has over 18 years of experience in both the service provision industry and 
+academia, where he has held leadership positions. He has a deep passion for teaching and has served 
+as a permanent and visiting faculty member at several reputable higher education institutions, both 
+locally and internationally. His teaching portfolio covers a wide range of subjects, including Computer 
+Science, Software Engineering, Database Systems, Programming Languages, and Project 
+Management. 
+Syed holds a Master’s degree in Software Engineering with a specialization in Intelligent Systems from 
+the University of Alberta, an M.Sc. in Electronics from Karachi University, and is currently a PhD 
+candidate in Computer Science at McMaster University. He has also completed numerous international 
+certifications and training programs, including PMP (Project Management Professional), RMP, ACP, 
+CRISC from PMI, Oracle Certified Professional from Oracle, ITIL Foundations, A+ certification, Mini 
+MBA courses, and Advanced Teaching and Learning Certificates. 
+His recent research interests focus on managing IT projects, discrete-event systems (including fault 
+diagnosis and detection), formal verification of hardware and software, business process design, data 
+analytics, data cleaning, and database systems. 
+ 
+Teaching Assistant Information 
+Full Name: TBD  to be confirmed (Duc Nguyen served as TA in Fall 2026; 
+Email Address: TBD 
+Office Hours: TBD
+
+Page | 2 
+ 
+Course Prerequisites  
+N/A  
+Course Description  
+This course studies the design of information systems from a data perspective for engineering and 
+business applications. Topics include data modeling (entity-relationship and object-oriented 
+approaches, and relational algebra); user-centric information requirements and data sharing; 
+fundamental concepts of database management systems (DBMS) and their applications; alternative 
+data models, with emphasis on relational design; SQL; data normalization; data-driven application 
+design for personal computer, server-based, enterprise-wide, and Internet databases; SQL injection; 
+and distributed data applications. 
+Course Learning Outcomes 
+1) Describe the rationale for designing and deploying database management systems. 
+2) Explain the differences between Relational Database Management Systems and NoSQL Database 
+Management Systems. 
+3) Communicate the various forms of data integrity (domain, entity, and referential). 
+4) Define the process of developing a fully normalized database design. 
+5) Explain the structural components of databases (entities, attributes, data types, and indexes). 
+6) Perform queries and analysis of data using the SQL programming language. 
+7) Articulate the concepts of ACID properties and the principles of transaction management. 
+8) Describe legal and ethical issues related to data privacy and ownership. 
+Required Tools and Course Textbooks.  
+Textbook: Database Systems: Design, Implementation, and Management, 13th Edition, by Carlos 
+Coronel, Steven Morris, and Peter Rob. 
+Reference: Jeffrey A. Hoffer, V. Ramesh, and Heikki Topi, Modern Database Management, 13th Edition, 
+Pearson, ISBN-13: 978-0134773650. 
+Reference: Database Management Systems, by Raghu Ramakrishnan and Johannes Gehrke. 
+These textbooks were selected for their breadth and depth of coverage of databases; they are well 
+written, contain many examples, and should remain useful well beyond this course. 
+Required Tools: students will need to download and install an Oracle SQL database engine or SQL 
+Server Management Studio, either locally or in a cloud environment (Azure, Google Cloud, AWS, etc.). 
+An Entity-Relationship Diagram (ERD) tool of your choice is mandatory – recommended tools include 
+draw.io, ERwin, and Microsoft Visio. Installation instructions and setup guides will be provided during 
+the first week of class.  
+ 
+Course Schedule/Topics Covered. The course schedule, topics, and assignment due dates are provided in 
+the table below. In addition to the assignments listed, weekly homework assignments will be assigned and are 
+due before the beginning of the following class unless otherwise specified
+
+Page | 3 
+ 
+Wee
+k 
+Date In Class Topic Assignment Due 
+1 01/18/2027 NO CLASS – Martin Luther King Jr. Day 
+(University Holiday) 
+— 
+2 01/25/2027 Introduction to Databases; general database 
+purpose, evolution, database environment, 
+and DBMS concepts. (Readings: Ch. 1 – 
+Database Systems) 
+— 
+3 02/01/2027 Data Models; importance of data modeling; 
+basic relational concepts. (Readings: Ch. 2 – 
+Data Models; selected Ch. 3) 
+Team Formation 
+4 02/08/2027 Entity-Relationship Modeling and Enhanced ER 
+Modeling; entities, attributes, relationships, 
+cardinality, and supertype/subtype concepts. 
+(Readings: Ch. 6 – Enhanced ER Modeling; Ch. 
+7 – Advanced Data Modeling) 
+P1 – Topic Selection 
+5 02/15/2027 NO CLASS – Presidents’ Day (University 
+Holiday) 
+— 
+6 02/22/2027 Conceptual and Logical Database Design; 
+relational model; keys, dependencies, and 
+data normalization. (Readings: Ch. 3 – The 
+Relational Database Model; Ch. 8 – 
+Normalization of Database Tables; selected 
+Ch. 9) 
+— 
+7 03/01/2027 Introduction to SQL and SQL Queries; 
+DDL/DML; CREATE TABLE; INSERT, UPDATE, 
+DELETE; SELECT; single-table processing. 
+(Readings: Ch. 4 – Introduction to SQL) 
+P2 – Initial ER Model 
+8 03/08/2027 NO CLASS – Spring Break (University Recess, 
+Mar. 8–14) 
+— 
+9 03/15/2027 Mid-Term Exam (Readings: Chapters covered 
+to date) 
+Mid-Term Exam 
+10 03/22/2027 Advanced SQL Queries; multiple-table 
+processing, joins, subqueries, correlated 
+queries, UNION, and other set operations. 
+(Readings: Ch. 5 – Advanced SQL) 
+P3 – Logical ER Model 
+11 03/29/2027 Persistent Stored Modules; stored procedures, 
+user-defined functions, procedural SQL, and 
+triggers. (Readings: Ch. 5 – Advanced SQL) 
+— 
+12 04/05/2027 Database Implementation; translating logical 
+models into database schemas; constraints, 
+tables, and implementation considerations. 
+(Readings: Ch. 9 – Database Design; selected 
+Ch. 4) 
+P4 – Schema Implementation
+
+Page | 4 
+ 
+13 04/12/2027 Transaction Management, Concurrency and 
+Security (ACID properties, transaction 
+processing, concurrency control, locking, 
+introduction to Transparent Data Encryption) 
+AND Physical Database Design and 
+Performance (indexes, query processing, 
+optimization, and tuning) – combined session. 
+(Readings: Ch. 10 – Transaction Management 
+and Concurrency Control; Ch. 11 – Database 
+Performance Tuning and Query Optimization; 
+selected Ch. 16) 
+P5 – PSM Implementation 
+14 04/19/2027 NO CLASS – Patriots’ Day (University Holiday) — 
+15 04/26/2027 Final Project Presentations; integrated 
+database design and implementation. 
+(Readings: review Chapters 4–11 as applicable 
+to the project) 
+P6 – Final Presentation 
+ 
+ 
+Final Exam: per the University’s Spring 2027 academic calendar, the official final exam period begins 
+Monday, April 26, 2027. This course’s Final Exam will be held during that period; the exact date/time will 
+be confirmed once the Registrar publishes the final exam schedule.  
+Assignment Grading 
+Assignments balance between theory and practice, and between individual and group work. The 
+weighting below reflects the course structure carried forward from the Fall 2026 offering.  
+• Individual Lab Exercises – 30% 
+• Discussion – 5% 
+• Lab Quizzes – 5% 
+• Group Database Project – 30% (see deliverable breakdown below) 
+o Database Project – P1: Topic and Objectives – 5% 
+o Database Project – P2: Conceptual ERD – 5% 
+o Database Project – P3: Logical ERD – 5% 
+o Database Project – P4: Schema Implementation – 5% 
+o Database Project – P5: PSM Implementation – 5% 
+o Database Project – P6: Project Presentation – 5% 
+• Final Exam – 30% 
+ 
+ 
+Grading Scale 
+Please note: This is the department’s standardized grading scale. While we understand that some 
+classes may apply a curve, faculty must establish and include a clear grading scale within the syllabus, 
+regardless of the chosen grading method.
+
+Page | 5 
+ 
+Percentage Range Letter Grade Grade Point Equivalent 
+95.0–100.0% A 4.000 
+90.0–94.9% A- 3.667 
+87.0–89.9% B+ 3.333 
+84.0–86.9% B 3.000 
+80.0–83.9% B- 2.667 
+77.0–79.9% C+ 2.333 
+74.0–76.9% C 2.000 
+70.0–73.9% C- 1.667 
+69.9% and Below F 0.000 
+ 
+Incomplete Grades 
+ 
+An incomplete grade may be reported by the instructor when a student has failed to complete a major 
+component of a required course, such as homework, a quiz or final examination, a term paper, or a 
+laboratory project. Students may make up an incomplete grade by satisfying the requirements of the 
+instructor. Be aware that instructors’ policies on the granting of incomplete grades may vary and that 
+the final decision on an incomplete grade is up to the instructor. Instructors may deny requests for an 
+incomplete grade.  If the missing assignment(s) have not been submitted to the instructor within 30 
+days from the end of the term in which the course was offered, or the agreed upon due date, the grade 
+entered will reflect the student’s grade in the course for the work completed and the missing 
+assignments receiving no credit toward the final grade. 
+ 
+Generative AI Policy 
+Generative AI tools (e.g., ChatGPT, GitHub Copilot) may be used only for the specific purposes the 
+instructor identifies for an assignment – for example, brainstorming, debugging support, or practice 
+problems – and any permitted use must be disclosed in the format the instructor specifies. Generative 
+AI may not be used on quizzes, the Mid-Term Exam, or the Final Exam. Use outside these limits is 
+unauthorized assistance and may violate Northeastern’s Academic Integrity Policy. 
+Attendance/Late Work Policy  
+Attendance Policy 
+In each term, students enrolled in on-ground sections are expected to be on campus and attending 
+class beginning with the first day of classes. Students in online sections are expected to log in and 
+participate in class beginning with the first day of classes.
+
+Page | 6 
+ 
+Students who join a class after the first day of class during the university add period, or who are 
+approved for late registration by the instructor and the Graduate School of Engineering, are responsible 
+for all coursework missed prior to enrolling. In the interest of students’ success, the college does not 
+support the arrival of students to class after the university add deadline. Enrolled students who do not 
+attend class during the first week of a semester risk being dropped from the course. 
+In cases where an enrolled student cannot arrive to campus by the first day of class due to 
+circumstances beyond their control, it is the student’s responsibility to contact the instructor for 
+approval and notify the Graduate School of Engineering. 
+Students registered in SEIS courses (INFO, CSYE, and DAMG) are allowed a maximum of 2 absences 
+per course, with 3 or more absences resulting in an ‘F’ for that course. Course instructors are not 
+expected to make accommodations, and students are expected to inform their instructors of any 
+absences in advance of the class. Should a student anticipate being unable to attend 3 or more classes, 
+they should discuss their situation with their Academic Advisor to explore other types of leave and 
+accommodations in accordance with the University’s academic and global entry expectations. Students 
+may be asked to share communications about class absences with their Academic Advisor. If a student 
+is sick long-term or experiences a medical issue that prevents class attendance, it is strongly 
+encouraged that they speak with their Academic Advisor (coe-gradadvising@northeastern.edu) to learn 
+more about the Medical Leave of Absence. International students should review the Office of Global 
+Services webpage to understand their visa compliance requirements. 
+Teaching Assistants (TAs) or Instructional Assistants (IAs) will be present at each class to collect 
+student attendance. 
+Late Work Policy 
+Students must submit assignments by the deadline in the time zone noted in the syllabus. Students 
+must communicate with the faculty prior to the deadline if they anticipate work will be submitted late. 
+Work submitted late without prior communication with faculty will not be graded.  
+Absence Because of Religious Beliefs 
+Any student who is unable, because of their religious beliefs, to attend classes or to participate in any 
+examination, study, or work requirement will be provided with an opportunity to make up such 
+examination, study, or work requirement that they may have missed because of such absence on any 
+particular day, provided that such makeup examination or work does not create an unreasonable 
+burden upon the university. Students should make appropriate arrangements with the instructor in 
+advance of the absence, preferably at least two weeks before the religious observance. The University 
+Policy on Instructional Accommodations for Student Religious Observance can be found at: 
+https://policies.northeastern.edu/policy201/ 
+A student seeking an accommodation under this policy must provide a written request to the student’s 
+faculty member: (i) within 14 calendar days from the first day of classes of the academic semester in
+
+Page | 7 
+ 
+which the student is requesting accommodations and (ii) identifying the specific dates the student 
+requests accommodations. 
+If a student is requesting religious accommodations for multiple classes, the student must submit a 
+written request to each of their faculty members.  
+The faculty member will evaluate and respond to all requests to reasonably accommodate a student 
+and may require the student to provide additional information about the request. The faculty member 
+may consult with the Dean for Cultural and Spiritual Life or other appropriate University officials in 
+evaluating the student’s accommodation request. The faculty member may deny an accommodation 
+request if it results in the fundamental alteration of the nature or operation of the academic program or 
+course or creates an undue hardship. The faculty member will provide the student with a written 
+decision regarding the accommodation request.      
+Appeals Procedures: A student may appeal a decision made by the faculty member under this policy by 
+submitting the appeal in writing to the Office of the Dean of the respective school or college of the class 
+the student is seeking accommodations no later than five (5) calendars after the faculty member’s 
+decision on the requested accommodation.  The decision of the Dean or designee will be final. 
+ 
+Course Evaluations 
+Student feedback on their learning experience is valuable and helps improve future courses. We 
+encourage all students to complete the course evaluation surveys when they become available.  
+ 
+Surveys are distributed at both the midterm mark and the end of the term via email and are completely 
+anonymous and confidential. Any questions about the surveys can be directed to SEIS-
+programs@coe.northeastern.edu  
+ 
+SEIS Student Feedback 
+Students who would like to provide the SEIS unit with anonymous feedback on this particular course, 
+Teaching Assistants, Instructional Assistants, professors, or to provide general feedback regarding their 
+program, may do so using this survey: https://neu.co1.qualtrics.com/jfe/form/SV_cTIAbH7ZRaaw0Ki  
+ 
+Academic Integrity  
+A commitment to the principles of academic integrity is essential to the mission of Northeastern 
+University. The promotion of independent and original scholarship ensures that students derive the 
+most from their educational experience and their pursuit of knowledge. Academic dishonesty violates 
+the most fundamental values of an intellectual community and undermines the achievements of the 
+entire University. 
+ 
+As members of the academic community, students must become familiar with their rights and 
+responsibilities. In each course, they are responsible for knowing the requirements and restrictions 
+regarding research and writing, examinations of whatever kind, collaborative work, the use of study 
+aids, the appropriateness of assistance, and other issues. Students are responsible for learning
+
+Page | 8 
+ 
+the conventions of documentation and acknowledgment of sources in their fields. Northeastern 
+University expects students to complete all examinations, tests, papers, creative projects, and 
+assignments of any kind according to the highest ethical standards, as set forth either explicitly or 
+implicitly in this Code or by the direction of instructors.  
+ 
+The following is a broad overview, but not an all-encompassing definition, of what constitutes a violation 
+of academic integrity: 
+ 
+Cheating: The University defines cheating as using or attempting to use unauthorized materials, 
+information, or study aids in any academic exercise. When completing any academic assignment, a 
+student shall rely on their own mastery of the subject. 
+ 
+Fabrication: The University defines fabrication as falsification, misrepresentation, or invention of any 
+information, data, or citation in an academic exercise. 
+ 
+Plagiarism: The University defines plagiarism as using as one’s own the words, ideas, data, code, or 
+other original academic material of another without providing proper citation or attribution. Plagiarism 
+can apply to any assignment, either final or drafted copies, and it can occur either accidentally or 
+deliberately. Claiming that one has “forgotten” to document ideas or material taken from another source 
+does not exempt one from plagiarizing. 
+ 
+Unauthorized Collaboration: The University defines unauthorized collaboration as instances when 
+students submit individual academic works that are substantially similar to one another. While several 
+students may have the same source material, any analysis, interpretation, or reporting of data required 
+by an assignment must be each individual’s independent work unless the instructor has explicitly 
+granted permission for group work. 
+ 
+Participation in Academically Dishonest Activities: The University defines participation in academically 
+dishonest activities as any action taken by a student with the intention of gaining an unfair advantage 
+over other students. 
+ 
+Facilitating Academic Dishonesty: The University defines facilitating academic dishonesty as 
+intentionally or knowingly helping or contributing to the violation of any provision of this policy. 
+ 
+Please visit https://osccr.sites.northeastern.edu/academic-integrity-policy/ to access the full academic 
+integrity policy. 
+ 
+University Health and Counseling Services 
+As a student enrolled in this course, you are fully responsible for assignments, work, and course 
+materials as outlined in this syllabus and in the classroom. Over the course of the semester if you 
+experience any health issues, please contact UHCS.
+
+Page | 9 
+ 
+For more information, visit https://www.northeastern.edu/uhcs.  
+ 
+Student Accommodations/Disability Access Services (DAS) 
+Northeastern University and Disability Access Services (DAS) are committed to providing disability 
+services that enable students who qualify under Section 504 of the REHABILITATION ACT and THE 
+AMERICANS WITH DISABILITIES ACT AMENDMENTS ACT (ADAAA) to participate fully in the activities 
+of the university. To receive accommodations through DAS, students must provide documentation of a 
+disability that demonstrates a current substantial limitation. Accommodations are approved based on a 
+review of the information that is submitted and reviews are done on a case-by-case basis. 
+If the course is conducted in an on-ground (in-person) format, students are expected to attend class 
+physically as scheduled. Professors are not required to provide virtual attendance links unless a 
+student has documented accommodation approved by the Disability Access Services (DAS) office 
+and their Academic Advisor. If a student requires accommodation for remote participation, they must 
+submit a formal request through the Disability Office and coordinate with their Academic Advisor 
+prior to the course start date. 
+For more information, visit https://disabilityaccessservices.sites.northeastern.edu/  
+ 
+Office of Global Services 
+As an F-1, J-1, or Study Permit student, you must meet certain obligations in order to maintain lawful 
+nonimmigrant status. Maintaining status is necessary in order to retain eligibility for the benefits of F-1 
+or J-1 status, such as employment authorization and program extension, and can be crucial to a 
+successful application for a change or adjustment of nonimmigrant status in the future. Failure to 
+maintain your nonimmigrant status can result in serious problems with immigration and could lead to 
+deportation from the U.S. or Canada. 
+ 
+Students must maintain on-ground presence throughout the academic term. At Northeastern, there are 
+four different defined instructional methods: Traditional, Hybrid, Live Cast, and Online. Traditional, 
+Hybrid, and Live Cast courses meet the Visas’ on-ground presence requirements. Online courses do 
+not meet the Visas’ on-ground presence requirements. 
+ 
+Students enrolled in Summer courses should adhere to OGS guidelines on maintaining status during 
+the Summer term.  
+ 
+For more information please visit, https://international.northeastern.edu/ogs/current-
+students/understanding-visa-requirements/guidelines-on-maintaining-status/  
+ 
+Library Services  
+The Northeastern University Library is at the hub of campus intellectual life. Resources include over 
+900,000 print volumes, 206,500 e-books, and 70,225 electronic journals.
+
+Page | 10 
+ 
+ 
+For more information and for education specific resources, visit https://library.northeastern.edu 
+Network Campus Library Services: Northeastern University Library Global Campus Portals  
+ 
+24/7 Canvas Technical Help  
+For immediate technical support for Canvas, call 617-373-4357 or email help@northeastern.edu 
+Canvas Student Resources:  https://canvas.northeastern.edu/student-resources/  
+For assistance with my Northeastern e-mail, and basic technical support:  
+Visit ITS at https://its.northeastern.edu  
+Email: help@northeastern.edu  
+ITS Customer Service Desk: 617-373-4357 
+Outreach, Engagement, Belonging 
+Northeastern University is committed to fostering a community of belonging, which is essential to the 
+advancement of Northeastern University’s mission of teaching and research. Our university is stronger 
+as a result of the varied backgrounds, experiences, and perspectives that all members of our global 
+community bring to the pursuit of knowledge. Embracing this pluralism is not the work of one office, 
+department, or academic unit. It is a shared responsibility that spans disciplines and boundaries. By 
+harnessing the power of our differences, we will continue to light the path to bold new ideas and life-
+changing discoveries.  
+It is my intention that students from all backgrounds and perspectives will be well served by this course, 
+and that the diverse experiences that students bring to this class will be viewed as an asset. I welcome 
+individuals of all ages, backgrounds, beliefs, ethnicities, genders, gender identities, gender expressions, 
+national origins, religious affiliations, sexual orientations, socioeconomic background, family education 
+level, ability – and other visible and nonvisible differences. All members of this class are expected to 
+contribute to a respectful, welcoming and belonging environment for every other member of the class. 
+Your suggestions are encouraged and appreciated. 
+Please visit Belonging at Northeastern – Northeastern Provost for complete information. 
+ 
+Policy on Sexual and Gender-Based Harassment and Title IX  
+Northeastern University prohibits sex discrimination, sexual harassment, sexual assault, dating violence, 
+domestic violence, stalking, sexual exploitation, gender-based harassment, and retaliation. The Policy 
+on Sexual and Gender-Based Harassment and Title IX (https://policies.northeastern.edu/policy104/) 
+describes how the university responds to reports of this conduct and sets out the rights and 
+responsibilities of everyone involved. It applies to students, faculty, staff, volunteers, guests, alumni, and 
+third parties participating in university programs or activities, including admission and employment. The
+
+Page | 11 
+ 
+university can also address conduct that occurs on co-op or in other external work settings when the 
+effects reach a student's education here.  
+All university employees other than designated Confidential Employees, including faculty and teaching 
+assistants, must report information about possible violations to the Office for University Equity and 
+Compliance. Confidential resources are available to students who want to speak with someone who is 
+not required to report. These include University Health and Counseling Services, the Sexual Violence 
+Resource Center, and Confidential Resource Advising, reachable at 617-373-4459 through the Office of 
+Prevention and Education.  
+  
+Students who are pregnant or have a related condition may request reasonable modifications, including 
+schedule changes, extensions on coursework, and rescheduled exams, through the Title IX Coordinator 
+or Disability Access Services.  
+Reports may be made to OUEC at https://ouec.northeastern.edu, ouec@northeastern.edu, or 
+617.373.4644. A full list of reporting options and confidential resources appears at 
+https://ouec.northeastern.edu/resources/. For emergencies, contact NUPD at 617-373-3333.
+

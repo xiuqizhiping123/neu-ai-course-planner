@@ -1,0 +1,188 @@
+{
+  "inputs": {
+    "catalog/info.html": "20261214T234220.087068Z",
+    "catalog/csye.html": "20261214T234220.087068Z",
+    "catalog/damg.html": "20261214T234220.087068Z",
+    "catalog/tele.html": "20261214T234220.087068Z",
+    "catalog/must.html": "20261214T234220.087068Z",
+    "catalog/encp.html": "20261214T234220.087068Z",
+    "catalog/ms-ses-boston.html": "20261214T234220.087068Z",
+    "catalog/ms-is-boston.html": "20261214T234220.087068Z",
+    "catalog/ms-is-arlington.html": "20261214T234220.087068Z",
+    "catalog/ms-is-miami.html": "20261214T234220.087068Z",
+    "catalog/ms-is-portland.html": "20261214T234220.087068Z",
+    "catalog/ms-is-seattle.html": "20261214T234220.087068Z",
+    "catalog/ms-is-silicon-valley.html": "20261214T234220.087068Z",
+    "catalog/ms-is-toronto.html": "20261214T234220.087068Z",
+    "catalog/ms-is-vancouver.html": "20261214T234220.087068Z",
+    "banner/INFO-term.json": "20261211T012317.968512Z",
+    "banner/INFO-00000.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35409.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35411.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35412.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35413.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35414.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35415.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35417.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35419.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35424.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35425.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35426.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35427.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35428.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35429.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35430.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35433.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35437.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35439.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35444.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35447.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35451.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35452.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35458.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35460.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35463.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35465.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35467.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35468.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35475.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35476.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35477.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35496.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35498.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35502.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35512.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35517.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35529.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-37130.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-37229.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-38699.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-40008.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-40009.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-40011.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-40012.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-40015.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-42003.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-42124.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-42127.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-42128.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-42129.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-42241.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-42277.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-42369.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-42568.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-42675.json": "20261211T012317.968512Z",
+    "banner/CSYE-term.json": "20261211T012317.968512Z",
+    "banner/CSYE-00000.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35332.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35336.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35339.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35340.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35343.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35348.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35350.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35356.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35362.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35363.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35365.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35367.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-37272.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-37604.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-38984.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-40001.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-42112.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-42115.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-42173.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-42560.json": "20261211T012317.968512Z",
+    "banner/DAMG-term.json": "20261211T012317.968512Z",
+    "banner/DAMG-00000.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35371.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35372.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35374.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35379.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35383.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35387.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35394.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35395.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35396.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-40004.json": "20261211T012317.968512Z",
+    "banner/TELE-term.json": "20261211T012317.968512Z",
+    "banner/TELE-00000.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-35534.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-42569.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-42612.json": "20261211T012317.968512Z",
+    "banner/MUST-term.json": "20261211T012317.968512Z",
+    "banner/MUST-00000.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-31166.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-31695.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-31725.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-39798.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-39799.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-42133.json": "20261211T012317.968512Z",
+    "banner/faculty-202730-42177.json": "20261211T012317.968512Z",
+    "catalog/ms-ses-arlington.html": "20261214T234220.087068Z",
+    "catalog/ms-ses-toronto.html": "20261214T234220.087068Z"
+  },
+  "corrections": {
+    "course_rules": [
+      {
+        "course_code": "DAMG 7325",
+        "field": "prerequisites",
+        "expected_raw": [
+          "DAMG 6105 with a minimum grade of B ; (DAMG 6210 with a minimum grade of B or INFO 6210 with a minimum grade of B )"
+        ],
+        "expression": {
+          "op": "AND",
+          "requirements": [
+            {
+              "course": "DAMG 6105",
+              "min_grade": "B",
+              "allow_concurrent": false
+            },
+            {
+              "op": "OR",
+              "requirements": [
+                {
+                  "course": "DAMG 6210",
+                  "min_grade": "B",
+                  "allow_concurrent": false
+                },
+                {
+                  "course": "INFO 6210",
+                  "min_grade": "B",
+                  "allow_concurrent": false
+                }
+              ]
+            }
+          ]
+        },
+        "reason": "Interpreted the catalog semicolon as AND and the parenthesized OR as a choice between DAMG 6210 and INFO 6210. All prerequisites used to satisfy the rule must be completed with a grade of B or higher."
+      },
+      {
+        "course_code": "MUST 5510",
+        "field": "prerequisites",
+        "expected_raw": [
+          "MUST 2431 with a minimum grade of C or graduate program admission"
+        ],
+        "expression": null,
+        "reason": "The 2026–2027 MUST catalog (https://catalog.northeastern.edu/course-descriptions/must/) accepts graduate program admission as an alternative. This release serves admitted graduate students."
+      },
+      {
+        "course_code": "MUST 5520",
+        "field": "prerequisites",
+        "expected_raw": [
+          "MUST 2431 with a minimum grade of C or graduate program admission"
+        ],
+        "expression": null,
+        "reason": "The 2026–2027 MUST catalog (https://catalog.northeastern.edu/course-descriptions/must/) accepts graduate program admission as an alternative. This release serves admitted graduate students."
+      }
+    ],
+    "external_courses": [
+      {
+        "course_code": "INFO 6210",
+        "evidence": "https://registrar.northeastern.edu/wp-content/uploads/sites/9/catgrad1516.pdf",
+        "reason": "The 2015–2016 Graduate Catalog lists INFO 6210, and the current catalog still accepts it as a prerequisite option for DAMG 7370 with a minimum grade of B. Use this course code only to verify completed coursework on historical transcripts."
+      }
+    ]
+  }
+}

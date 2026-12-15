@@ -1,0 +1,342 @@
+Page | 1 
+ 
+ 
+TELE 5350: TELECOM & NETWORK INFRASTRUCTURE  
+SPRING 2027 
+ 
+Course Information  
+Course Title: Telecom & Network Infrastructure 
+Course Number: TELE 5350  
+Term and Year: Spring 2027 
+Credit Hour: 4SH 
+CRN: 35534 
+Course Format: Lecture 
+ 
+Instructor Information  
+Full Name: Peter O’Reilly 
+Email Address: p.oreilly@northeastern.edu 
+Office Hours: Wed 3-4pm or by request 
+ 
+Instructor Biography 
+Ph.D. in electrical engineering from the Georgia Institute of Technology, M.S. degrees in Applied Mathematics 
+and Electrical Engineering from Georgia Tech and Colorado State University, respectively, and B.E. degree (First 
+Hons) in electrical engineering from University College Dublin.  Dr O’Reilly worked at GTE Laboratories and 
+Verizon Communications from 1983 to 2001, where he was a Member of Technical Staff, Department Manager 
+and Director, responsible for carrying out and directing R&D in many areas of telecommunications technology, 
+architecture and services.  He joined Northeastern as a Program Director in 2002 to develop and lead a new MS 
+program in telecommunications.  He is currently a Teaching Professor in the SEIS unit in the College of 
+Engineering at Northeastern.  Dr O’Reilly is a Life Senior Member of the IEEE.  
+ 
+Teaching Assistant Information 
+Full Name: unknown 
+Email Address:unknown 
+Office Hours: TBD 
+ 
+Course Prerequisites  
+TELE 5330, Data Networking 
+ 
+Course Description  
+Provides in-depth treatment of the wireline and wireless infrastructure of the network supporting all 
+telecommunication, internet, and enterprise applications.  Covers the basics of communications—source 
+coding, baseband and broadband modulation and transmission, channel coding, spread -spectrum, 
+multiuser radio communications, radio link analysis, and propagation.  Also covers the wireline core
+
+Page | 2 
+ 
+network—digital and optical transmission, framing, network synchronization, asynchronous and 
+synchronous multiplexing, cross connects, SONET/SDH, DWDM, OTN, protection switching, and network 
+availability. A ddresses wireline (DSL, digital cable, FTTx, PONs) and wireless access (cellular, Wi-Fi), 
+frequency reuse, and handoff.  Also addresses support of data transport (switched Ethernet, VLAN, IP, 
+MPLS) and application networks (PSTN, mobile core, internet, IPTV, and virtual networks). 
+ 
+Course Learning Outcomes 
+1. An ability to identify, formulate, and solve complex engineering problems. 
+2. An ability to explain and apply engineering design principles, as appropriate to the program’s 
+educational objectives. 
+3. An ability to produce solutions that meet specified end-user needs with consideration of economic 
+factors, and, where relevant, factors related to public policy, safety, and the environment. 
+4. An ability to design and analyze communications networks (at all levels from optical to IP) to 
+ensure the core infrastructure provides high performance and high availability 
+5. An ability to design, and manage complex physical and virtual network environments using a range 
+of network protocols   
+ 
+Required Tools and Course Textbooks.  
+There is no required textbook for this course. Detailed class notes are provided on Canvas.  
+ 
+Course Schedule/Topics Covered.  
+ 
+ Course Overview – overview of network infrastructure; layers, course methodology (~1 class) 
+ 
+ Introductory Topics – review of basic concepts of communications & networking; GPS and 
+network clocks; availability & protection switching (~2 classes) 
+ 
+ Digital Communications Layer – review of waveform coding, baseband & bandpass digital 
+communications; basics of OFDM; optical communications & networks; optical layer protection; 
+terrestrial radio communications, propagation models; cells and spectrum reuse, wireless 
+multiaccess (~9 classes) 
+ 
+ Transmission Layer – synchronous & asynchronous transmission, framing in synchronous 
+networks, plesiochronous systems, network synchronization, SyncE, 1588v2; SONET/SDH & OTN 
+transmission networks; protection in transmission networks (~6 classes) 
+ 
+ Data Convergence Layer – payload framing & mapping, GFP; rate adaptation, data link protocols 
+(~1 class) 
+ 
+ Forwarding Layer – tunneling, forwarding technologies: Ethernet, MPLS, Segment Routing (SR-
+MPLS & SRv6), VPNs; Forwarding layer protection: FRR protection in MPLS & SR-MPLS, Ethernet 
+ring protection (~5 classes)
+
+Page | 3 
+ 
+ 
+Assignment Grading 
+ 
+Please insert all assignment grades and weights for the course.  Example below: 
+• Assignments & Class Participation  – 10% 
+• Student Presentations – 15% 
+• Midterm Exam – 35% 
+• Final Exam – 40%  
+ 
+Grading Scale 
+ 
+ 
+ 
+80-100% A 
+60-69.9% B+ 30-39.9% C+  
+ 
+ 
+ 
+9.9% or below F 
+50-59.9% B 20-29.9% C 
+70-79.9% A- 40-49.9% B- 10-19.9% C- 
+ 
+Incomplete Grades 
+ 
+An incomplete grade may be reported by the instructor when a student has failed to complete a major 
+component of a required course, such as homework, a quiz or final examination, a term paper, or a 
+laboratory project. Students may make up an incomplete grade by satisfying the requirements of the 
+instructor. Be aware that instructors’ policies on the granting of incomplete grades may vary and that the 
+final decision on an incomplete grade is up to the instructor. Instructors may deny requests for an 
+incomplete grade. If the missing assignment(s) have not been submitted to the instructor within 30 days 
+from the end of the term in which the course was offered, or the agreed upon due date, the grade entered 
+will reflect the student’s grade in the course for the work completed and the missing assignments receiving 
+no credit toward the final grade. 
+ 
+Generative AI Policy  
+ 
+No use of generative AI is permitted in this course in homework assignments, student presentations or in-
+class exams. 
+ 
+Attendance/Late Work Policy  
+ 
+Attendance Policy 
+Students are expected to inform their instructors of any absences in advance of the class; if a student is 
+sick long-term or experiences a medical issue that prevents class attendance, it is strongly encouraged 
+that they speak with their Academic Advisor (coe-mgen-gradadvising@northeastern.edu) to learn more 
+about the Medical Leave of Absence. Should a student anticipate being unable to attend 3 or more 
+classes, they should discuss their situation with their Academic Advisor to explore other types of leave in 
+accordance with the University's academic and global entry expectations. International students should 
+review the Office of Global Services webpage to understand their visa compliance requirements.
+
+Page | 4 
+ 
+ 
+Late Work Policy 
+Students must submit assignments by the deadline. Students must communicate with the faculty prior to 
+the deadline if they anticipate work will be submitted late. Work submitted late without prior 
+communication with faculty will not be graded. 
+Absence Because of Religious Beliefs:  
+ 
+Any student who is unable, because of their religious beliefs, to attend classes or to participate in any 
+examination, study, or work requirement will be provided with an opportunity to make up such 
+examination, study, or work requirement that they may have missed because of such absence on any 
+particular day, provided that such makeup examination or work does not create an unreasonable burden 
+upon the university. Students should make appropriate arrangements with the instructor in advance of the 
+absence, preferably at least two weeks before the religious observance. The University Policy on 
+Instructional Accommodations for Student Religious Observance can be found 
+at: https://policies.northeastern.edu/policy201/ 
+ 
+Course Evaluations 
+ 
+Student feedback on their learning experience is valuable and helps improve future courses. We 
+encourage all students to complete the course evaluation surveys when they become available. 
+ 
+Surveys are distributed at both the midterm mark and the end of the term via email and are completely 
+anonymous and confidential. Any questions about the surveys can be directed to mgen-
+programs@coe.northeastern.edu 
+ 
+SEIS Student Feedback 
+ 
+Students who would like to provide the SEIS unit with anonymous feedback on this particular course, 
+Teaching Assistants, Instructional Assistants, professors, or to provide general feedback regarding their 
+program, may do so using this survey: https://neu.co1.qualtrics.com/jfe/form/SV_cTIAbH7ZRaaw0Ki 
+ 
+Academic Integrity  
+ 
+A commitment to the principles of academic integrity is essential to the mission of Northeastern 
+University. The promotion of independent and original scholarship ensures that students derive the most 
+from their educational experience and their pursuit of knowledge. Academic dishonesty violates the most 
+fundamental values of an intellectual community and undermines the achievements of the entire 
+University. 
+ 
+As members of the academic community, students must become familiar with their rights and 
+responsibilities. In each course, they are responsible for knowing the requirements and restrictions 
+regarding research and writing, examinations of whatever kind, collaborative work, the use of study aids, 
+the appropriateness of assistance, and other issues. Students are responsible for learning the conventions 
+of documentation and acknowledgment of sources in their fields. Northeastern University expects 
+students to complete all examinations, tests, papers, creative projects, and assignments of any kind
+
+Page | 5 
+ 
+according to the highest ethical standards, as set forth either explicitly or implicitly in this Code or by the 
+direction of instructors. 
+ 
+The following is a broad overview, but not an all-encompassing definition, of what constitutes a violation of 
+academic integrity: 
+ 
+Cheating: The University defines cheating as using or attempting to use unauthorized materials, 
+information, or study aids in any academic exercise. When completing any academic assignment, a 
+student shall rely on their own mastery of the subject. 
+ 
+Fabrication: The University defines fabrication as falsification, misrepresentation, or invention of any 
+information, data, or citation in an academic exercise. 
+ 
+Plagiarism: The University defines plagiarism as using as one’s own the words, ideas, data, code, or other 
+original academic material of another without providing proper citation or attribution. Plagiarism can apply 
+to any assignment, either final or drafted copies, and it can occur either accidentally or deliberately. 
+Claiming that one has “forgotten” to document ideas or material taken from another source does not 
+exempt one from plagiarizing. 
+ 
+Unauthorized Collaboration: The University defines unauthorized collaboration as instances when 
+students submit individual academic works that are substantially similar to one another. While several 
+students may have the same source material, any analysis, interpretation, or reporting of data required by 
+an assignment must be each individual’s independent work unless the instructor has explicitly granted 
+permission for group work. 
+ 
+Participation in Academically Dishonest Activities: The University defines participation in academically 
+dishonest activities as any action taken by a student with the intention of gaining an unfair advantage over 
+other students. 
+ 
+Facilitating Academic Dishonesty: The University defines facilitating academic dishonesty as intentionally 
+or knowingly helping or contributing to the violation of any provision of this policy. 
+ 
+Please note: Any student who is found cheating in an exam or test will receive an automatic F for this 
+course.  
+ 
+Go to http://www.northeastern.edu/osccr/academic-integrity-policy/ to access the full academic integrity 
+policy. 
+ 
+University Health and Counseling Services 
+ 
+As a student enrolled in this course, you are fully responsible for assignments, work, and course materials 
+as outlined in this syllabus and in the classroom. Over the course of the semester if you experience any 
+health issues, please contact UHCS.  
+ 
+For more information, visit https://www.northeastern.edu/uhcs.
+
+Page | 6 
+ 
+Student Accommodations/Disability Access Services (DAS) 
+ 
+Northeastern University and Disability Access Services (DAS) are committed to providing disability services 
+that enable students who qualify under Section 504 of the REHABILITATION ACT and THE AMERICANS 
+WITH DISABILITIES ACT AMENDMENTS ACT (ADAAA) to participate fully in the activities of the university. To 
+receive accommodations through DAS, students must provide documentation of a disability that 
+demonstrates a current substantial limitation. Accommodations are approved based on a review of the 
+information that is submitted and reviews are done on a case-by-case basis. 
+ 
+If the course is conducted in an on-ground (in-person) format, students are expected to attend class 
+physically as scheduled. Professors are not required to provide virtual attendance links unless a 
+student has documented accommodation approved by the Disability Access Services (DAS) office and 
+their Academic Advisor. If a student requires accommodation for remote participation, they must submit 
+a formal request through the Disability Office and coordinate with their Academic Advisor prior to the 
+course start date.  
+ 
+For more information, visit https://disabilityaccessservices.sites.northeastern.edu/ 
+ 
+Office of Global Services 
+ 
+As an F-1, J-1, or Study Permit student, you must meet certain obligations in order to maintain lawful 
+nonimmigrant status. Maintaining status is necessary in order to retain eligibility for the benefits of F-1 or J-
+1 status, such as employment authorization and program extension, and can be crucial to a successful 
+application for a change or adjustment of nonimmigrant status in the future. Failure to maintain your 
+nonimmigrant status can result in serious problems with immigration and could lead to deportation from 
+the U.S. or Canada. 
+ 
+Students must maintain on-ground presence throughout the academic term. At Northeastern, there are 
+four different defined instructional methods: Traditional, Hybrid, Live Cast, and Online. Traditional, Hybrid, 
+and Live Cast courses meet the Visas’ on-ground presence requirements.  Online courses do not meet 
+the Visas’ on-ground presence requirements. 
+ 
+Students enrolled in Summer courses should adhere to OGS guidelines on maintaining status during the 
+Summer term. 
+ 
+For more information please visit https://international.northeastern.edu/ogs/current-
+students/understanding-visa-requirements/guidelines-on-maintaining-status/ 
+ 
+Library Services  
+ 
+The Northeastern University Library is at the hub of campus intellectual life. Resources include over 
+900,000 print volumes, 206,500 e-books, and 70,225 electronic journals. 
+ 
+For more information and for education specific resources, visit https://library.northeastern.edu 
+Network Campus Library Services: Northeastern University Library Global Campus Portals
+
+Page | 7 
+ 
+24/7 Canvas Technical Help  
+ 
+For immediate technical support for Canvas, call 617-373-4357 or email help@northeastern.edu 
+Canvas Student Resources:  https://canvas.northeastern.edu/student-resources/  
+For assistance with my Northeastern e-mail, and basic technical support:  
+Visit ITS at https://its.northeastern.edu  
+Email: help@northeastern.edu  
+ITS Customer Service Desk: 617-373-4357 
+ 
+Outreach, Engagement, Belonging 
+ 
+Northeastern University is committed to fostering a community of belonging, which is essential to the 
+advancement of Northeastern University’s mission of teaching and research.  Our university is stronger as 
+a result of the varied backgrounds, experiences, and perspectives that all members of our global 
+community bring to the pursuit of knowledge.  Embracing this pluralism is not the work of one office, 
+department, or academic unit. It is a shared responsibility that spans disciplines and boundaries.   By 
+harnessing the power of our differences, we will continue to light the path to bold new ideas and life-
+changing discoveries. 
+ 
+It is my intention that students from all backgrounds and perspectives will be well served by this course, 
+and that the diverse experiences that students bring to this class will be viewed as an asset.  I welcome 
+individuals of all ages, backgrounds, beliefs, ethnicities, genders, gender identities, gender expressions, 
+national origins, religious affiliations, sexual orientations, socioeconomic background, family education 
+level, ability – and other visible and nonvisible differences.  All members of this class are expected to 
+contribute to a respectful, welcoming and belonging environment for every other member of the class. 
+Your suggestions are encouraged and appreciated.  Please visit Belonging at Northeastern – Northeastern 
+Provost for complete information. 
+ 
+Policy on Sexual and Gender-Based Harassment and Title IX   
+ 
+Northeastern University prohibits sex discrimination, sexual harassment, sexual assault, dating violence, 
+domestic violence, stalking, sexual exploitation, gender-based harassment, and retaliation. The Policy on 
+Sexual and Gender-Based Harassment and Title IX (https://policies.northeastern.edu/policy104/) 
+describes how the university responds to reports of this conduct and sets out the rights and 
+responsibilities of everyone involved. It applies to students, faculty, staff, volunteers, guests, alumni, and 
+third parties participating in university programs or activities, including admission and employment. The 
+university can also address conduct that occurs on co-op or in other external work settings when the 
+effects reach a student's education here.   
+ 
+All university employees other than designated Confidential Employees, including faculty and teaching 
+assistants, must report information about possible violations to the Office for University Equity and 
+Compliance. Confidential resources are available to students who want to speak with someone who is not 
+required to report. These include University Health and Counseling Services, the Sexual Violence Resource 
+Center, and Confidential Resource Advising, reachable at 617-373-4459 through the Office of Prevention 
+and Education.
+
+Page | 8 
+ 
+Students who are pregnant or have a related condition may request reasonable modifications, including 
+schedule changes, extensions on coursework, and rescheduled exams, through the Title IX Coordinator or 
+Disability Access Services.  
+  
+Reports may be made to OUEC at https://ouec.northeastern.edu, ouec@northeastern.edu, or 
+617.373.4644. A full list of reporting options and confidential resources appears at 
+https://ouec.northeastern.edu/resources/. For emergencies, contact NUPD at 617-373-3333.
+

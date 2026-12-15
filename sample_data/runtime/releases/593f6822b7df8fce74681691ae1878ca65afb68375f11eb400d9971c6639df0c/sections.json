@@ -1,0 +1,4979 @@
+[
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35332",
+    "course_code": "CSYE 6200",
+    "section_number": "02",
+    "campus": "Boston",
+    "instructors": [
+      "Peters, Daniel"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 24,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "friday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Ryder Hall",
+        "room": "296",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "35332"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35336",
+    "course_code": "CSYE 6200",
+    "section_number": "06",
+    "campus": "Arlington",
+    "instructors": [
+      "Mengistu, Tessema"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 5,
+    "seats_available": 5,
+    "waitlist_available": 0,
+    "meetings": [
+      {
+        "days": [
+          "tuesday"
+        ],
+        "start_time": "10:00",
+        "end_time": "13:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "35336"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "40001",
+    "course_code": "CSYE 6200",
+    "section_number": "07",
+    "campus": "Toronto",
+    "instructors": [
+      "Badreldin, Omar"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 15,
+    "seats_available": 13,
+    "waitlist_available": 0,
+    "meetings": [
+      {
+        "days": [
+          "friday"
+        ],
+        "start_time": "12:00",
+        "end_time": "15:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Toronto, Canada",
+        "building": "375 Queen Street, Toronto",
+        "room": "504",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "40001"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35339",
+    "course_code": "CSYE 6220",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Ozbek, Yusuf"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 30,
+    "waitlist_available": 0,
+    "meetings": [
+      {
+        "days": [
+          "wednesday",
+          "friday"
+        ],
+        "start_time": "11:45",
+        "end_time": "13:25",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Ryder Hall",
+        "room": "296",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "35339"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35340",
+    "course_code": "CSYE 6225",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Parikh, Tejas"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 9,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Richards Hall",
+        "room": "226",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "35340"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35343",
+    "course_code": "CSYE 6225",
+    "section_number": "05",
+    "campus": "Arlington",
+    "instructors": [
+      "Chen, Yuze"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 20,
+    "seats_available": 13,
+    "waitlist_available": 10,
+    "meetings": [
+      {
+        "days": [
+          "tuesday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "35343"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35344",
+    "course_code": "CSYE 6225",
+    "section_number": "02",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBEN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 28,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "35344"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "38984",
+    "course_code": "CSYE 6225",
+    "section_number": "10",
+    "campus": "Portland",
+    "instructors": [
+      "Sheldon, James"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 20,
+    "seats_available": 19,
+    "waitlist_available": 10,
+    "meetings": [
+      {
+        "days": [
+          "friday"
+        ],
+        "start_time": "13:00",
+        "end_time": "16:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Portland, Maine",
+        "building": "Roux Institute 100 Fore St.",
+        "room": "218",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "38984"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35345",
+    "course_code": "CSYE 6230",
+    "section_number": "01",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBEN",
+      "MTOR",
+      "MVAN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 24,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday"
+        ],
+        "start_time": "19:00",
+        "end_time": "22:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "35345"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "37604",
+    "course_code": "CSYE 6300",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Peters, Daniel"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 8,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Ryder Hall",
+        "room": "155",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "37604"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "37605",
+    "course_code": "CSYE 6300",
+    "section_number": "02",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBEN",
+      "MTOR",
+      "MVAN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 25,
+    "seats_available": 21,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday"
+        ],
+        "start_time": "13:35",
+        "end_time": "16:55",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "37605"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35348",
+    "course_code": "CSYE 7105",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Liu, Handan"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 28,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday",
+          "friday"
+        ],
+        "start_time": "13:35",
+        "end_time": "15:15",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Ryder Hall",
+        "room": "431",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "35348"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35350",
+    "course_code": "CSYE 7200",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Hillyard, Robin"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 29,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday",
+          "thursday"
+        ],
+        "start_time": "11:45",
+        "end_time": "13:25",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Snell Library",
+        "room": "125",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "35350"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42560",
+    "course_code": "CSYE 7220",
+    "section_number": "02",
+    "campus": "Boston",
+    "instructors": [
+      "Konstantopoulos, Constantin"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 30,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday",
+          "thursday"
+        ],
+        "start_time": "11:45",
+        "end_time": "13:25",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Ryder Hall",
+        "room": "235",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "42560"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35353",
+    "course_code": "CSYE 7230",
+    "section_number": "01",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBEN",
+      "MTOR"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 7,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "saturday"
+        ],
+        "start_time": "12:00",
+        "end_time": "15:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "35353"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42173",
+    "course_code": "CSYE 7230",
+    "section_number": "02",
+    "campus": "Arlington",
+    "instructors": [
+      "Claster, William"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 20,
+    "seats_available": 19,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "wednesday"
+        ],
+        "start_time": "10:30",
+        "end_time": "13:50",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "42173"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35356",
+    "course_code": "CSYE 7280",
+    "section_number": "02",
+    "campus": "Boston",
+    "instructors": [
+      "Chawla, Vishal"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 25,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "wednesday"
+        ],
+        "start_time": "18:10",
+        "end_time": "21:40",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Hurtig Hall",
+        "room": "308",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "35356"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35362",
+    "course_code": "CSYE 7374",
+    "section_number": "04",
+    "campus": "Boston",
+    "instructors": [
+      "Ozbek, Yusuf"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 25,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Hurtig Hall",
+        "room": "308",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "35362"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35363",
+    "course_code": "CSYE 7374",
+    "section_number": "05",
+    "campus": "Silicon Valley",
+    "instructors": [
+      "Alomari, Raja"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 22,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday"
+        ],
+        "start_time": "15:00",
+        "end_time": "18:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Silicon Valley, CA",
+        "building": "Northeastern San Jose",
+        "room": "1011",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "35363"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "37272",
+    "course_code": "CSYE 7374",
+    "section_number": "06",
+    "campus": "Arlington",
+    "instructors": [
+      "Claster, William"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 28,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "10:00",
+        "end_time": "13:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "37272"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42112",
+    "course_code": "CSYE 7374",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Hillyard, Robin"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 27,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday"
+        ],
+        "start_time": "11:45",
+        "end_time": "13:25",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Hastings Suite",
+        "room": "108",
+        "type": "Class"
+      },
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "14:50",
+        "end_time": "16:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Hastings Suite",
+        "room": "108",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "42112"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42114",
+    "course_code": "CSYE 7374",
+    "section_number": "07",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBEN",
+      "MTOR",
+      "MVAN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 8,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "12:30",
+        "end_time": "15:50",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "42114"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35365",
+    "course_code": "CSYE 7380",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Yu, Chen-Hsiang"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 25,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "friday"
+        ],
+        "start_time": "11:45",
+        "end_time": "15:05",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Richards Hall",
+        "room": "228",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "35365"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35367",
+    "course_code": "CSYE 7380",
+    "section_number": "03",
+    "campus": "Boston",
+    "instructors": [
+      "Zhao, Yizhen"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 13,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "16:35",
+        "end_time": "20:05",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Ryder Hall",
+        "room": "153",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "35367"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35369",
+    "course_code": "CSYE 7380",
+    "section_number": "06",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBEN",
+      "MTOR",
+      "MVAN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 20,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "wednesday"
+        ],
+        "start_time": "13:35",
+        "end_time": "16:55",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "35369"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42115",
+    "course_code": "CSYE 7380",
+    "section_number": "07",
+    "campus": "Vancouver",
+    "instructors": [
+      "Alsaleh, Rushdi"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 27,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday"
+        ],
+        "start_time": "16:00",
+        "end_time": "19:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Vancouver, Canada",
+        "building": "West Georgia",
+        "room": "1515",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/CSYE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=CSYE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:32.440751+00:00",
+      "sha256": "eac4b5a78740dcd29fd4c6dd70c98ffe54c15b8faaadefbe7b6a6b4b8a5c4728",
+      "record": "42115"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35371",
+    "course_code": "DAMG 6105",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Pan, Hong"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 25,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "18:10",
+        "end_time": "21:40",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Dodge Hall",
+        "room": "140",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/DAMG-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=DAMG&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:35.981196+00:00",
+      "sha256": "ea49e233ff1d4d0385b3ccc7dc2e7e9ee94cbaa311e3cfecb68fc8aab3d0b201",
+      "record": "35371"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35372",
+    "course_code": "DAMG 6105",
+    "section_number": "02",
+    "campus": "Seattle",
+    "instructors": [
+      "Hariharan, Ramkumar"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 28,
+    "seats_available": 23,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday"
+        ],
+        "start_time": "10:35",
+        "end_time": "13:55",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Seattle, WA",
+        "building": "401 Terry Ave",
+        "room": "143",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/DAMG-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=DAMG&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:35.981196+00:00",
+      "sha256": "ea49e233ff1d4d0385b3ccc7dc2e7e9ee94cbaa311e3cfecb68fc8aab3d0b201",
+      "record": "35372"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "40004",
+    "course_code": "DAMG 6105",
+    "section_number": "05",
+    "campus": "Toronto",
+    "instructors": [
+      "Zheng, Zheng"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 27,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "wednesday"
+        ],
+        "start_time": "17:30",
+        "end_time": "20:50",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Toronto, Canada",
+        "building": "375 Queen Street, Toronto",
+        "room": "504",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/DAMG-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=DAMG&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:35.981196+00:00",
+      "sha256": "ea49e233ff1d4d0385b3ccc7dc2e7e9ee94cbaa311e3cfecb68fc8aab3d0b201",
+      "record": "40004"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35374",
+    "course_code": "DAMG 6210",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Montrond, Manuel"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 18,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday"
+        ],
+        "start_time": "18:10",
+        "end_time": "21:40",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Hurtig Hall",
+        "room": "310",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/DAMG-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=DAMG&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:35.981196+00:00",
+      "sha256": "ea49e233ff1d4d0385b3ccc7dc2e7e9ee94cbaa311e3cfecb68fc8aab3d0b201",
+      "record": "35374"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35377",
+    "course_code": "DAMG 6210",
+    "section_number": "04",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBIN",
+      "MTOR",
+      "MVAN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 0,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "saturday"
+        ],
+        "start_time": "12:30",
+        "end_time": "15:50",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/DAMG-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=DAMG&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:35.981196+00:00",
+      "sha256": "ea49e233ff1d4d0385b3ccc7dc2e7e9ee94cbaa311e3cfecb68fc8aab3d0b201",
+      "record": "35377"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35379",
+    "course_code": "DAMG 6210",
+    "section_number": "06",
+    "campus": "Boston",
+    "instructors": [
+      "Ozbek, Yusuf"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 25,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday",
+          "thursday"
+        ],
+        "start_time": "11:45",
+        "end_time": "13:25",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Hayden Hall",
+        "room": "424",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/DAMG-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=DAMG&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:35.981196+00:00",
+      "sha256": "ea49e233ff1d4d0385b3ccc7dc2e7e9ee94cbaa311e3cfecb68fc8aab3d0b201",
+      "record": "35379"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35383",
+    "course_code": "DAMG 6210",
+    "section_number": "10",
+    "campus": "Toronto",
+    "instructors": [
+      "Mazhar, Syed Farhan"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 29,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday"
+        ],
+        "start_time": "17:30",
+        "end_time": "20:50",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Toronto, Canada",
+        "building": "375 Queen Street, Toronto",
+        "room": "506",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/DAMG-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=DAMG&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:35.981196+00:00",
+      "sha256": "ea49e233ff1d4d0385b3ccc7dc2e7e9ee94cbaa311e3cfecb68fc8aab3d0b201",
+      "record": "35383"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35387",
+    "course_code": "DAMG 7245",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Krishnamurthy, Srikanth"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 21,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "friday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Ryder Hall",
+        "room": "435",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/DAMG-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=DAMG&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:35.981196+00:00",
+      "sha256": "ea49e233ff1d4d0385b3ccc7dc2e7e9ee94cbaa311e3cfecb68fc8aab3d0b201",
+      "record": "35387"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35392",
+    "course_code": "DAMG 7250",
+    "section_number": "02",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBEN",
+      "MTOR",
+      "MVAN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 21,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "wednesday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/DAMG-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=DAMG&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:35.981196+00:00",
+      "sha256": "ea49e233ff1d4d0385b3ccc7dc2e7e9ee94cbaa311e3cfecb68fc8aab3d0b201",
+      "record": "35392"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35394",
+    "course_code": "DAMG 7370",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Kuragayala, Naveen"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 22,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Richards Hall",
+        "room": "226",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/DAMG-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=DAMG&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:35.981196+00:00",
+      "sha256": "ea49e233ff1d4d0385b3ccc7dc2e7e9ee94cbaa311e3cfecb68fc8aab3d0b201",
+      "record": "35394"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35395",
+    "course_code": "DAMG 7370",
+    "section_number": "02",
+    "campus": "Toronto",
+    "instructors": [
+      "Zheng, Zheng"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 19,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday"
+        ],
+        "start_time": "17:30",
+        "end_time": "20:50",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Toronto, Canada",
+        "building": "375 Queen Street, Toronto",
+        "room": "206",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/DAMG-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=DAMG&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:35.981196+00:00",
+      "sha256": "ea49e233ff1d4d0385b3ccc7dc2e7e9ee94cbaa311e3cfecb68fc8aab3d0b201",
+      "record": "35395"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35396",
+    "course_code": "DAMG 7370",
+    "section_number": "03",
+    "campus": "Seattle",
+    "instructors": [
+      "Wang, Wuping"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 27,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Seattle, WA",
+        "building": "225 Terry Ave",
+        "room": "409",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/DAMG-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=DAMG&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:35.981196+00:00",
+      "sha256": "ea49e233ff1d4d0385b3ccc7dc2e7e9ee94cbaa311e3cfecb68fc8aab3d0b201",
+      "record": "35396"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35400",
+    "course_code": "INFO 5001",
+    "section_number": "01",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBIN",
+      "MTOR",
+      "MVAN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 99,
+    "seats_available": 88,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday"
+        ],
+        "start_time": "18:30",
+        "end_time": "21:50",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35400"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35409",
+    "course_code": "INFO 5100",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Bugrara, Khaled"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 50,
+    "seats_available": 34,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday"
+        ],
+        "start_time": "13:35",
+        "end_time": "16:55",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Hayden Hall",
+        "room": "221",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35409"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35411",
+    "course_code": "INFO 5100",
+    "section_number": "03",
+    "campus": "Portland",
+    "instructors": [
+      "Bugrara, Khaled"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 20,
+    "seats_available": 14,
+    "waitlist_available": 5,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Portland, Maine",
+        "building": "Roux Institute 100 Fore St.",
+        "room": "136",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35411"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35412",
+    "course_code": "INFO 5100",
+    "section_number": "04",
+    "campus": "Silicon Valley",
+    "instructors": [
+      "Aityan, Sergey"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 45,
+    "seats_available": 36,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "friday"
+        ],
+        "start_time": "14:30",
+        "end_time": "17:50",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Silicon Valley, CA",
+        "building": "Northeastern San Jose",
+        "room": "916",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35412"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35413",
+    "course_code": "INFO 5100",
+    "section_number": "05",
+    "campus": "Toronto",
+    "instructors": [
+      "Badreldin, Omar"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 15,
+    "seats_available": 9,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "friday"
+        ],
+        "start_time": "12:00",
+        "end_time": "15:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Toronto, Canada",
+        "building": "375 Queen Street, Toronto",
+        "room": "504",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35413"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35414",
+    "course_code": "INFO 5100",
+    "section_number": "06",
+    "campus": "Arlington",
+    "instructors": [
+      "Mengistu, Tessema"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 10,
+    "seats_available": 8,
+    "waitlist_available": 0,
+    "meetings": [
+      {
+        "days": [
+          "tuesday"
+        ],
+        "start_time": "10:00",
+        "end_time": "13:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35414"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35415",
+    "course_code": "INFO 5100",
+    "section_number": "07",
+    "campus": "Vancouver",
+    "instructors": [
+      "Alsaleh, Rushdi"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 10,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "17:00",
+        "end_time": "20:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Vancouver, Canada",
+        "building": "West Georgia",
+        "room": "1524",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35415"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35417",
+    "course_code": "INFO 5100",
+    "section_number": "09",
+    "campus": "Miami",
+    "instructors": [],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 30,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "wednesday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Miami, FL",
+        "building": "Miami Campus 230 NW 24th St",
+        "room": "514",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35417"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35418",
+    "course_code": "INFO 5100",
+    "section_number": "10",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBIN",
+      "MTOR",
+      "MVAN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 21,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "wednesday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35418"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35419",
+    "course_code": "INFO 5100",
+    "section_number": "11",
+    "campus": "Seattle",
+    "instructors": [
+      "Ji, Guanzhou"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 60,
+    "seats_available": 53,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday"
+        ],
+        "start_time": "10:35",
+        "end_time": "13:55",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35419"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35422",
+    "course_code": "INFO 5101",
+    "section_number": "01",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lab",
+    "credits": null,
+    "credits_min": 0,
+    "credits_max": null,
+    "capacity": 275,
+    "seats_available": 259,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "sunday"
+        ],
+        "start_time": "09:00",
+        "end_time": "12:00",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35422"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35424",
+    "course_code": "INFO 5101",
+    "section_number": "03",
+    "campus": "Portland",
+    "instructors": [
+      "Bugrara, Khaled"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lab",
+    "credits": null,
+    "credits_min": 0,
+    "credits_max": null,
+    "capacity": 20,
+    "seats_available": 14,
+    "waitlist_available": 5,
+    "meetings": [
+      {
+        "days": [],
+        "start_time": null,
+        "end_time": null,
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35424"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35425",
+    "course_code": "INFO 5101",
+    "section_number": "04",
+    "campus": "Seattle",
+    "instructors": [
+      "Ji, Guanzhou"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lab",
+    "credits": null,
+    "credits_min": 0,
+    "credits_max": null,
+    "capacity": 60,
+    "seats_available": 53,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [],
+        "start_time": null,
+        "end_time": null,
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35425"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35426",
+    "course_code": "INFO 5101",
+    "section_number": "05",
+    "campus": "Silicon Valley",
+    "instructors": [
+      "Aityan, Sergey"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lab",
+    "credits": null,
+    "credits_min": 0,
+    "credits_max": null,
+    "capacity": 45,
+    "seats_available": 36,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [],
+        "start_time": null,
+        "end_time": null,
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35426"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35427",
+    "course_code": "INFO 5101",
+    "section_number": "06",
+    "campus": "Toronto",
+    "instructors": [
+      "Badreldin, Omar"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lab",
+    "credits": null,
+    "credits_min": 0,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 24,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "15:00",
+        "end_time": "17:00",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Toronto, Canada",
+        "building": "375 Queen Street, Toronto",
+        "room": "504",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35427"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35428",
+    "course_code": "INFO 5101",
+    "section_number": "07",
+    "campus": "Arlington",
+    "instructors": [
+      "Mengistu, Tessema"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lab",
+    "credits": null,
+    "credits_min": 0,
+    "credits_max": null,
+    "capacity": 20,
+    "seats_available": 18,
+    "waitlist_available": 0,
+    "meetings": [
+      {
+        "days": [],
+        "start_time": null,
+        "end_time": null,
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35428"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35429",
+    "course_code": "INFO 5101",
+    "section_number": "08",
+    "campus": "Vancouver",
+    "instructors": [
+      "Alsaleh, Rushdi"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lab",
+    "credits": null,
+    "credits_min": 0,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 12,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [],
+        "start_time": null,
+        "end_time": null,
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35429"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35430",
+    "course_code": "INFO 5101",
+    "section_number": "09",
+    "campus": "Miami",
+    "instructors": [],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lab",
+    "credits": null,
+    "credits_min": 0,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 30,
+    "waitlist_available": 0,
+    "meetings": [
+      {
+        "days": [],
+        "start_time": null,
+        "end_time": null,
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35430"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35431",
+    "course_code": "INFO 5101",
+    "section_number": "10",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lab",
+    "credits": null,
+    "credits_min": 0,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 19,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [],
+        "start_time": null,
+        "end_time": null,
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35431"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35433",
+    "course_code": "INFO 6105",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Liu, Handan"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 21,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday",
+          "friday"
+        ],
+        "start_time": "09:50",
+        "end_time": "11:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Ryder Hall",
+        "room": "155",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35433"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35437",
+    "course_code": "INFO 6105",
+    "section_number": "05",
+    "campus": "Seattle",
+    "instructors": [
+      "Hariharan, Ramkumar"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 25,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday"
+        ],
+        "start_time": "10:35",
+        "end_time": "13:55",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Seattle, WA",
+        "building": "401 Terry Ave",
+        "room": "141",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35437"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35439",
+    "course_code": "INFO 6105",
+    "section_number": "07",
+    "campus": "Silicon Valley",
+    "instructors": [
+      "Mosaddegh, Abdolreza"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 20,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday"
+        ],
+        "start_time": "10:00",
+        "end_time": "13:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Silicon Valley, CA",
+        "building": "Northeastern San Jose",
+        "room": "1010",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35439"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35444",
+    "course_code": "INFO 6105",
+    "section_number": "13",
+    "campus": "Vancouver",
+    "instructors": [
+      "Alsaleh, Rushdi"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 27,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "friday"
+        ],
+        "start_time": "16:00",
+        "end_time": "19:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Vancouver, Canada",
+        "building": "West Georgia",
+        "room": "1524",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35444"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42103",
+    "course_code": "INFO 6105",
+    "section_number": "15",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBIN",
+      "MTOR",
+      "MVAN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 27,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "wednesday"
+        ],
+        "start_time": "13:35",
+        "end_time": "16:55",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "42103"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35447",
+    "course_code": "INFO 6150",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Chawla, Vishal"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 23,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "18:10",
+        "end_time": "21:40",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Snell Library",
+        "room": "125",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35447"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35451",
+    "course_code": "INFO 6150",
+    "section_number": "05",
+    "campus": "Toronto",
+    "instructors": [
+      "DSousa, Ashwin"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 27,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday",
+          "tuesday"
+        ],
+        "start_time": "19:00",
+        "end_time": "20:40",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Toronto, Canada",
+        "building": "375 Queen Street, Toronto",
+        "room": "204",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35451"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35452",
+    "course_code": "INFO 6150",
+    "section_number": "06",
+    "campus": "Vancouver",
+    "instructors": [
+      "de Rezende, Joao"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 26,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday"
+        ],
+        "start_time": "09:00",
+        "end_time": "12:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Vancouver, Canada",
+        "building": "West Georgia",
+        "room": "1523",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35452"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35458",
+    "course_code": "INFO 6205",
+    "section_number": "02",
+    "campus": "Boston",
+    "instructors": [
+      "Hillyard, Robin"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 30,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday",
+          "wednesday"
+        ],
+        "start_time": "14:50",
+        "end_time": "16:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Snell Library",
+        "room": "012",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35458"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35460",
+    "course_code": "INFO 6205",
+    "section_number": "04",
+    "campus": "Boston",
+    "instructors": [
+      "Yu, Chen-Hsiang"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 17,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday",
+          "friday"
+        ],
+        "start_time": "15:25",
+        "end_time": "17:05",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Richards Hall",
+        "room": "225",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35460"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35463",
+    "course_code": "INFO 6205",
+    "section_number": "07",
+    "campus": "Seattle",
+    "instructors": [
+      "Ji, Guanzhou"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 36,
+    "seats_available": 28,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "wednesday"
+        ],
+        "start_time": "10:35",
+        "end_time": "13:55",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35463"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35464",
+    "course_code": "INFO 6205",
+    "section_number": "08",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBIN",
+      "MTOR",
+      "MVAN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 20,
+    "seats_available": 3,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "sunday"
+        ],
+        "start_time": "12:30",
+        "end_time": "15:50",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35464"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35465",
+    "course_code": "INFO 6205",
+    "section_number": "09",
+    "campus": "Silicon Valley",
+    "instructors": [],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 27,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "wednesday"
+        ],
+        "start_time": "17:00",
+        "end_time": "20:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Silicon Valley, CA",
+        "building": "Northeastern San Jose",
+        "room": "912",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35465"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35467",
+    "course_code": "INFO 6205",
+    "section_number": "11",
+    "campus": "Toronto",
+    "instructors": [
+      "Zheng, Zheng"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 29,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "wednesday"
+        ],
+        "start_time": "12:00",
+        "end_time": "15:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Toronto, Canada",
+        "building": "375 Queen Street, Toronto",
+        "room": "504",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35467"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35468",
+    "course_code": "INFO 6205",
+    "section_number": "12",
+    "campus": "Arlington",
+    "instructors": [
+      "Mengistu, Tessema"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 29,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "09:00",
+        "end_time": "12:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35468"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35475",
+    "course_code": "INFO 6215",
+    "section_number": "05",
+    "campus": "Vancouver",
+    "instructors": [
+      "Sun, Yingnan"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 18,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday"
+        ],
+        "start_time": "14:30",
+        "end_time": "17:50",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35475"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35476",
+    "course_code": "INFO 6215",
+    "section_number": "06",
+    "campus": "Silicon Valley",
+    "instructors": [
+      "Alonardo, Karen"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 20,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday"
+        ],
+        "start_time": "11:00",
+        "end_time": "14:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Silicon Valley, CA",
+        "building": "Northeastern San Jose",
+        "room": "1011",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35476"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35477",
+    "course_code": "INFO 6215",
+    "section_number": "07",
+    "campus": "Seattle",
+    "instructors": [
+      "Shih, Ta-Ming"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 14,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "friday"
+        ],
+        "start_time": "10:35",
+        "end_time": "13:55",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35477"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "37130",
+    "course_code": "INFO 6215",
+    "section_number": "10",
+    "campus": "Portland",
+    "instructors": [
+      "Koloski, Daniel"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 20,
+    "seats_available": 18,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Portland, Maine",
+        "building": "Roux Institute 100 Fore St.",
+        "room": "132",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "37130"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "40008",
+    "course_code": "INFO 6215",
+    "section_number": "13",
+    "campus": "Toronto",
+    "instructors": [
+      "Badreldin, Omar"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 18,
+    "waitlist_available": 10,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "17:30",
+        "end_time": "20:50",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Toronto, Canada",
+        "building": "375 Queen Street, Toronto",
+        "room": "504",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "40008"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "40009",
+    "course_code": "INFO 6215",
+    "section_number": "14",
+    "campus": "Arlington",
+    "instructors": [
+      "Patel, Shirali"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 23,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Arlington, VA",
+        "building": "Northeastern Arlington Tower",
+        "room": "1525",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "40009"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42369",
+    "course_code": "INFO 6245",
+    "section_number": "02",
+    "campus": "Seattle",
+    "instructors": [
+      "Fannin, David"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 28,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday"
+        ],
+        "start_time": "14:15",
+        "end_time": "17:35",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Seattle, WA",
+        "building": "225 Terry Ave",
+        "room": "216",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "42369"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42568",
+    "course_code": "INFO 6245",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Heydari, Kambiz"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 0,
+    "waitlist_available": 13,
+    "meetings": [
+      {
+        "days": [
+          "friday"
+        ],
+        "start_time": "13:35",
+        "end_time": "16:55",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Hayden Hall",
+        "room": "425",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "42568"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35496",
+    "course_code": "INFO 6255",
+    "section_number": "02",
+    "campus": "Boston",
+    "instructors": [
+      "Servattalab, Matthew"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 25,
+    "seats_available": 20,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Shillman Hall",
+        "room": "215",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35496"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35497",
+    "course_code": "INFO 6255",
+    "section_number": "03",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBIN",
+      "MTOR",
+      "MVAN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 20,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "wednesday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35497"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35498",
+    "course_code": "INFO 6255",
+    "section_number": "04",
+    "campus": "Arlington",
+    "instructors": [
+      "Song, Shuang"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN",
+      "MTOR"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 20,
+    "seats_available": 18,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35498"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42675",
+    "course_code": "INFO 6376",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Konstantopoulos, Constantin"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 24,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday"
+        ],
+        "start_time": "11:45",
+        "end_time": "13:25",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Ryder Hall",
+        "room": "233",
+        "type": "Class"
+      },
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "14:50",
+        "end_time": "16:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Ryder Hall",
+        "room": "233",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "42675"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35502",
+    "course_code": "INFO 6500",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Sieczkowski, Kaleigh"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 16,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday"
+        ],
+        "start_time": "16:35",
+        "end_time": "19:55",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Ryder Hall",
+        "room": "157",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35502"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35503",
+    "course_code": "INFO 7225",
+    "section_number": "01",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBIN",
+      "MTOR",
+      "MVAN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 27,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35503"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35512",
+    "course_code": "INFO 7374",
+    "section_number": "03",
+    "campus": "Silicon Valley",
+    "instructors": [
+      "Lai, Brian"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 21,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday"
+        ],
+        "start_time": "11:00",
+        "end_time": "14:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Silicon Valley, CA",
+        "building": "Northeastern San Jose",
+        "room": "902",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35512"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35515",
+    "course_code": "INFO 7374",
+    "section_number": "06",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBIN",
+      "MTOR",
+      "MVAN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 20,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "19:30",
+        "end_time": "22:50",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35515"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "37229",
+    "course_code": "INFO 7374",
+    "section_number": "07",
+    "campus": "Seattle",
+    "instructors": [
+      "Fannin, David"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 15,
+    "seats_available": 13,
+    "waitlist_available": 0,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "14:15",
+        "end_time": "17:35",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Seattle, WA",
+        "building": "225 Terry Ave",
+        "room": "210",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "37229"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42124",
+    "course_code": "INFO 7374",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Zhao, Yizhen"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 22,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "wednesday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Snell Library",
+        "room": "017",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "42124"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42718",
+    "course_code": "INFO 7374",
+    "section_number": "02",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBIN",
+      "MTOR",
+      "MVAN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 11,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "friday"
+        ],
+        "start_time": "15:25",
+        "end_time": "18:55",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "42718"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35517",
+    "course_code": "INFO 7375",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Brown, Nicholas"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 0,
+    "waitlist_available": 4,
+    "meetings": [
+      {
+        "days": [
+          "monday",
+          "wednesday"
+        ],
+        "start_time": "14:50",
+        "end_time": "16:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Ryder Hall",
+        "room": "435",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35517"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35519",
+    "course_code": "INFO 7375",
+    "section_number": "03",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBIN",
+      "MTOR",
+      "MVAN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 5,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "sunday"
+        ],
+        "start_time": "17:00",
+        "end_time": "20:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35519"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35521",
+    "course_code": "INFO 7375",
+    "section_number": "05",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBIN",
+      "MTOR",
+      "MVAN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 26,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "saturday"
+        ],
+        "start_time": "12:00",
+        "end_time": "15:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35521"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35522",
+    "course_code": "INFO 7375",
+    "section_number": "07",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBIN",
+      "MTOR",
+      "MVAN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 21,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "wednesday"
+        ],
+        "start_time": "12:00",
+        "end_time": "15:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35522"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35523",
+    "course_code": "INFO 7375",
+    "section_number": "08",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBIN",
+      "MTOR",
+      "MVAN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 25,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday"
+        ],
+        "start_time": "12:00",
+        "end_time": "15:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35523"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "38699",
+    "course_code": "INFO 7375",
+    "section_number": "06",
+    "campus": "Seattle",
+    "instructors": [
+      "Wang, Wuping"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 25,
+    "seats_available": 24,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "18:30",
+        "end_time": "21:50",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "38699"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "40011",
+    "course_code": "INFO 7375",
+    "section_number": "09",
+    "campus": "Silicon Valley",
+    "instructors": [
+      "Bugrara, Suhabe"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 20,
+    "seats_available": 4,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "12:00",
+        "end_time": "15:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Silicon Valley, CA",
+        "building": "Northeastern San Jose",
+        "room": "912",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "40011"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "40012",
+    "course_code": "INFO 7375",
+    "section_number": "10",
+    "campus": "Seattle",
+    "instructors": [
+      "Ji, Guanzhou"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 16,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday"
+        ],
+        "start_time": "14:15",
+        "end_time": "17:35",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "40012"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "40015",
+    "course_code": "INFO 7375",
+    "section_number": "13",
+    "campus": "Boston",
+    "instructors": [
+      "Brown, Nicholas"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 28,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday",
+          "thursday"
+        ],
+        "start_time": "11:45",
+        "end_time": "13:25",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Ryder Hall",
+        "room": "435",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "40015"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42003",
+    "course_code": "INFO 7375",
+    "section_number": "20",
+    "campus": "Portland",
+    "instructors": [
+      "Paramashivaiah, Manjunath"
+    ],
+    "instructional_method": "Live Cast",
+    "section_attributes": [
+      "GBIN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 20,
+    "seats_available": 12,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Portland, Maine",
+        "building": "Roux Institute 100 Fore St.",
+        "room": "203",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "42003"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42126",
+    "course_code": "INFO 7375",
+    "section_number": "14",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBIN",
+      "MTOR",
+      "MVAN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 22,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "friday"
+        ],
+        "start_time": "17:00",
+        "end_time": "20:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "42126"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42127",
+    "course_code": "INFO 7375",
+    "section_number": "15",
+    "campus": "Silicon Valley",
+    "instructors": [
+      "Aityan, Sergey"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 26,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "14:30",
+        "end_time": "17:50",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Silicon Valley, CA",
+        "building": "Northeastern San Jose",
+        "room": "916",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "42127"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42128",
+    "course_code": "INFO 7375",
+    "section_number": "16",
+    "campus": "Boston",
+    "instructors": [
+      "Konstantopoulos, Constantin"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 30,
+    "seats_available": 21,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "monday",
+          "wednesday"
+        ],
+        "start_time": "14:30",
+        "end_time": "16:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Ryder Hall",
+        "room": "155",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "42128"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42241",
+    "course_code": "INFO 7375",
+    "section_number": "21",
+    "campus": "Portland",
+    "instructors": [
+      "Bogden, Philip"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": 4,
+    "credits_min": 1,
+    "credits_max": 4,
+    "capacity": 5,
+    "seats_available": 1,
+    "waitlist_available": 3,
+    "meetings": [
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": null,
+        "building": null,
+        "room": null,
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "42241"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35526",
+    "course_code": "INFO 7385",
+    "section_number": "01",
+    "campus": "Online",
+    "instructors": [],
+    "instructional_method": "Online",
+    "section_attributes": [
+      "GBIN",
+      "MTOR",
+      "MVAN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 0,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "wednesday"
+        ],
+        "start_time": "15:00",
+        "end_time": "18:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Online",
+        "building": "Virtual Space- Online class",
+        "room": "ROOM",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35526"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42129",
+    "course_code": "INFO 7390",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Brown, Nicholas"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 28,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday",
+          "friday"
+        ],
+        "start_time": "15:25",
+        "end_time": "17:05",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Snell Library",
+        "room": "125",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "42129"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35529",
+    "course_code": "INFO 7410",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 30,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "wednesday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Richards Hall",
+        "room": "226",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "35529"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42277",
+    "course_code": "INFO 7610",
+    "section_number": "01",
+    "campus": "Miami",
+    "instructors": [
+      "Paramashivaiah, Manjunath"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBIN",
+      "TOPC"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 10,
+    "seats_available": 8,
+    "waitlist_available": 5,
+    "meetings": [
+      {
+        "days": [
+          "wednesday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:20",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Miami, FL",
+        "building": "Miami Campus 230 NW 24th St",
+        "room": "506",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/INFO-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=INFO&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:23.696978+00:00",
+      "sha256": "29d1bc90ede948976b5b81b89157ef47d0602c5b8fbfaceda0878ae2d4755356",
+      "record": "42277"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "35534",
+    "course_code": "TELE 5350",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "O&#39;Reilly, Peter"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBTM"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 29,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday"
+        ],
+        "start_time": "11:45",
+        "end_time": "13:25",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Ryder Hall",
+        "room": "296",
+        "type": "Class"
+      },
+      {
+        "days": [
+          "thursday"
+        ],
+        "start_time": "14:50",
+        "end_time": "16:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Ryder Hall",
+        "room": "296",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/TELE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=TELE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:37.449919+00:00",
+      "sha256": "0d8a6be22edaddfb610409ff2289bd121ae78b63e7f251adfa3bc61725bc8156",
+      "record": "35534"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42612",
+    "course_code": "TELE 6500",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "Murthy, Abhishek"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBTM"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 30,
+    "seats_available": 26,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "tuesday"
+        ],
+        "start_time": "18:00",
+        "end_time": "21:30",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "EXP",
+        "room": "202",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/TELE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=TELE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:37.449919+00:00",
+      "sha256": "0d8a6be22edaddfb610409ff2289bd121ae78b63e7f251adfa3bc61725bc8156",
+      "record": "42612"
+    }
+  },
+  {
+    "term": "202730",
+    "term_name": "Spring 2027 Semester",
+    "crn": "42569",
+    "course_code": "TELE 6530",
+    "section_number": "01",
+    "campus": "Boston",
+    "instructors": [
+      "King, Andrew"
+    ],
+    "instructional_method": "Traditional",
+    "section_attributes": [
+      "GBEN"
+    ],
+    "schedule_type": "Lecture",
+    "credits": null,
+    "credits_min": 4,
+    "credits_max": null,
+    "capacity": 20,
+    "seats_available": 17,
+    "waitlist_available": 15,
+    "meetings": [
+      {
+        "days": [
+          "friday"
+        ],
+        "start_time": "13:35",
+        "end_time": "16:55",
+        "start_date": "2027-01-13",
+        "end_date": "2027-05-02",
+        "campus": "Boston",
+        "building": "Behrakis Health Sciences Cntr",
+        "room": "307",
+        "type": "Class"
+      }
+    ],
+    "source": {
+      "path": "banner/TELE-00000.json",
+      "url": "https://nubanner.neu.edu/StudentRegistrationSsb/ssb/searchResults/searchResults?txt_subject=TELE&txt_term=202730&startDatepicker=&endDatepicker=&pageOffset=0&pageMaxSize=100&sortColumn=courseReferenceNumber&sortDirection=asc",
+      "fetched_at": "2026-12-11T01:23:37.449919+00:00",
+      "sha256": "0d8a6be22edaddfb610409ff2289bd121ae78b63e7f251adfa3bc61725bc8156",
+      "record": "42569"
+    }
+  }
+]

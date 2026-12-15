@@ -1,0 +1,381 @@
+CSYE 7374: Special Topics in Computer Systems
+Engineering
+Large Language Models Operations (LLMOps)
+Spring 2027
+Course Title Special Topics in Computer Systems Engineering
+Course Number CSYE 7374
+Term and Year Spring 2027
+Credit Hours 4
+Course Format Traditional
+Campus: Silicon Valley, CA Campus: Online
+CRN: 35363 CRN: 42114
+Location: Room 1011 Location: Check Canvas for links
+Time: 3:00 PM – 6:20 PM PT Time: 12:30 PM – 3:50 PM ET (9:30 AM –
+12:50 PM PT)
+Day: Tuesdays Day: Thursdays
+Instructor: Raja Alomari, PhD
+Email Address: r.alomari@northeastern.edu
+Oﬀice Hours: Wednesday, 3:00 PM – 4:00 PM (Jan. 13, 2027 - May 1, 2027)
+Contact: Please use the messaging functionality in Canvas.
+Teaching Assistant: TBD
+Location: TBD
+Oﬀice Hours: TBD
+Meeting Link: TBD
+Course Prerequisites: No formal prerequisites. Familiarity with topics such as LLMs, MLOps, cloud computing, and
+Linux is helpful but not required.
+Version 1.3.0 | Page 1 of 9
+
+CSYE 7374: Special Topics in Computer Systems Engineering (Spring 2027)
+1 Course Description
+Large Language Model Operations (LLMOps) is an emerging discipline at the intersection of machine learning,
+distributed systems, and cloud infrastructure. This course provides an overview of current operational practices
+and engineering principles for the deployment and lifecycle management of large language models (LLMs). Stu-
+dents will gain an understanding of the full LLM lifecycle, including foundational architectures, model fine-tuning,
+deployment, monitoring, and maintenance in production environments.
+The course covers core topics including LLM architecture and design, differences between LLMOps and tra-
+ditional MLOps, popular public cloud-based LLM platforms, continuous integration and deployment (CI/CD)
+pipelines, retrieval-augmented generation (RAG), PromptOps, guardrails for safe LLM usage, and monitoring.
+The course will also cover managing LLMs in private and hybrid cloud environments.
+This course includes multiple hands-on exercises leveraging LLM- and ML-related services in AWS, as well
+as demonstrations and exercises covering different components of LLMOps. In addition, the course features a
+capstone group project that will be mentored and managed through weekly scrums for regular updates. This
+project will provide an opportunity to practice agile product development following practices commonly used in
+industry.
+2 Course Learning Outcomes
+Upon successful completion of this course, students will be able to:
+• Design and manage the full lifecycle of large language models (LLMs), including architecture, fine-tuning,
+deployment, monitoring, and maintenance in production environments.
+• Differentiate LLMOps from traditional MLOps and apply specialized operational practices tailored for large
+language models in both public and private cloud settings.
+• Implement continuous integration and deployment (CI/CD) pipelines for LLM-based applications, ensuring
+scalable and reliable model updates.
+• Leverage AWS and other cloud services to build, deploy, and maintain LLM solutions using real-world tools
+and infrastructure.
+• Integrate retrieval-augmented generation (RAG) techniques to enhance LLM performance and contextual
+relevance in applications.
+• Apply prompt engineering (PromptOps) and implement safety guardrails to support the ethical and secure
+use of LLMs in production.
+• Monitor LLM performance using observability tools and troubleshoot issues related to drift, degradation, or
+unintended behaviors in deployed models.
+3 Course Textbook
+This course will follow a selective use of the following textbook:
+Version 1.3.0 | Page 2 of 9
+
+CSYE 7374: Special Topics in Computer Systems Engineering (Spring 2027)
+• Book: Ryan Alomari and Raja Alomari. LLMOps: Foundations, Deployment, and Responsible Operations of
+Large Language Models. ISBN: 979-8999628015. Other formats are available.
+• The instructor will make a physical copy of the textbook available in the library.
+• All course slides will also be made available to students.
+3.1 Textbook Material Link (Bookstore) for CSYE 7374
+The textbook is available through the Northeastern University Bookstore. Students may use the QR code above
+or the following link:
+Northeastern University Bookstore – CSYE 7374
+3.2 Tools
+The following access and tools will be required to complete course assignments. The instructor will provide access
+where noted, subject to available resources.
+• AWS Academy: Access to the following courses and learning environments:
+– Machine Learning Foundations
+– AWS Learner Lab
+– Machine Learning for Natural Language Processing
+• Private Cloud Environment: Each team is provided with access to a dedicated virtual machine hosted
+on Pextra CloudEnvironment® for the duration of the semester. The VM can connect to NEU GPU
+clusters to access GPU computing resources.
+• Northeastern University HPC Cluster: The course may leverage access to Northeastern University’s
+high-performance computing (HPC) resources, including the Explorer cluster, for selected machine learning,
+LLM, and computational workloads. The instructor will provide additional information regarding available
+resources, access, and usage requirements. Link: Northeastern Research Computing – Courses on
+Explorer
+4 Course Schedule/Topics Covered
+The following is the tentative schedule for this course. Please note that the date provided in each row represents
+the start of the week and not necessarily the actual class meeting date.
+Week Date Topics / Activities HW, Quizzes & Project
+1–2 Jan. 13
+Jan. 18
+Overview & Logistics
+Ch. 1: Foundation AI
+Ch. 2: Foundation LLMs
+Hands-on: AWS Academy
+• Machine Learning Foundations – SageMaker
+AI sandbox
+• Machine Learning for Natural Language Pro-
+cessing – Module 8
+• AWS Academy Learner Lab – $50 limit
+Quiz M1-1
+Hands-on Lab:
+• ML*: Lab 3.1 – Amazon
+SageMaker: Creating and
+Importing Data
+Assignment 1: Data Col-
+lection and Preprocessing for
+Foundation Model Pre-Training
+Version 1.3.0 | Page 3 of 9
+
+CSYE 7374: Special Topics in Computer Systems Engineering (Spring 2027)
+Week Week Start Topics / Activities HW, Quizzes & Project
+3–4 Jan. 25
+Feb. 1
+Ch. 3: Foundation LLMOps
+Hands-on: Overview of relevant AWS services
+for machine learning, LLMs, MLOps, and LL-
+MOps.
+Quiz M2-1
+Hands-on Lab:
+• ML*: Lab 3.2 – Amazon
+SageMaker: Exploring Data
+• ML*: Lab 3.3 – Amazon
+SageMaker: Encoding Cate-
+gorical Data
+Assignment 2: Building a
+Small-Scale Foundation Model
+from Scratch
+5 Feb. 8 Ch. 4: LLM Lifecycle Management Quiz M3-1
+Hands-on Lab:
+• ML*: Lab 3.4 – Ama-
+zon SageMaker: Training a
+Model
+• ML*: Lab 3.5 – Ama-
+zon SageMaker: Deploying a
+Model
+• ML*: Lab 3.6 – Ama-
+zon SageMaker: Generating
+Model Performance Metrics
+Git Lab 1 - AI assisted
+software development: En-
+gineering Environment, Git,
+Python, Make, and Automated
+Testing
+6 Feb. 15 Ch.5: PromptOpsandInteractionManagement
+Ch. 6: Safety, Ethics, and Guardrails
+Quiz M4-1
+Hands-on Lab:
+• ML*: Lab 6 – Amazon Lex:
+Create a Chatbot
+Git Lab 2 - AI assisted soft-
+ware development: Build-
+ing an LLM Application with a
+Provider Abstraction.
+7 Feb. 22 Ch. 7: Deployment Models and Platforms for
+LLMs
+Ch. 8: Containerization and Orchestration for
+LLMs
+Quiz M5-1
+Hands-on Lab:
+• NLP*: Lab 7.1 – Implement-
+ing a Multi-Lingual Solution
+8 Mar. 1 Module 9: Monitoring and Observability of
+LLM Systems
+Ch. 10: Inference Optimization and Deploy-
+ment Scaling
+Quiz M6-1
+Project Groups and Pro-
+posals
+Provisioning of Private
+VMs on Pextra Virtualiza-
+tion lab.
+Week 9 - Mar. 8 – Spring Break
+Version 1.3.0 | Page 4 of 9
+
+CSYE 7374: Special Topics in Computer Systems Engineering (Spring 2027)
+Week Week Start Topics / Activities HW, Quizzes & Project
+10 Mar. 15 Ch. 15: Retrieval-Augmented Generation
+(RAG) and Vector Databases
+Hands-on:
+RAG and Vector Databases.
+Quiz M7-1 Quiz M8-1
+Scrum: Project Groups and
+Proposals
+Git Lab 3 - AI assisted soft-
+ware development: LLMOps
+Assignment: PromptOps.
+11 Mar. 22 Midterm Exam Scrum: Project Groups and
+Proposals
+12 Mar. 29 Ch. 16: LLM Integration with Enterprise Ar-
+chitectures
+Quiz M9-1
+Scrum: Project Groups and
+Proposals
+Git Lab 4 - AI assisted soft-
+ware development: LLMOps
+Assignment: ModelOps
+13 Apr. 5 Ch. 17: Security and Robustness in LLMOps
+Ch. 18: Evaluating LLMs in Production
+Hands-on:
+Case study in security practices in LLMOps in-
+tegration.
+Quiz M10-1
+Scrum: Project Groups and
+Proposals
+14 Apr. 12 Ch. 19: Emerging Trends and Tooling in LL-
+MOps
+Last day to present any assignment.
+Quiz M12-1
+Scrum: Project Groups and
+Proposals
+Git Lab 5 - AI assisted
+software development: LL-
+MOps Assignment: Deploying
+and Operating an LLM Service
+15 Apr. 19 Project Demos
+16 Apr. 26 Final Exam
+ML*: Refers to the AWS Academy course Machine Learning Foundations.
+NLP*: Refers to the AWS Academy course Machine Learning for Natural Language Processing.
+Scrum: An agile framework for managing and completing complex projects through iterative development,
+collaboration, and continuous improvement. Reference: Scrum: The Art of Doing Twice the Work in Half the
+Time by Jeff Sutherland and J.J. Sutherland.
+Note: If a lecture falls on a holiday or is canceled for any reason, the topic moves directly to the following week.
+Note: Quizzes are multiple-choice assessments administered through Canvas. Quizzes will be scheduled outside
+the classroom.
+Version 1.3.0 | Page 5 of 9
+
+CSYE 7374: Special Topics in Computer Systems Engineering (Spring 2027)
+5 Grading Policy
+Category Weight Comment
+Hands-on Labs (AWS Academy) and
+assignments
+25% Login to the AWS course and complete the
+specific required lab or assignment.
+Quizzes 10% Assigned through Canvas.
+Midterm 15% In-person examination.
+Final Exam 25% In-person examination.
+Project 25% Weekly scrums and final project
+demonstration.
+TOTAL 100%
+6 Grading Scale
+Grade Range Grade Range
+A 95–100% B+ 89–91%
+A- 92–94% B 85–88%
+B- 82–84% C+ 79–81%
+C 75–78% C- 72–74%
+F Below 72%
+7 Course Resources
+7.1 AWS Academy
+Each student will receive access to two courses on AWS Academy. AWS Academy is similar to Canvas but is
+hosted by AWS. Once you receive the invitation at your Northeastern email address, you will need to enroll in
+the courses. The two courses are listed in the Resources section.
+In addition, a controlled AWS Academy Learner Lab with a $50 usage limit will be provided for each
+student.
+7.2 Private Cloud Access
+PrivatecloudaccesswillbeprovidedsubjecttotheavailabilityofGPU-enabledprivatecloudresources. Additional
+details regarding access and available resources will be shared during the course.
+7.3 Northeastern University HPC Cluster:
+The course may leverage access to Northeastern University’s high-performance computing (HPC) resources, in-
+cluding the Explorer cluster, for selected machine learning, LLM, and computational workloads. The instructor
+will provide additional information regarding available resources, access, and usage requirements. Link: North-
+eastern Research Computing – Courses on Explorer
+Version 1.3.0 | Page 6 of 9
+
+CSYE 7374: Special Topics in Computer Systems Engineering (Spring 2027)
+8 Course Policies
+8.1 Class Recording Policy
+Recording of any kind, including voice, video, and/or photographs, is strictly prohibited. This policy complies
+with applicable laws and respects the privacy and intellectual property rights of all participants.
+8.2 Attendance and Late Work Policy
+8.2.1 Attendance Policy
+Students registered in SEIS courses (INFO, CSYE, and DAMG) are allowed a maximum of 2 absences per
+course, with 3 or more absences resulting in an automatic “F” for that course.
+Students are expected to inform their instructors of any absences in advance of the class. If a student is sick
+long-term or experiences a medical issue that prevents class attendance, it is strongly encouraged that they speak
+with their Academic Advisor at coe-seis-gradadvising@northeastern.edu to learn more about the Medical
+Leave of Absence.
+Should a student anticipate being unable to attend three or more classes, they should discuss their situation
+with their Academic Advisor to explore other types of leave in accordance with the University’s academic and
+global entry expectations.
+International students should review the Oﬀice of Global Services webpage to understand their visa compliance
+requirements.
+Teaching Assistants (TAs) or Instructional Assistants (IAs) will be present at each class to collect student
+attendance.
+8.2.2 Late Work Policy
+Students must submit assignments by the deadline in the time zone noted in the syllabus. No late work will
+be accepted. Each student is responsible for proper planning and submitting work on time.
+9 End-of-Course Evaluation Surveys
+Your feedback regarding your educational experience in this class is particularly important to the College of
+Engineering. Your comments will make a difference in the future planning and presentation of our curriculum.
+Attheendofthiscourse, pleasetakethetimetocompletetheevaluationsurveyat https://neu.evaluationkit.
+com.
+Your survey responses are completely anonymous and confidential. For courses 6 weeks in length or
+shorter, surveys will be open one week prior to the end of the courses; for courses greater than 6 weeks in length,
+surveys will be open for two weeks.
+An email will be sent to your Northeastern University Mail account notifying you when surveys are available.
+10 Academic Integrity
+A commitment to the principles of academic integrity is essential to the mission of Northeastern University. The
+promotion of independent and original scholarship ensures that students derive the most from their educational
+experience and their pursuit of knowledge.
+Academic dishonesty violates the most fundamental values of an intellectual community and undermines the
+achievements of the entire University.
+As members of the academic community, students must become familiar with their rights and responsibilities.
+In each course, they are responsible for knowing the requirements and restrictions regarding research and writing,
+examinations of whatever kind, collaborative work, the use of study aids, the appropriateness of assistance, and
+other issues.
+Version 1.3.0 | Page 7 of 9
+
+CSYE 7374: Special Topics in Computer Systems Engineering (Spring 2027)
+Students are responsible for learning the conventions of documentation and acknowledgment of sources in their
+fields. Northeastern University expects students to complete all examinations, tests, papers, creative projects,
+and assignments of any kind according to the highest ethical standards, as set forth either explicitly or implicitly
+in this Code or by the direction of instructors.
+For the full academic integrity policy, visit:
+http://www.northeastern.edu/osccr/academic-integrity-policy/
+11 Student Feedback
+SEIS Student Feedback
+Students who would like to provide the SEIS unit with anonymous feedback on this particular course, Teaching
+Assistants, Instructional Assistants, professors, or to provide general feedback regarding their program, may do
+so using the following survey:
+https://neu.co1.qualtrics.com/jfe/form/SV_cTIAbH7ZRaaw0Ki
+12 University Health and Counseling Services
+As a student enrolled in this course, you are fully responsible for assignments, work, and course materials as
+outlined in this syllabus and in the classroom.
+Over the course of the semester, if you experience any health issues, please contact UHCS.
+For more information, visit:
+https://www.northeastern.edu/uhcs
+13 Student Accommodations
+Northeastern University and the Disability Resource Center (DRC) are committed to providing disability services
+that enable students who qualify under Section 504 of the Rehabilitation Act and the Americans with Disabilities
+Act Amendments Act (ADAAA) to participate fully in the activities of the university.
+To receive accommodations through the DRC, students must provide appropriate documentation that demon-
+strates a current substantially limiting disability.
+For more information, visit:
+https://drc.sites.northeastern.edu
+14 Library Services
+The Northeastern University Library is at the hub of campus intellectual life. Resources include over 900,000
+print volumes, 206,500 e-books, and 70,225 electronic journals.
+For more information and education-specific resources, visit:
+https://library.northeastern.edu
+Network Campus Library Services: Northeastern University Library Global Campus Portals:
+https://library.northeastern.edu/global_campus/global-campus-portals/
+15 24/7 Canvas Technical Help
+For immediate technical support for Canvas, call 617-373-4357 or email help@northeastern.edu.
+Canvas Student Resources:
+Version 1.3.0 | Page 8 of 9
+
+CSYE 7374: Special Topics in Computer Systems Engineering (Spring 2027)
+https://canvas.northeastern.edu/student-resources/
+For assistance with my Northeastern e-mail and basic technical support, visit ITS at:
+https://its.northeastern.edu
+Email: help@northeastern.edu
+ITS Customer Service Desk: 617-373-4357
+16 Diversity and Inclusion
+Northeastern University is committed to equal opportunity, aﬀirmative action, diversity, and social justice while
+building a climate of inclusion on and beyond campus.
+In the classroom, members of the University community work to cultivate an inclusive environment that
+denounces discrimination through innovation, collaboration, and an awareness of global perspectives on social
+justice.
+For complete information on Diversity and Inclusion, visit:
+http://www.northeastern.edu/oidi/
+17 Title IX
+Title IX of the Education Amendments of 1972 protects individuals from sex or gender-based discrimination,
+including discrimination based on gender identity, in educational programs and activities that receive federal
+financial assistance.
+Northeastern’s Title IX Policy prohibits Prohibited Offenses, which are defined as sexual harassment, sexual
+assault, relationship or domestic violence, and stalking.
+The Title IX Policy applies to the entire community, including male, female, transgender students, faculty,
+and staff.
+In case of an emergency, please call 911.
+For a complete list of reporting options and resources both on- and off-campus, visit:
+https://www.northeastern.edu/ouec
+18 Syllabus Changes
+The instructor reserves the right to modify the syllabus, including course content, assignments, grading criteria,
+and schedule, as deemed necessary to enhance the learning experience or respond to unforeseen circumstances.
+Any changes will be communicated to students in a timely manner through oﬀicial channels. It is the respon-
+sibility of the students to stay informed about such updates.
+Version 1.3.0 | Page 9 of 9
+

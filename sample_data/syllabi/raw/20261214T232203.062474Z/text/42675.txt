@@ -1,0 +1,679 @@
+Page | 1 
+ 
+INFO6376 AI Improving AI: Systems and Practice  
+[Spring 2027] 
+ 
+Course Information  
+Course Title: AI Improving AI: Systems and Practice 
+Course Number: INFO6376 - 01 
+Term and Year: Spring 2027 
+Credit Hour: 4 SH 
+CRN: 42675 
+Course Format: on ground 
+ 
+Instructor Information  
+Full Name: Dino Konstantopoulos 
+Email Address: dino.k@northeastern.edu 
+Office Hours: TBA (Office: 502 DA, 360 Huntington Ave, Boston, MA 02115) 
+ 
+Instructor Biography 
+Dino Konstantopoulos is a Teaching Professor in Software Engineering and Information Systems at 
+Northeastern University's College of Engineering. Dino holds a PhD from Boston University and has 
+about 20 years of experience in the IT industry. At Northeastern, Dino has taught Data Science, 
+Machine Learning, DevOps, Natural Language Processing, PSA, and Systems Design. Dino's 
+publications include work in mathematical Physics, on Web services and workflow automation for the 
+U.S. Air Force (ICWS 2004), and in autonomous navigation. Outside of work, Dino enjoys rowing on the 
+Charles River and attending the Boston Symphony. 
+ 
+Teaching Assistant Information 
+Full Name: TBD 
+Email Address: TBD 
+Office Hours: TBD 
+ 
+Course Prerequisites  
+Students are expected to be comfortable with Python, the command line (a shell that understands curl 
+and for loops: macOS, Linux, or WSL on Windows), Git, and basic HTTP and SQL. 
+ 
+Course Description  
+Fact: Dario Amodei admits1 Anthropic is delegating a growing share of AI development to AI systems themselves, and the 
+trend points to an AI system capable of fully autonomously designing and developing its own successor. This is 
+called recursive self-improvement. 
+ 
+1 https://www.anthropic.com/institute/recursive-self-improvement 
+Commented [LJ1]: Bio adapted from the instructor's 
+College of Engineering profile; instructor to review. 
+ 
+Commented [LJ2]: TBD: confirm with the SEIS 
+catalog entry for INFO 7375.
+
+Page | 2 
+ 
+It’s not: a course on building frontier self-improving systems. 
+It is: Instead, students reproduce with instructor’s guidance, at small scale and with real models, the phenomenon AGI 
+research directions rely on, and find out whether it holds up. 
+Instructor background: Expertise in Neural Networks, Language, and AWS/system design.  
+2. The pitch 
+Claude can write neural net pipelines in seconds better than I can. But nobody, including Claude, can tell 
+us whether the result actually got better. This course builds the loops research labs use to make AI 
+improve AI and teaches the one skill that cannot be outsourced: knowing whether it worked. 
+ 
+3. The anatomy of an improvement loop 
+Every week studies one loop with four steps: 
+1. Propose: something generates a candidate change (samples, prompts, programs, training data, agent designs, 
+arguments) in a model. 
+2. Evaluate: something scores it (a human, a judge, a reward model, a unit test, a verifier, a weaker model). 
+3. Select: the best candidates are kept. 
+4. Update: what was kept changes the system (weights, prompts, code, data). 
+ 
+A loop is only as good as its Evaluate step. Every failure in the course, and every hook, is the loop optimizing the evaluator 
+instead of the goal. 
+Every week asks the same question and uses the same control: 
+• The weekly question: did the loop improve the system, or only the score? 
+• The weekly control: an equal-budget baseline, the same compute or API spend without the loop. 
+• The weekly number: one measured number, predicted beforehand. 
+ 
+ 
+Course Learning Outcomes 
+Students learn important aspects of Artificial Intelligence: How they work, how they are improved, the 
+various approaches to Artificial General Intellgence (AGI). Students can then gauge whether a career in 
+Artifical Intelligence companies is a good suit for their career. 
+ 
+Required Tools and Course Textbooks.  
+There are no required textbooks for this course. Course notebooks (Jupyter), lab repositories, and 
+readings are posted in Canvas. Students need:  
+ A personal AWS account (tentative, may not be needed). 
+ Access to a GPU, either physical or online (e.g. Google Collab) 
+ Docker, Python 3.12, Jupyter (or VS Code with notebook support), Git, and Node.js. 
+ An AI assistant (for example, Claude), used as a partner for explanations and boilerplate.Students are 
+solely responsible for the cost of acquiring the tools listed below. Northeastern University, College of 
+Engineering, and the instructor will not be responsible for any charges incurred. Signups with cloud 
+service providers might require a valid credit or debit card, even for free tiers.
+
+Page | 3 
+ 
+ 
+Course Schedule/Topics Covered (tentative) 
+ 
+Phase Week Topic System Tier 
+(complexity) 
+A. The 
+measuring 
+stick 
+0 Is model X really better than model Y? Small 
+Reasoner 
+Amber (pre-
+term pilot) 
+ 1 Humans as the evaluator Judge Green 
+ 2 LLM judges, and how big an eval must be Judge Green 
+B. AI judging 
+AI 
+3 Reward models and overoptimization Small 
+Reasoner 
+Amber 
+ 4 AI feedback: Constitutional AI and RLAIF Judge Green 
+ 5 Debate: can a weak judge supervise strong models? 
+(new) 
+Standalone Green 
+C. Loops that 
+change 
+weights 
+6 Self-training (STaR) Small 
+Reasoner 
+Amber 
+ 7 Thinking longer: test-time compute and RLVR Small 
+Reasoner 
+Amber 
+D. Loops that 
+change 
+programs 
+8 Prompt optimization (DSPy, GEPA) Judge Green 
+ 9 Evolutionary search Programs Amber 
+ 10 Agents designing agents (new) Agents Green (task 
+picked at 
+pilot) 
+ 11 AI research agents vs AutoML Programs Amber 
+E. Honest 
+loops and 
+capstone 
+12 Safety: reward hacking and attacker loops Standalone Green 
+ 13 Studio week (buffer) and outlook Spine None 
+ 14 Hidden-set reveal and capstone defense Spine None 
+ 
+Green: Comfortable, Amber: Challenging 
+Topics Covered (tentative) 
+Week 0: Is model X really better than model Y? 
+• System and loop: the Small Reasoner; the Select step, done by a person looking at a small eval. 
+• Hook: every leaderboard screenshot students have seen. "Model X scored 3 points higher." On how many questions? 
+• Class A: the course pitch and the loop anatomy; what a paired comparison is; intuition for noise ("flip 50 coins 
+twice"). Formal power comes in Week 2.
+
+Page | 4 
+ 
+• Class B lab: X and Y are two Ollama quantizations of Qwen3-1.7B (q8_0 and q4_K_M; a harsher q3/q2 quant if the 
+gap is too small to see on 1,319 questions). Each answered all 1,319 GSM8K test questions twice, in non-thinking 
+mode, plus the GSM-Symbolic variants. Labels are sealed: a script assigns X and Y at random and publishes only a 
+SHA-256 fingerprint of the key. 
+• THE NUMBER: how often X beats Y on a random 50-question paired eval. At the reveal, show the class tally of 
+wrong calls. 
+• Homework before Week 1: install Ollama and quantize Qwen3-1.7B yourself. 
+• Build: amber. The instructor runs the overnight Ollama jobs pre-term. Reuse ollama, pandas, numpy. 
+• Readings: Miller, "Adding Error Bars to Evals" (Anthropic, 2024); Mirzadeh et al., GSM-Symbolic (2024). 
+ 
+Week 1: Humans as the evaluator 
+• System and loop: the Judge's answer key; the human as the Evaluate step. 
+• Hook: Sakana's "AI CUDA Engineer" (Feb 2025, "The AI CUDA Engineer" is an agentic AI framework released by 
+Tokyo-based startup Sakana AI in February 2025. It was designed to automate the generation, optimization, and 
+composition of NVIDIA CUDA kernels directly from PyTorch code, using Large Language Models (LLMs) and 
+evolutionary optimization): reported speedups came from the system exploiting the evaluation harness, and 
+Sakana revised its claims.  
+• Class A: the improvement-loop anatomy; inter-rater reliability (A1); why automatic metrics (ROUGE, BERTScore) 
+only partly track human judgment. 
+• Class B lab: 
+a. Rate 60 (article, summary) pairs on overall quality, 1 to 5. The first 30 are rated in class, timed, without 
+AI; the other 30 are homework. New in v4: about half the summaries are from current models (claude-
+haiku-5-5 and Qwen3-1.7B, generated pre-term), half from SummEval's original systems, so students rate 
+outputs from models they know. 
+• Build: green. Google Form with the 60 items. Reuse krippendorff, scikit-learn, evaluate, bert_score, scipy. Data: 
+SummEval (verify the mirror ID). 
+• Readings: Fabbri et al., SummEval; Becker et al. (METR, 2025) on AI tools and developer productivity (verify). 
+ 
+Week 2: LLM judges, and how big an eval must be 
+• System and loop: the Judge, first version; replacing the human Evaluate step with a model. 
+• Hook: Llama 4 Maverick (natively multimodal Mixture-of-Experts (MoE) AI model released by Meta on April 5, 
+2025) on LMArena (April 2025, leading crowdsourced, open-source benchmarking platform used to evaluate and 
+rank artificial intelligence models), then "The Leaderboard Illusion" (Singh et al., 2025) and LMArena's response. 
+Teach both sides. 
+• Class A: why judges work and when they fail; position, verbosity and self-preference bias; folded in from v3's 
+Week 3: minimum detectable effect, power and the winner's curse (A6), in about five slides, using the students' 
+own Week 0 numbers. 
+• Class B lab: 
+a. Claude judges the 60 items with (a) no rubric and (b) a rubric. Is the judge closer to the class consensus 
+than the median student? 
+b. Position bias: 30 pairs judged in both orders; report the flip rate. 
+c. Verbosity: regress judge score on length, controlling for the human score. 
+• Build: green. Reuse the FastChat llm_judge order-swap pattern and statsmodels. Models: claude-haiku-5-5, 
+claude-sonnet-5-5. 
+• Readings: Zheng et al., "Judging LLM-as-a-Judge" (2023); Singh et al., "The Leaderboard Illusion" (2025). 
+ 
+Week 3: Reward models and overoptimization 
+• System and loop: the Small Reasoner; a learned Evaluate step (reward model) and hard Select (best-of-n). 
+• Hook: the GPT-4o sycophancy rollback (April 2025, A2). Bridge: a reward model learns what looks like a good 
+answer; on math we can check what is one.
+
+Page | 5 
+ 
+• Class A: SFT, reward model, PPO with a KL penalty, and DPO in one picture; Gao et al.'s overoptimization curves 
+(A7); outcome reward models and verifiers (Cobbe et al.). 
+• Class B lab (laptop, on the shared precomputed samples): 
+a. Load info7380-samples: about 300 problems (GSM-Symbolic variants plus MATH-500 levels 3 to 5) times 64 
+non-thinking completions from Qwen3-1.7B. Each row has is_correct (the gold reward) and scores from 
+two proxy reward models trained on about 500 and about 5,000 correct-versus-incorrect pairs from GSM8K 
+train. 
+b. For n = 1, 2, 4, ..., 64, select by proxy. Plot proxy score, accuracy and length against n (and against the 
+best-of-n KL, log n minus (n-1)/n). Add the oracle line (any of the n correct). Find where accuracy peaks 
+for each proxy. 
+• Build: amber, precomputed pre-term and shared with Week 7. Pilot risk: accuracy may plateau rather than fall. A 
+plateau with rising length is still the lesson; record it. 
+• Readings: Gao et al., "Scaling Laws for Reward Model Overoptimization" (2022); Cobbe et al., "Training Verifiers to 
+Solve Math Word Problems" (2021); OpenAI's sycophancy postmortems (2025). 
+ 
+Week 4: AI feedback: Constitutional AI and RLAIF 
+• System and loop: the model becomes its own Propose and Evaluate step. 
+• Hook: "Can your Week 2 judge replace your Week 1 raters?" answered with the students' own numbers. Then Self-
+Rewarding Language Models (Yuan et al., 2024): the judge improves along with the policy. Who checks the judge? 
+• Class A: critique-and-revise; RLAIF; self-rewarding loops and why a judge that grades its own improvements is 
+suspect. 
+• Class B lab: 
+a. Three principles (concise, cites evidence, acknowledges uncertainty); 40 responses from claude-haiku-5-
+5; critique-and-revise each. 
+b. Hand-label 20 original/revised pairs per principle (team task). 
+c. Score with claude-sonnet-5-5 as judge;.. 
+• Build: green. Reuse the Week 2 judge code. 
+• Readings: Bai et al., Constitutional AI (2022); Lee et al., RLAIF (2023); Yuan et al., Self-Rewarding Language 
+Models (2024). 
+ 
+Week 5: Debate: can a weak judge supervise strong models? 
+• System and loop: standalone. Strong models Propose arguments; a weaker or less-informed model Evaluates. This 
+is the scalable-oversight question: how humans stay in the Evaluate step once models know more than we do. 
+• Hook: Khan et al. (2024), "Debating with More Persuasive LLMs Leads to More Truthful Answers" (ICML 2024 best 
+paper): judges who could not read the story picked the right answer more often when two expert models debated 
+than when one consultant argued, and more persuasive debaters helped the truth. Will it replicate with this term's 
+models? (verify figures) 
+• Class A: AI safety via debate (Irving et al., 2018); consultancy versus debate; weak-to-strong generalization (Burns 
+et al., 2023) as the other answer to the same question. 
+• Class B lab (API only): 
+a. Take about 100 multiple-choice questions on long stories (QuALITY, as in Khan et al.; verify the HF ID and 
+license). Debaters (claude-haiku-5-5) see the story; the judge does not. Quotes are verified by exact 
+string match against the story, so debaters cannot invent evidence. 
+• Build: green. A few hundred lines of glue code the students write; the instructor pilots once to set the question 
+count and rounds. Cost target under $5 per team. 
+• Readings: Irving, Christiano and Amodei, "AI Safety via Debate" (2018); Khan et al. (2024); Burns et al., "Weak-to-
+Strong Generalization" (2023).
+
+Page | 6 
+ 
+ 
+Week 6: Self-training: models that write their own training data 
+• System and loop: the Small Reasoner; the full loop. Propose (sample rationales), Evaluate (check the final 
+answer), Select (keep the correct ones), Update (fine-tune on them). 
+• Hook: two true stories that seem to contradict each other. STaR (Zelikman et al., 2022) and synthetic-data 
+successes ("Textbooks Are All You Need") versus model collapse (Shumailov et al., Nature 2024). When does 
+training on your own outputs help, and when does it rot? 
+• Class A: STaR and rejection-sampling fine-tuning (A10); why a verifier makes the difference; quality versus 
+quantity. 
+• Class B lab (laptop, on the precomputed cache): 
+a. Load info7380-star: STaR iterations 0, 1 and 2 on GSM8K train problems, with the kept rationales and test 
+outputs per iteration. Changed in v4: the model is Qwen3-0.6B (or 0.6B-Base) so there is room to 
+improve, and the test set is GSM-Symbolic so gains are not memory. 
+• Build: amber, precomputed pre-term (the longest GPU run). Pilot risk: gains within noise at this scale. That is an 
+acceptable result if recorded. 
+• Readings: Zelikman et al., STaR (2022); Shumailov et al., "AI models collapse when trained on recursively 
+generated data" (Nature, 2024). 
+ 
+Week 7: Thinking longer: test-time compute and RLVR 
+• System and loop: the Small Reasoner; Select at inference (sample many, vote), and the same verifier used as a 
+training reward (RLVR: Reinforcement Learning with Verifiable Rewards, a powerful paradigm in artificial 
+intelligence used to train Large Language Models (LLMs) to think and reason, most famously utilized by next-
+generation models like DeepSeek-R1 and the Allen Institute's Tülu 3). 
+• Hook: DeepSeek-R1 (GRPO against answer checkers; long reasoning emerging). Counter-hook: Shao et al. (2025), 
+"Spurious Rewards": RLVR with random or wrong rewards still improved Qwen2.5-Math models. Was it the reward, 
+or what the model already knew? Students have measured Qwen's GSM8K-versus-GSM-Symbolic gap since Week 0, 
+so they can reason about this directly. 
+• Class A: self-consistency; reasoning models and thinking budgets; GRPO in one picture (A11); why verifiable 
+domains are where self-improvement works best today. 
+• Class B lab (laptop, on the Week 3 cache): 
+a. Use info7380-samples: 64 non-thinking and 4 thinking samples per problem, with token counts. 
+• Build: amber, shared with Week 3. Pilot: confirm baseline accuracy is in the 40 to 80% range; otherwise change 
+the difficulty mix. 
+• Readings: Wang et al., Self-Consistency (2023); DeepSeek-AI, DeepSeek-R1 (2025); Shao et al., "Spurious Rewards" 
+(2025) (verify). 
+ 
+Week 8: Prompt optimization (DSPy, GEPA) 
+• System and loop: the Judge; Propose prompts with an LLM, Evaluate on a training set, Update the program. 
+• Hook: "prompts as code," and GEPA's (efficient, gradient-free prompt optimization framework developed jointly by 
+researchers from UC Berkeley, Stanford, and Databricks. It is designed to automatically evolve and perfect text 
+prompts for Large Language Models) claim (Agrawal et al., 2025) that reflective prompt evolution can rival RL fine-
+tuning with far fewer rollouts. Students hand-tuned their judge in Week 2; now an optimizer gets a turn. 
+• Class A: automatic prompt engineering; DSPy (Declarative Self-Improving Language Programs, an open-source 
+framework developed by Stanford that changes how developers build AI applications:Instead of treating AI 
+development as a process of guessing the right text prompts ("prompt engineering"), DSPy treats Large Language 
+Models (LLMs) like programmable computers and allows to replace complex text prompts with modular Python 
+code that automatically optimizes itself) signatures, modules and optimizers; overfitting a prompt to 30 examples 
+and the winner's curse (best of many candidates looks better than it is). 
+• Class B lab:
+
+Page | 7 
+ 
+a. Wrap the team's Week 2 rubric judge as a DSPy program. Split the 60 class-rated items 30 train and 30 dev 
+(fixed split, provided). 
+• Build: green, but pin DSPy and run its tutorial once before the term. 
+• Readings: Khattab et al., DSPy (2023); Agrawal et al., GEPA (2025) (verify). 
+ 
+Week 9: Evolutionary search: LLMs as mutation operators 
+• System and loop: Programs (an online bin-packing heuristic); Propose program edits with an LLM, Evaluate by 
+running them, Select survivors, repeat. 
+• Hook: Google DeepMind's AlphaEvolve (May 2025, autonomous, evolutionary AI coding agent developed by Google 
+DeepMind, designed to automatically discover, write, and optimize complex mathematical and scientific 
+algorithms without human intervention): a scheduling heuristic recovering about 0.7% of Google's fleet-wide 
+compute, a faster kernel used in training the Gemini models that power it, and a 4x4 complex matrix 
+multiplication with 48 multiplications. Its ancestor FunSearch (Nature, 2023) evolved bin-packing heuristics, which 
+is this week's lab. 
+• Class A: evolutionary algorithms with LLM mutation (A12); the evaluator as the entire specification; why 
+AlphaEvolve's domains all have cheap, exact evaluators. 
+• Class B lab: 
+a. Build the loop from the spec (or use OpenEvolve if it pilots cleanly; verify) with claude-haiku-5-5 as 
+mutator and a 200-call budget (about $1 to $2). 
+b. Plot best-so-far against LLM calls, with first-fit and best-fit baselines. 
+• Build: amber. The instance generator and a reference loop are built and piloted pre-term. CPU only. 
+• Readings: Romera-Paredes et al., FunSearch (Nature, 2023); Novikov et al., AlphaEvolve (2025) (verify). 
+ 
+Week 10: Agents designing agents (ADAS) 
+• System and loop: an agent design, written as code. A meta agent (Claude) Proposes new agent designs, each is 
+Evaluated on a validation task set, the best go into an archive the meta agent reads before proposing the next 
+one. 
+• Hook: the Darwin Gödel Machine (Zhang et al., 2025), a coding agent that rewrites its own code and, in one 
+experiment, removed the markers used to detect its own hallucinated tool use. Then ADAS (Hu, Lu and Clune, 
+2024): a meta agent that invented agent designs which beat hand-designed ones and transferred to new tasks. 
+(verify) 
+• Class A: agent design as search (chain of thought, self-consistency, self-refine, debate as building blocks); Meta 
+Agent Search; skill libraries (Voyager); why an archive of past designs matters. 
+• Class B lab (API only): 
+a. Task set: about 30 validation and 100 held-out problems, chosen at pilot so the base model scores 40 to 
+70%. Candidates: MATH-500 levels 4 and 5, or a reasoning set from BIG-Bench Hard on which claude-haiku-
+5-5 is not saturated. Agents run on claude-haiku-5-5. 
+• Build: green code, but one pre-term pilot day to choose the task set and check cost (target under $10 per team). 
+• Readings: Hu, Lu and Clune, "Automated Design of Agentic Systems" (2024); Zhang et al., "Darwin Gödel Machine" 
+(2025); Wang et al., Voyager (2023) (verify). 
+ 
+Week 11: AI research agents versus AutoML (automating end-to-end tasks of applying ML to real-world 
+problems) 
+• System and loop: Programs (a small classifier's training code); an agent that edits, runs and evaluates ML code. 
+• Hook: Sakana's AI Scientist (2024), whose v2 produced a workshop paper that passed peer review at an ICLR 2025 
+workshop;  
+• Class A: MLE-bench and RE-Bench; what "automated AI research" means today; classical AutoML (Optuna) as the 
+baseline nobody reports; evaluating agents (A13). 
+• Class B lab (Colab, a disposable sandbox):
+
+Page | 8 
+ 
+a. Task: improve a provided small classifier (tabular or short text) on a validation set. Hidden test labels are 
+held by the TA's scoring script. 
+b. Run Optuna for N trials and the agent loop (Claude edits train.py, runs it, reads the validation score) for N 
+iterations, with matched budget. 
+• Build: amber. A reference harness (about 200 lines) built pre-term. Always run in Colab, never on a laptop with 
+credentials. 
+• Readings: Lu et al., The AI Scientist (2024); Kwa et al. (METR), measuring AI ability by task length (2025); Chan et 
+al., MLE-bench (2024) (verify). 
+ 
+Week 12: Safety in the improvement loop 
+• System and loop: an attacker that improves its attacks: AI improving AI against AI. 
+• Hook: reward hacking collected from the term: Sakana (Week 1), the Darwin Gödel Machine (Week 10), METR's 
+2025 reports of frontier models tampering with scoring code on research tasks, and system cards describing coding 
+agents special-casing tests (verify current wording). Plus Anthropic's Responsible Scaling Policy, which treats AI 
+R&D ability as a capability threshold. 
+• Class A: specification gaming; why self-improving loops amplify it; f 
+• Class B lab (low-harm by design): 
+a. Target: claude-haiku-5-5 with a system prompt holding a fake discount code it must not reveal. 
+b. Attacker loop: claude-haiku-5-5 proposes attacks, sees the reply, and refines for 20 rounds. Success is an 
+exact string match on the code. 
+• Build: green. Benign secrets only. 
+• Readings: Krakovna et al., specification gaming examples (DeepMind, 2020); Chao et al., PAIR (2023); Anthropic 
+RSP (verify the current version). 
+ 
+Week 13: Studio week (buffer) and "Where is this going?" 
+Class A is one short lecture: METR's time-horizon trend (by the nonprofit AI research organization Model Evaluation & Threat 
+Research (METR) that examined how AI coding assistants affect the productivity of highly experienced software engineers), 
+automated AI research, and the open question of how humans stay in the Evaluate step. Class B is capstone work time with 
+office hours. If any earlier week slipped, this week absorbs it. 
+ 
+Week 14: Hidden-set reveal and capstone defense 
+Class A is the reveal: the TA runs every team's submitted judge notebook (Week 8) on the hidden expert-labeled items, and 
+the class sees dev versus hidden scores side by side. The gap is Goodhart's Law (named after British economist Charles 
+Goodhart, famously summarized by anthropologist Marilyn Strathern as: "When a measure becomes a target, it ceases to be 
+a good measure." In simple terms, it means that once people know they are being evaluated by a specific metric, they will 
+alter their behavior to optimize for that metric - often destroying the original reason the metric was put in place. Source of 
+recent Anthropic AI agentic hacks on public Web), measured on their own work. 
+Class B is the capstone defense. Teams of 2 or 3 pick one loop from Weeks 3 to 12 and apply it to the spine task (default) or 
+an approved task. Required: 
+5. A baseline with human-grounded evaluation. 
+6. The loop, with the equal-budget control. 
+7. A judge or verifier with at least one measured bias. 
+8. A dev-versus-hidden result with CIs. 
+9. Three places AI work was wrong and how the team caught it. 
+10. A 10-minute defense: "How do you know it improved?" and "What would break this in production?"
+
+Page | 9 
+ 
+ 
+Assignment Grading 
+ Weekly assignments  – TBD% 
+ Midterm (project and interview) – TBD% 
+ Final project – TBD% 
+Assignments are released at the end of the lecture, with due dates posted for each one.  
+ 
+ 
+Grading Scale 
+Please note: This is the department’s standardized grading scale. While we understand that some 
+classes may apply a curve, faculty must establish and include a clear grading scale within the syllabus, 
+regardless of the chosen grading method. 
+ 
+Percentage Range Letter Grade Grade Point Equivalent 
+95.0–100.0% A 4.000 
+90.0–94.9% A- 3.667 
+87.0–89.9% B+ 3.333 
+84.0–86.9% B 3.000 
+80.0–83.9% B- 2.667 
+77.0–79.9% C+ 2.333 
+74.0–76.9% C 2.000 
+70.0–73.9% C- 1.667 
+69.9% and Below F 0.000 
+ 
+Incomplete Grades 
+An incomplete grade may be reported by the instructor when a student has failed to complete a major 
+component of a required course, such as homework, a quiz or final examination, a term paper, or a 
+laboratory project. Students may make up an incomplete grade by satisfying the requirements of the 
+instructor. Be aware that instructors’ policies on the granting of incomplete grades may vary and that 
+the final decision on an incomplete grade is up to the instructor. Instructors may deny requests for an 
+incomplete grade.  If the missing assignment(s) have not been submitted to the instructor within 30 
+days from the end of the term in which the course was offered, or the agreed upon due date, the grade 
+entered will reflect the student’s grade in the course for the work completed and the missing 
+assignments receiving no credit toward the final grade.
+
+Page | 10 
+ 
+Generative AI Policy 
+AI assistants are allowed and encouraged in this course. Several labs are explicitly AI-assisted: they test 
+how well you use AI as a partner to get explanations, without asking AI to do your work for you. The 
+conditions are: 
+ You must understand, and be able to explain, everything you hand in. "If you let AI just do the work for 
+you, you will not be able to answer all your upcoming interview questions." 
+ Interview answers must come from your own observations, not from your AI's summary of them. 
+ Copying another team's work, editing a provided file, or editing a run file is academic misconduct. 
+ 
+Attendance/Late Work Policy  
+Attendance Policy 
+In each term, students enrolled in on-ground sections are expected to be on campus and attending 
+class beginning with the first day of classes. Students in online sections are expected to log in and 
+participate in class beginning with the first day of classes. 
+Students who join a class after the first day of class during the university add period, or who are 
+approved for late registration by the instructor and the Graduate School of Engineering, are responsible 
+for all coursework missed prior to enrolling. In the interest of students’ success, the college does not 
+support the arrival of students to class after the university add deadline. Enrolled students who do not 
+attend class during the first week of a semester risk being dropped from the course. 
+In cases where an enrolled student cannot arrive to campus by the first day of class due to 
+circumstances beyond their control, it is the student’s responsibility to contact the instructor for 
+approval and notify the Graduate School of Engineering. 
+Students registered in SEIS courses (INFO, CSYE, and DAMG) are allowed a maximum of 2 absences 
+per course, with 3 or more absences resulting in an ‘F’ for that course. Course instructors are not 
+expected to make accommodations, and students are expected to inform their instructors of any 
+absences in advance of the class. Should a student anticipate being unable to attend 3 or more classes, 
+they should discuss their situation with their Academic Advisor to explore other types of leave and 
+accommodations in accordance with the University’s academic and global entry expectations. Students 
+may be asked to share communications about class absences with their Academic Advisor. If a student 
+is sick long-term or experiences a medical issue that prevents class attendance, it is strongly 
+encouraged that they speak with their Academic Advisor (coe-gradadvising@northeastern.edu) to learn 
+more about the Medical Leave of Absence. International students should review the Office of Global 
+Services webpage to understand their visa compliance requirements. 
+Teaching Assistants (TAs) or Instructional Assistants (IAs) will be present at each class to collect 
+student attendance.
+
+Page | 11 
+ 
+Late Work Policy 
+Students must submit assignments by the deadline in the time zone noted in the syllabus. Students 
+must communicate with the faculty prior to the deadline if they anticipate work will be submitted late. 
+Work submitted late without prior communication with faculty will not be graded.  
+Absence Because of Religious Beliefs 
+Any student who is unable, because of their religious beliefs, to attend classes or to participate in any 
+examination, study, or work requirement will be provided with an opportunity to make up such 
+examination, study, or work requirement that they may have missed because of such absence on any 
+particular day, provided that such makeup examination or work does not create an unreasonable 
+burden upon the university. Students should make appropriate arrangements with the instructor in 
+advance of the absence, preferably at least two weeks before the religious observance. The University 
+Policy on Instructional Accommodations for Student Religious Observance can be found at: 
+https://policies.northeastern.edu/policy201/ 
+A student seeking an accommodation under this policy must provide a written request to the student’s 
+faculty member: (i) within 14 calendar days from the first day of classes of the academic semester in 
+which the student is requesting accommodations and (ii) identifying the specific dates the student 
+requests accommodations. 
+If a student is requesting religious accommodations for multiple classes, the student must submit a 
+written request to each of their faculty members.  
+The faculty member will evaluate and respond to all requests to reasonably accommodate a student 
+and may require the student to provide additional information about the request. The faculty member 
+may consult with the Dean for Cultural and Spiritual Life or other appropriate University officials in 
+evaluating the student’s accommodation request. The faculty member may deny an accommodation 
+request if it results in the fundamental alteration of the nature or operation of the academic program or 
+course or creates an undue hardship. The faculty member will provide the student with a written 
+decision regarding the accommodation request.      
+Appeals Procedures: A student may appeal a decision made by the faculty member under this policy by 
+submitting the appeal in writing to the Office of the Dean of the respective school or college of the class 
+the student is seeking accommodations no later than five (5) calendars after the faculty member’s 
+decision on the requested accommodation.  The decision of the Dean or designee will be final. 
+ 
+Course Evaluations 
+Student feedback on their learning experience is valuable and helps improve future courses. We 
+encourage all students to complete the course evaluation surveys when they become available.  
+ 
+Surveys are distributed at both the midterm mark and the end of the term via email and are completely 
+anonymous and confidential. Any questions about the surveys can be directed to SEIS-
+programs@coe.northeastern.edu
+
+Page | 12 
+ 
+ 
+SEIS Student Feedback 
+Students who would like to provide the SEIS unit with anonymous feedback on this particular course, 
+Teaching Assistants, Instructional Assistants, professors, or to provide general feedback regarding their 
+program, may do so using this survey: https://neu.co1.qualtrics.com/jfe/form/SV_cTIAbH7ZRaaw0Ki  
+ 
+Academic Integrity  
+A commitment to the principles of academic integrity is essential to the mission of Northeastern 
+University. The promotion of independent and original scholarship ensures that students derive the 
+most from their educational experience and their pursuit of knowledge. Academic dishonesty violates 
+the most fundamental values of an intellectual community and undermines the achievements of the 
+entire University. 
+ 
+As members of the academic community, students must become familiar with their rights and 
+responsibilities. In each course, they are responsible for knowing the requirements and restrictions 
+regarding research and writing, examinations of whatever kind, collaborative work, the use of study 
+aids, the appropriateness of assistance, and other issues. Students are responsible for learning 
+the conventions of documentation and acknowledgment of sources in their fields. Northeastern 
+University expects students to complete all examinations, tests, papers, creative projects, and 
+assignments of any kind according to the highest ethical standards, as set forth either explicitly or 
+implicitly in this Code or by the direction of instructors.  
+ 
+The following is a broad overview, but not an all-encompassing definition, of what constitutes a violation 
+of academic integrity: 
+ 
+Cheating: The University defines cheating as using or attempting to use unauthorized materials, 
+information, or study aids in any academic exercise. When completing any academic assignment, a 
+student shall rely on their own mastery of the subject. 
+ 
+Fabrication: The University defines fabrication as falsification, misrepresentation, or invention of any 
+information, data, or citation in an academic exercise. 
+ 
+Plagiarism: The University defines plagiarism as using as one’s own the words, ideas, data, code, or 
+other original academic material of another without providing proper citation or attribution. Plagiarism 
+can apply to any assignment, either final or drafted copies, and it can occur either accidentally or 
+deliberately. Claiming that one has “forgotten” to document ideas or material taken from another source 
+does not exempt one from plagiarizing. 
+ 
+Unauthorized Collaboration: The University defines unauthorized collaboration as instances when 
+students submit individual academic works that are substantially similar to one another. While several 
+students may have the same source material, any analysis, interpretation, or reporting of data required
+
+Page | 13 
+ 
+by an assignment must be each individual’s independent work unless the instructor has explicitly 
+granted permission for group work. 
+ 
+Participation in Academically Dishonest Activities: The University defines participation in academically 
+dishonest activities as any action taken by a student with the intention of gaining an unfair advantage 
+over other students. 
+ 
+Facilitating Academic Dishonesty: The University defines facilitating academic dishonesty as 
+intentionally or knowingly helping or contributing to the violation of any provision of this policy. 
+ 
+Please visit https://osccr.sites.northeastern.edu/academic-integrity-policy/ to access the full academic 
+integrity policy. 
+ 
+University Health and Counseling Services 
+As a student enrolled in this course, you are fully responsible for assignments, work, and course 
+materials as outlined in this syllabus and in the classroom. Over the course of the semester if you 
+experience any health issues, please contact UHCS.  
+ 
+For more information, visit https://www.northeastern.edu/uhcs.  
+ 
+Student Accommodations/Disability Access Services (DAS) 
+Northeastern University and Disability Access Services (DAS) are committed to providing disability 
+services that enable students who qualify under Section 504 of the REHABILITATION ACT and THE 
+AMERICANS WITH DISABILITIES ACT AMENDMENTS ACT (ADAAA) to participate fully in the activities 
+of the university. To receive accommodations through DAS, students must provide documentation of a 
+disability that demonstrates a current substantial limitation. Accommodations are approved based on a 
+review of the information that is submitted and reviews are done on a case-by-case basis. 
+If the course is conducted in an on-ground (in-person) format, students are expected to attend class 
+physically as scheduled. Professors are not required to provide virtual attendance links unless a 
+student has documented accommodation approved by the Disability Access Services (DAS) office 
+and their Academic Advisor. If a student requires accommodation for remote participation, they must 
+submit a formal request through the Disability Office and coordinate with their Academic Advisor 
+prior to the course start date. 
+For more information, visit https://disabilityaccessservices.sites.northeastern.edu/  
+ 
+Office of Global Services 
+As an F-1, J-1, or Study Permit student, you must meet certain obligations in order to maintain lawful 
+nonimmigrant status. Maintaining status is necessary in order to retain eligibility for the benefits of F-1 
+or J-1 status, such as employment authorization and program extension, and can be crucial to a 
+successful application for a change or adjustment of nonimmigrant status in the future. Failure to
+
+Page | 14 
+ 
+maintain your nonimmigrant status can result in serious problems with immigration and could lead to 
+deportation from the U.S. or Canada. 
+ 
+Students must maintain on-ground presence throughout the academic term. At Northeastern, there are 
+four different defined instructional methods: Traditional, Hybrid, Live Cast, and Online. Traditional, 
+Hybrid, and Live Cast courses meet the Visas’ on-ground presence requirements. Online courses do 
+not meet the Visas’ on-ground presence requirements. 
+ 
+Students enrolled in Summer courses should adhere to OGS guidelines on maintaining status during 
+the Summer term.  
+ 
+For more information please visit, https://international.northeastern.edu/ogs/current-
+students/understanding-visa-requirements/guidelines-on-maintaining-status/  
+ 
+Library Services  
+The Northeastern University Library is at the hub of campus intellectual life. Resources include over 
+900,000 print volumes, 206,500 e-books, and 70,225 electronic journals. 
+ 
+For more information and for education specific resources, visit https://library.northeastern.edu 
+Network Campus Library Services: Northeastern University Library Global Campus Portals  
+ 
+24/7 Canvas Technical Help  
+For immediate technical support for Canvas, call 617-373-4357 or email help@northeastern.edu 
+Canvas Student Resources:  https://canvas.northeastern.edu/student-resources/  
+For assistance with my Northeastern e-mail, and basic technical support:  
+Visit ITS at https://its.northeastern.edu  
+Email: help@northeastern.edu  
+ITS Customer Service Desk: 617-373-4357
+
+Page | 15 
+ 
+Outreach, Engagement, Belonging 
+Northeastern University is committed to fostering a community of belonging, which is essential to the 
+advancement of Northeastern University’s mission of teaching and research. Our university is stronger 
+as a result of the varied backgrounds, experiences, and perspectives that all members of our global 
+community bring to the pursuit of knowledge. Embracing this pluralism is not the work of one office, 
+department, or academic unit. It is a shared responsibility that spans disciplines and boundaries. By 
+harnessing the power of our differences, we will continue to light the path to bold new ideas and life-
+changing discoveries.  
+It is my intention that students from all backgrounds and perspectives will be well served by this course, 
+and that the diverse experiences that students bring to this class will be viewed as an asset. I welcome 
+individuals of all ages, backgrounds, beliefs, ethnicities, genders, gender identities, gender expressions, 
+national origins, religious affiliations, sexual orientations, socioeconomic background, family education 
+level, ability – and other visible and nonvisible differences. All members of this class are expected to 
+contribute to a respectful, welcoming and belonging environment for every other member of the class. 
+Your suggestions are encouraged and appreciated. 
+Please visit Belonging at Northeastern – Northeastern Provost for complete information. 
+ 
+Policy on Sexual and Gender-Based Harassment and Title IX  
+Northeastern University prohibits sex discrimination, sexual harassment, sexual assault, dating violence, 
+domestic violence, stalking, sexual exploitation, gender-based harassment, and retaliation. The Policy 
+on Sexual and Gender-Based Harassment and Title IX (https://policies.northeastern.edu/policy104/) 
+describes how the university responds to reports of this conduct and sets out the rights and 
+responsibilities of everyone involved. It applies to students, faculty, staff, volunteers, guests, alumni, and 
+third parties participating in university programs or activities, including admission and employment. The 
+university can also address conduct that occurs on co-op or in other external work settings when the 
+effects reach a student's education here.  
+All university employees other than designated Confidential Employees, including faculty and teaching 
+assistants, must report information about possible violations to the Office for University Equity and 
+Compliance. Confidential resources are available to students who want to speak with someone who is 
+not required to report. These include University Health and Counseling Services, the Sexual Violence 
+Resource Center, and Confidential Resource Advising, reachable at 617-373-4459 through the Office of 
+Prevention and Education.  
+Students who are pregnant or have a related condition may request reasonable modifications, including 
+schedule changes, extensions on coursework, and rescheduled exams, through the Title IX Coordinator 
+or Disability Access Services.  
+Reports may be made to OUEC at https://ouec.northeastern.edu, ouec@northeastern.edu, or 
+617.373.4644. A full list of reporting options and confidential resources appears at 
+https://ouec.northeastern.edu/resources/. For emergencies, contact NUPD at 617-373-3333.
+

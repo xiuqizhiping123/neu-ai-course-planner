@@ -1,4 +1,4 @@
-# NEU AI Course Planner (Mini Project)
+# NEU AI Course Planner
 
 An LLM-powered academic advising agent built to help Northeastern University students generate feasible, personalized
 semester course plans with deterministic prerequisite validation and explainable requirement justifications.
@@ -7,15 +7,16 @@ semester course plans with deterministic prerequisite validation and explainable
 
 Run these commands from the root of a fresh checkout with `uv` installed. The project requires Python 3.14 or newer.
 
-1. Install the locked dependencies and copy the bundled Spring 2027 release into the Agent's runtime directory.
+1. Install the locked dependencies and copy the bundled Spring 2027 release and advising files into `data/`.
 
    ```text
    uv sync --locked
    uv run python -c "from shutil import copytree; copytree('sample_data/runtime', 'data/runtime')"
+   uv run python -c "from shutil import copytree; copytree('sample_data/advising', 'data/advising')"
    ```
 
-   If you have already copied the sample release, skip the copy step. The bundled data covers the Boston
-   MS-SES program and requires no data collection or cleanup before the demo.
+   Skip either copy command if that destination already contains the data you want to use. The bundled release
+   includes the supported MSIS and MS-SES campuses and is ready for the scheduling demos.
 
 2. Create a `.env` file in the repository root and supply your own API key. The default model is DeepSeek.
 
@@ -37,11 +38,12 @@ Run these commands from the root of a fresh checkout with `uv` installed. The pr
 
 ## 1. Project Scope & Architecture Strategy
 
-The full Spring 2027 release covers on-campus MSIS at eight campuses and MS-SES at three campuses. It includes Project
-and Thesis paths at each campus and Coursework paths at the US campuses.
+The bundled Spring 2027 release covers on-campus MSIS at eight campuses and MS-SES at three campuses. It includes
+30 program options across Coursework, Project, and Thesis, with Coursework available at the U.S. campuses.
 
-Course Data: The bundled Spring 2027 release contains 33 course records and 33 Boston sections, with credits,
-prerequisites, and meeting details.
+The release contains 149 catalog course records and 112 section records, including 35 Boston sections and
+24 Online sections. Course records include credits and prerequisites. Section records include meeting details
+where available.
 
 Explainable Schedules: Every recommendation explains how it meets prerequisites, credit limits, and graduation rules.
 
@@ -49,7 +51,7 @@ Explainable Schedules: Every recommendation explains how it meets prerequisites,
 
 ## 2. Core Agent Tools
 
-Instead of fragile web scrapers, the agent relies on three deterministic local Python tools to execute a
+The agent uses deterministic local Python tools to execute a
 **Plan $\rightarrow$ Verify $\rightarrow$ Self-Correct** loop:
 
 The Python functions live in `course_planner.planning_tools`.
@@ -66,6 +68,24 @@ The Python functions live in `course_planner.planning_tools`.
    accepts `completed_courses`, `grades`, `max_credits`, and `program_id`. Pass a course-to-CRN mapping to pin
    sections. The result includes selected sections, a credit range, and projected degree progress. Check
    `schedule_complete` for missing meeting times. Seat counts reflect the snapshot.
+4. **`read_syllabus(term, crn, view="full")`** reads converted text for one section from the latest local syllabus
+   snapshot for its Banner term. The `coursework` view omits recognized template paragraphs for course comparisons.
+   Use the full view for course policies. Output includes the source URL and page numbers when available.
+5. **`get_first_semester_guidance(program_id, entry_term=None)`** returns the shared program template.
+   A known entry term also selects any published course recommendations for that campus and intake.
+   Use the target term to look up section availability separately.
+
+Maintain advising templates and campus guidance in `data/advising/`. In `data/advising/campus-advising.json`,
+index first-semester guidance by Banner entry term and base program ID. Keep the source PDF under `docs/` and
+record its official URL. Record course codes in the guide and get CRNs from the section snapshot.
+
+To prepare a downloaded syllabus snapshot for the reader, convert its `pdf` folder into the sibling `text` folder.
+The `--page-breaks` option preserves PDF page references. Existing plain text remains readable.
+
+```powershell
+$snapshot = "data/syllabi/raw/YOUR_SNAPSHOT_ID"
+uv run python scripts/pdf_to_text.py "$snapshot/pdf" -o "$snapshot/text" --page-breaks
+```
 
 ---
 

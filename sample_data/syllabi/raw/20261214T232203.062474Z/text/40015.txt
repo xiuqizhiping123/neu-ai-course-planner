@@ -1,0 +1,881 @@
+INFO 7375: Computational Skepticism for AI
+
+Spring 2027 | Northeastern University College of Engineering | SEIS
+
+Course Information
+
+Course Title: Computational Skepticism for AI
+Course Number: INFO 7375
+Term and Year: Spring 2027, January 13–May 2
+Credit Hours: 4 SH
+Section: 13
+CRN: 40015
+Course Format: On-ground, Boston campus
+Meeting Times: Mondays and Thursdays, 11:45 a.m.–1:25 p.m. Eastern
+Classroom: To be assigned
+First class meeting: Thursday, January 14, 2027
+Course website: Canvas
+Course repository: https://github.com/nikbearbrown/info-7375-computational-skepticism-for-ai
+
+Instructor Information
+
+Full Name: Professor Nik Bear Brown
+Email Address: ni.brown@neu.edu
+Office: 505A Dana Hall
+Office Hours: Zoom by appointment; email to schedule
+Response time: Within 48 hours on weekdays
+Do not send email to brown.ni@husky.neu.edu; the instructor does not monitor that student email address.
+
+Teaching Assistant Information
+
+TBA. TA contact information, section responsibilities, and student hours will be posted on Canvas during the first
+week. Programming questions go to TAs first; if unresolved, TAs will escalate to the instructor.
+
+Course Prerequisites
+
+A strong programming background is required. A commitment to independent research is expected.
+
+Course Description
+
+INFO 7375 — Computational Skepticism for AI centers the validation of agentic systems: AI systems that plan,
+use tools, take actions, and interact with people or external services. Model-level tests remain foundational, but
+students must also examine task completion, tool reliability, permissions, evidence, failure recovery, and human
+oversight across the whole workflow. It is a graduate course in the methodology of AI validation: the systematic
+practice of doubting, testing, and documenting the limits of AI systems before and during deployment. The course
+addresses a structural gap in AI education — the gap between the ability to build and deploy models and the
+ability to evaluate whether those models are doing what their builders believe they are doing.
+
+The course opens with two introductions: Agents: Understanding Before Delegating, followed by Agentic Loops.
+Students then read the thirteen selected chapters of Computational Skepticism for AI in order: the skeptic's toolkit;
+probability and uncertainty; data validation; robustness; explainability; bias; fairness; agent validation; delegation;
+visualization; communicating uncertainty; accountability; and the limits of AI. An independent research project
+develops throughout the course and culminates in a complete validation pipeline for a real AI system.
+Causal reasoning runs through the course as a developmental arc. Pearl's three-rung ladder — observation,
+intervention, counterfactual — supports the distinction between correlation, causal intervention, and
+accountability. Applications develop through data validation, bias and fairness, and accountability; reading weeks
+follow the revised schedule below rather than the previous Week 3–13 sequence.
+Assessment is designed to produce evidence of genuine engagement rather than artifact production. Every
+graded submission requires a Frictional Journal entry: a timestamped prediction made before the work begins and
+a reflection completed immediately after. The research project is presented four times in a Living Deck format; the
+Changelog History — the complete record of what changed, why, and what each prior version got wrong — is
+submitted alongside the final paper as the semester-long frictional record. A non-graded Calibration Baseline,
+administered three times, tracks metacognitive development: whether students are becoming better at knowing
+what they know, not only at knowing more.
+The course is grounded in the claim that the cognitive capacities most essential to responsible AI deployment —
+causal reasoning, metacognitive supervision, counterfactual analysis, and calibrated uncertainty communication
+— are precisely those where current AI systems are weakest. Learning to exercise those capacities rigorously is
+what this course is for.
+
+Welcome
+
+I study the places where AI is confidently wrong — and the human capacities required to catch it. That
+intersection is what this course is about.
+We are building on a specific premise: that the most dangerous AI failure is not the one that crashes visibly. It is
+the one that produces a plausible answer to the wrong question, a statistically valid output on a causally
+incoherent claim, a bias-amplifying model deployed by people who had the technical skill to build it and the wrong
+conceptual framework to question it.
+The tools to address that failure are not purely technical. They are philosophical, methodological, and — at the
+level that matters most — metacognitive. You have to know what a correct answer looks like before you receive
+one. You have to be able to formulate the right question before any algorithm can optimize toward it. Those are
+not things machines do well. They are what this course is for.
+What I am asking of you: come prepared, engage critically, and do not mistake fluency with tools for
+understanding of the systems those tools are built on. What you can expect from me: transparency about what I
+know and don't, feedback that takes your work seriously, and the same scrutiny I am asking you to apply to AI
+systems applied to the ideas in this course.
+I use generative AI tools in developing this course — for drafting case studies, generating first-pass specifications,
+and editing materials. I document my own use in the same format I ask of you. The course argues that meaningful
+work in the AI era is supervision and validation, not generation. I try to practice that argument here.
+If you are facing something — academically, personally, professionally — reach out before it becomes an
+emergency. I mean that.
+
+Course Learning Outcomes
+
+By the end of this course, you will be able to:
+     ●    EVALUATE AI model outputs for systematic failure modes using computational validation frameworks,
+          distinguishing between technical errors and structural misalignment between model design and real-world
+          deployment context. (Bloom's: Evaluate — Tier 4: Metacognitive & Supervisory)
+
+    ●    DIAGNOSE dataset and model bias by applying quantitative fairness metrics and tracing bias from data
+         collection through model output, identifying which mitigation strategies are appropriate to each bias type.
+         (Bloom's: Analyze — Tier 4: Metacognitive & Supervisory)
+    ●    CONSTRUCT causal and counterfactual arguments about AI system behavior using Pearl's three-rung
+         ladder, distinguishing observational claims (what correlates) from interventional claims (what would
+         change if we acted) and counterfactual claims (what would have happened). (Bloom's: Create — Tier 5:
+         Causal & Counterfactual)
+    ●    CRITIQUE explainability outputs — including SHAP values, LIME explanations, and counterfactual
+         explanations — by identifying the gap between what the model explanation shows and what domain
+         knowledge requires. (Bloom's: Evaluate — Tier 4: Metacognitive & Supervisory)
+    ●    APPLY adversarial attack and defense techniques to demonstrate model fragility under distribution shift,
+         documenting the conditions under which a model's apparent performance does not generalize. (Bloom's:
+         Apply — Tier 4: Metacognitive & Supervisory)
+    ●    DEVELOP a research-quality AI validation pipeline for a real system, including methodology
+         documentation, bias audit, explainability analysis, and a structured account of what the model cannot do.
+         (Bloom's: Create — Tiers 4 & 5)
+    ●    COMMUNICATE uncertainty and model limitations to both technical and non-technical audiences using
+         data visualization and structured argumentation, without overstating or understating confidence. (Bloom's:
+         Apply — Tier 4: Metacognitive & Supervisory)
+A note on these outcomes and the course's larger argument: Every outcome above operates at the Analyze,
+Evaluate, or Create level of Bloom's Taxonomy — and maps directly to Tier 4 (Metacognitive & Supervisory) and
+Tier 5 (Causal & Counterfactual) of the Irreducibly Human framework: the cognitive capacities where current AI
+systems are weakest and where human judgment remains essential. Pattern recognition and fact retrieval (Tier 1)
+are what the tools are for. These outcomes are what you are for.
+
+Course Tracks
+
+These are overlapping project emphases, not separate curricula or ranked levels. All students complete the
+shared course core, assignments, and research requirements under the existing grading policy. The
+strong-programming prerequisite applies to every track. All tracks study agentic systems that plan, use tools, take
+actions, and interact with people or external services. The tracks differ in emphasis, not in whether students
+validate the complete agentic workflow.
+
+Track 1: Human-Centered Agentic Systems and Transparency
+
+For students interested in the front end of agentic systems: interfaces that help people inspect an agent's
+evidence and actions, understand uncertainty, recognize failure, and decide when to intervene. Projects
+emphasize agent transparency dashboards, explanations, trust calibration, approval interfaces, and human-agent
+handoffs.
+
+Track 2: Statistical and Causal Validation of Agentic Systems
+For students interested in analytical work: experimental design, causal inference, bias measurement, uncertainty,
+and the evidence behind an agent's claims and actions. Projects emphasize controlled agent evaluations, audits
+of outcomes across groups, counterfactual analysis, and tests that separate genuine gains from confounding or
+benchmark artifacts.
+
+Track 3: Agentic Engineering and Reliability
+For students interested in engineering agents that remain reliable while operating in the wild. Projects emphasize
+tool-use tests, bounded authority, evaluation pipelines, monitoring, failure detection and recovery, human
+escalation, and deployment safeguards. Reliability must be demonstrated under realistic disruptions, not inferred
+from a successful demonstration.
+
+Jobs related to Track 1 – Human-Centered Agentic Systems and Transparency
+Product Designer, Agent Experience; Product Designer, Agentic Coding; Product Designer, AI Builders; Product
+Design Intern for AI and Human Agents Platform; Product Designer; Design Engineer; Open Source Design
+Engineer; UX Engineer; Software Engineer, AI Native UX; Frontend Software Engineer, AI Product; Full-Stack AI
+Engineer; AI Product Manager; Product Manager, Agents; Product Manager, Agent Development; Agent
+Strategist; Forward Deployed AI Engineer; Forward Deployed AI Solutions Engineer.
+Jobs related to Track 2 – Statistical and Causal Validation of Agentic Systems
+AI Evals Engineer; Software Engineer, Agent Eval Platform; Machine Learning Engineer, Agent Eval Platform;
+Machine Learning Engineer, Agentic Evals and Self-Improvement; Software Engineer, Enterprise Agent Evals &
+Efficiency; Member of Technical Staff, Enterprise Evals Platform; Member of Technical Staff, North Modelling
+(Evals); Research Engineer, Benchmarking; Research Engineer Intern, Benchmarking; Evaluation Data Analyst,
+Agentic Search; Researcher, Agent Safety, Training and Evaluations; Research Engineer, Safety & Alignment;
+Product Data Scientist, Agents; AI Engineer, Model Quality and Performance; Applied Scientist Intern.
+Jobs related to Track 3 – Agentic Engineering and Reliability
+Software Engineer, Agent Platform; Backend Engineer, AI Agent Runtime; Software Engineer, Agent
+Infrastructure; Software Engineer, Agent Eval Platform; AI Evals Engineer; Machine Learning Engineer, Agentic
+Evals and Self-Improvement; Frontend Engineer, AI Observability & Evals Platform; Fullstack Engineer, AI
+Observability & Evals Platform; Backend Software Engineer, AI Observability & Evals Platform; Software
+Engineer, Agent Observability; Site Reliability Engineer, Agentic Search; AI Engineer, Engine Reliability; AI Agent
+Security Architect; Security Engineer, Agent Security; AI Security Engineer; AI Security Research & Red Team
+Engineer; AI Security & Control Researcher; Research Engineer, Safety; Researcher, Agent Safety, Oversight and
+System Mitigations; Technical Program Manager, Agent Safety & Security.
+These related role families are drawn from reviewed job descriptions in the November 11, 2026 snapshot;
+seniority, location and level variants are consolidated. Roles may overlap tracks and often require additional
+experience. This is not a guarantee of eligibility or a list of currently available openings.
+
+Required Tools and Course Textbooks
+
+Primary Texts (both open access):
+    ●    Brown, N.B. Computational Skepticism for AI. Bear Brown & Company, LLC. May 2025. [Free online —
+         link on Canvas]
+Supplemental Materials (provided via Canvas and GitHub):
+    ●    Academic papers on interpretability, bias detection, and model validation
+    ●    Industry post-mortems on AI system failures
+    ●    Hands-on tutorials for adversarial ML, probabilistic reasoning, and transparency dashboards
+    ●    Selected philosophical readings (Hume, Popper, Kant, Wittgenstein, Pearl) — excerpts only, provided via
+         Canvas
+Technology:
+    ●    Programming environment capable of running Python notebooks (Jupyter recommended)
+    ●    Access to at least one generative AI tool (Claude, ChatGPT, Gemini — all acceptable)
+    ●    GitHub account required for project submission and collaboration
+    ●    Brutalist Art (https://github.com/nikbearbrown/brutalist.art) — optional, not required. A local video toolkit
+         for video-explainer deliverables such as research updates, the Progress Report, and final submission.
+         The default workflow uses Kokoro voices, Manim, and Remotion, with no paid service or account
+         required. Higgsfield is an optional enhancement for AI video beats; the free workflow uses stills instead.
+         ElevenLabs is not used. For self-service setup, run ./setup --install from the cloned repository and follow
+         HOW-TO.md. Review the generated video for accuracy and clarity before submitting it.
+    ●    All other required software is free and open-source; specific tools listed by module on Canvas
+
+No textbook purchase is required. All materials are provided or linked.
+
+Assessment Architecture and Grading
+
+How grading works in this course
+Your grade has two components:
+Criterion-referenced (80% of grade): These components are graded against defined standards. The quality of
+your work relative to the rubric determines the score.
+Quality score (20% of grade): This component is norm-referenced. Your AI-assisted project work is evaluated
+relative to others in the course — not against a fixed standard, but against what the cohort produced. Because
+everyone has access to the same tools, the quality of your work relative to your peers' is meaningful signal. This
+is how professional evaluation works: peer review, design critique, grant panels, and hiring all involve relative
+judgment. TAs review all submissions before grading to calibrate the range, then assign scores based on
+perceived quality. Work that demonstrates significant iteration, domain judgment, and genuine validation rigor will
+score at the top. Work that demonstrates minimal engagement will score at the bottom. You can achieve 80 on
+criterion-referenced work alone by meeting rubric requirements. The quality score rewards the effort to go further.
+This policy is explained in a video on Canvas during Week 1. If you have questions or concerns, bring them to me
+during student hours in the first two weeks.
+
+Grading breakdown
+
+ Component                                    % of Grade                                   Notes
+
+ Research Project — Proposal                  ~5%                                          Due Week 3
+
+ Research Project — Final Paper               ~30%                                         Due Sunday, May 2, 2027
+
+ Assignments (validation exercises)           ~20%                                         Criterion-referenced
+
+ Quizzes / Single Course Exam                 ~15%                                         Criterion-referenced
+
+ Participation                                ~5%                                          See Participation Policy
+
+ Attendance                                   ~5%                                          See Attendance Policy
+
+ Quality Score                                20%                                          Norm-referenced, cohort-relative
+
+ Total                                        100%
+
+Exact point values for each component will be posted on Canvas at the start of the semester. The percentages
+above represent the intended weight. Canvas displays raw scores only — the final grade is calculated from the
+rubric, not the Canvas average.
+
+Grading scale
+Instructor review needed: the source course uses the scale below. The Design Engineering template labels a
+different scale (A begins at 95.0%, with no D) as departmental. This draft preserves the source course scale
+pending confirmation.
+
+ Score                                                              Grade
+
+ 93–100                                                             A
+
+ 90–92                                                              A–
+
+ 88–89                                                              B+
+
+ 83–87                                                              B
+
+ 80–82                                                              B–
+
+ 78–79                                                              C+
+
+ 73–77                                                              C
+
+ 70–72                                                              C–
+
+ 60–69                                                              D
+
+ Below 60                                                           F
+
+Scores between grade boundaries (e.g., 82.5, 92.3) are resolved at instructor discretion, with weight given to
+exam performance. A curve may be applied — in either direction. Do not expect a curve.
+A B is not a bad grade. It reflects where you ranked in the course. The grading system is designed to give you
+accurate information about where you stand relative to your peers — the same information that hiring committees,
+grant reviewers, and editorial boards use when they evaluate your work professionally.
+
+Research project
+As part of this course, you will be taught to effectively present your research — a skill and a portfolio artifact, not a
+formality. This is new to most students. The expectation is that you improve with feedback over the semester;
+early reports may be rough, and that's fine. Communicating research clearly — to a specialist and a non-specialist
+audience alike — is part of what this course is about, and increasingly part of what "doing research" means in the
+age of AI: the analysis is only as useful as your ability to make someone else trust and understand it.
+In the first two weeks, you will select a subproject aligned with your background and interests. Subproject areas
+include: AI validation pipelines, bias detection and mitigation, explainability systems, reinforcement learning
+reliability, ethical AI evaluation, visualization for transparency, and human-AI collaboration workflows. Project
+approval is based on your demonstrated expertise in at least one technical area. The current list of approved
+project areas and code resources is maintained on the course GitHub.
+You will present research updates every two to three weeks throughout the semester as video explainers.
+Brutalist Art (see Required Materials — optional, not required) is available to speed this up, but any tool that
+produces a clear video explainer is acceptable. These are graded as part of participation, not as separate
+deliverables — they are the mechanism by which you stay accountable to the group and receive early feedback.
+Early in the semester, we watch a sample of these videos together in class as a one-time session on effective
+video reporting — not every video, and not every week, just once, early, so you see feedback in action before it
+becomes routine. Exact timing will be announced on Canvas.
+
+Rubrics
+
+Rubrics for all major assignments will be distributed with the assignment prompt. For the research project, the
+rubric covers: validation methodology rigor, quality of causal and counterfactual reasoning, explainability analysis,
+documentation of model limitations, and clarity of communication. The AI Use Disclosure (see below) is a graded
+component of every submission.
+
+Grade disputes
+If you believe a grade was assigned in error, you may request a review within one week of the grade being
+posted. Submit the request in writing to the TA who graded the work. If unresolved, escalate to the instructor. The
+instructor's determination is final.
+
+Course Schedule/Topics Covered
+
+Week labels below are the Mondays that begin each instructional week, not individual class dates. Classes meet
+Mondays and Thursdays, 11:45 a.m.–1:25 p.m. Eastern. Classes begin Wednesday, January 13, 2027, so the first
+meeting is Thursday, January 14, not January 11. The week beginning March 8 is spring break; classes resume
+March 15. Boston has no classes on Monday January 18, February 15, and April 19. The single course exam is
+Thursday, April 22, during the regular class time. There is no final exam and no class meeting from April 26
+onward. April 26–May 2 is independent final-project work; final projects are due Sunday, May 2, 2027.
+Calendar: https://registrar.northeastern.edu/wp-content/uploads/sites/9/2026-2027-Academic-Calendar.pdf
+The reading sequence is fifteen weekly blocks: Agents, Agentic Loops, then the thirteen selected chapters of
+Computational Skepticism for AI in their existing order. Introductory reading prefixes 00a and 00b do not renumber
+Chapters 1–13. The selected chapter versions follow the course's docs/reading-map.md; historical Fall 2026
+lesson numbers are not the Spring 2027 week numbers.
+
+The research project runs throughout this sequence. Existing assignment weeks, the Week 3 proposal, Week 8
+progress report, and Week 12 peer critique remain in place pending the timing review below. Week 14 includes
+the single course exam; final-project preparation and peer feedback continue independently. Final projects are
+due Sunday, May 2, 2027. No grading weights are changed.
+
+Instructor timing review required
+
+Several retained deadlines now precede their main reading: Assignment 1 is due Week 2 before probability in
+Week 4; Assignment 2 in Week 4 before data validation in Week 5; Assignment 3 in Week 5 before explainability
+in Week 7; Assignment 4 in Week 6 before bias/fairness in Weeks 8–9; Assignment 6 in Week 10 before
+delegation in Week 11; Assignment 7 in Week 11 before visualization in Week 12; and Assignment 8 in Week 13
+before accountability in Week 14. The instructor must confirm advance preparation or announce revised deadlines
+on Canvas. This draft does not silently move deadlines or require extra graded work.
+Week 15 (April 26–May 2) is independent final-project work and reading/synthesis, with no class meeting or final
+exam. Students complete the limits reading as part of project synthesis before the Sunday, May 2 final
+submission. Week 14 includes the single course exam on Thursday, April 22; Monday, April 19 is a Boston
+holiday. Four Living Deck presentations and three non-graded Calibration Baselines remain required as described
+above; their dates must be confirmed on Canvas within the regular teaching period, before April 26.
+Reading-version caution: the selected manuscripts include unresolved editorial conflicts and competing drafts, as
+documented in docs/reading-map.md. The instructor will identify the assigned version on Canvas. Conflict
+markers are not student instructions. Treat broad claims about AI capacities as arguments to test, distinguish
+precision parity from score calibration, and preserve the limits chapter's composite-case label.
+
+Week 1 — Agents: Understanding Before Delegating (week of January 11, 2027)
+
+Reading: Introductory chapter — Agents: Understanding Before Delegating. Source:
+chapters/00a-agents-understanding-before-delegating.md.
+Core question: What can an agent do, what is it allowed to change, and what evidence establishes completion?
+Topics: model, controller, tools, context, memory, environment, permissions, and acceptance criteria. Hands-on:
+map a sandboxed agent and write a delegation contract. Distinguish intended action, attempted action, observed
+result, and accepted outcome. Agentic application: inspect a trace without treating a generated explanation as
+proof of execution. No assignment due.
+
+Week 2 — Agentic Loops: Where Evidence Enters and Action Stops (week of January
+18, 2027)
+Reading: Introductory chapter — Agentic Loops: Where Evidence Enters and Action Stops. Source:
+chapters/00b-agentic-loops.md.
+Core question: Where does evidence enter a loop, and what can actually stop it? Topics: reasoning patterns,
+workflow patterns, checking patterns, pre-action gates, postconditions, observability versus evaluation,
+checkpoints, retries, and bounded recovery. Hands-on: instrument one safe boundary and test normal,
+incomplete, and misleading inputs. Agentic application: demonstrate that a failed check blocks acceptance rather
+than merely adding a warning.
+Assignment 1 due: Probability and Uncertainty Audit (see Canvas for prompt).
+
+Week 3 — The Skeptic's Toolkit (week of January 25, 2027)
+Reading: Chapter 1 — The Skeptic's Toolkit. Source: chapters/01-the-skeptics-toolkit.md.
+Core question: Why should we doubt AI, and what does rigorous doubt require? Topics: philosophical skepticism,
+falsifiability, evidence, assumptions, and the difference between a representation and the world. Hands-on:
+analyze a documented AI failure and identify a check that could challenge its central claim. Agentic application:
+locate where an agent's plausible report diverges from verified task completion.
+
+Research Project Proposal due this week. One page: the AI system you will validate, your technical approach,
+and why your domain knowledge positions you to catch failures the tools cannot catch themselves.
+
+Week 4 — Probability, Uncertainty, and the Confidence Illusion (week of February 1,
+2027)
+
+Reading: Chapter 2 — Probability, Uncertainty, and the Confidence Illusion. Source:
+chapters/02-probability-uncertainty-and-the-confidence-illusion.md.
+Core question: What does confidence mean, and when does it deserve belief? Topics: probabilistic reasoning,
+Bayesian and frequentist perspectives, induction, uncertainty, and calibration. Hands-on: compare predicted
+confidence with observed outcomes and document high-confidence errors. Agentic application: examine how
+uncertainty and errors compound across a sequence of actions.
+Assignment 2 due: EDA Skepticism Report.
+
+Week 5 — Data Validation: Reconstructing the Epistemic Frame Behind a Dataset (week
+of February 8, 2027)
+Reading: Chapter 3 — Data Validation: Reconstructing the Epistemic Frame Behind a Dataset. Source:
+chapters/03-data-validation-reconstructing-the-epistemic-frame-behind-a-dataset.md.
+Core question: Is the dataset actually what you think it is? Topics: provenance, missing records, collection
+assumptions, joins, exploratory analysis, and the epistemic frame. Hands-on: reconstruct the assumptions behind
+a dataset and identify hidden failures. Agentic application: validate retrieved evidence, tool responses, and state
+before an agent acts.
+Assignment 3 due: Explainability Critique.
+
+Week 6 — Robustness: What "Understanding" Means When a Pixel Can Break the
+Model (week of February 15, 2027)
+Reading: Chapter 4 — Robustness: What "Understanding" Means When a Pixel Can Break the Model. Source:
+chapters/04-robustness-what-understanding-means-when-a-pixel-can-break-the-model.md.
+Core question: Under what changes does apparent understanding fail? Topics: perturbations, distribution shift,
+prompt sensitivity, adversarial examples, and robustness claims. Hands-on: reproduce a failure and test a
+bounded defense in a controlled fixture. Agentic application: test misleading tool output and prompt injection
+without granting real-world authority.
+Assignment 4 due: Bias Detection and Mitigation Analysis.
+
+Week 7 — Model Explainability: Distinguishing Explanation from the Appearance of
+Explanation (week of February 22, 2027)
+Reading: Chapter 5 — Model Explainability: Distinguishing Explanation from the Appearance of Explanation.
+Source: chapters/05-model-explainability-distinguishing-explanation-from-the-appearance-of-explanation.md.
+Core question: Does an explanation establish trustworthiness or merely its appearance? Topics: SHAP, LIME,
+counterfactual explanations, explanation limits, and domain evidence. Hands-on: critique a technically valid but
+practically misleading explanation. Agentic application: distinguish a model's stated rationale from records
+supporting the actual action taken.
+Assignment 5 due: Adversarial Attack and Defense Documentation.
+
+Week 8 — Bias: Where It Enters and Who Is Responsible (week of March 1, 2027)
+Reading: Chapter 6 — Bias: Where It Enters and Who Is Responsible. Source:
+chapters/06-bias-where-it-enters-and-who-is-responsible.md.
+
+Core question: Where does bias enter, and who is responsible? Topics: collection, labeling, representation, model
+assumptions, and feedback effects. Hands-on: trace a bias pathway from inputs to outcomes and identify a
+defensible intervention point. Agentic application: audit retrieval, tools, decisions, and feedback loops for
+amplification of bias.
+Research Project Progress Report. All students produce a 10-minute video explainer of current project status
+covering the AI system under validation, current findings, the most surprising failure found so far, and what you
+are still trying to answer. Brutalist Art (optional, not required — see Required Materials) can save you time here,
+but any tool producing a clear video explainer is fine. Upload as an unlisted video to Canvas; posting to YouTube
+(also unlisted) is optional — see https://www.youtube.com/@NikBearBrown for examples of the video-explainer
+format. There is no class time to screen these individually — each student is assigned two classmates' videos to
+watch and comment on via Canvas before the next class session. TAs provide structured feedback on all
+submissions. This is graded as part of Assignments.
+Agentic application: Show the agentic workflow, current validation results, failure evidence, and the next tests in
+the progress report.
+
+Spring break — week of March 8, 2027
+No class meetings. Instruction resumes Monday, March 15.
+
+Week 9 — Fairness Metrics: Choosing a Definition and Defending It (week of March 15,
+2027)
+Reading: Chapter 7 — Fairness Metrics: Choosing a Definition and Defending It. Source:
+chapters/07-fairness-metrics-choosing-a-definition-and-defending-it.md.
+Core question: Which definition of fairness is appropriate, and what does it trade away? Topics: fairness criteria,
+incompatible goals, precision parity versus score calibration, and the assumptions behind tradeoff claims.
+Hands-on: compare at least two definitions on the same evidence and defend a choice. Agentic application:
+compare outcomes across groups and interventions without presenting one metric as a universal verdict.
+
+Week 10 — Validating Agentic AI: When Autonomous Systems Misbehave (week of
+March 22, 2027)
+Reading: Chapter 8 — Validating Agentic AI: When Autonomous Systems Misbehave. Source:
+chapters/08-validating-agentic-ai-when-autonomous-systems-misbehave.md.
+Core question: How do we validate an autonomous system rather than a successful demonstration? Topics: task
+acceptance, tool use, rewards and incentives, state transitions, stopping, failures, and recovery. Hands-on: test a
+constrained agent under normal and disrupted conditions; inspect unintended behavior and false success reports.
+Agentic application: assess the complete workflow, including restraint and scope compliance, not just model
+output.
+Assignment 6 due: Delegation Map and Trust Calibration Analysis.
+
+Week 11 — Delegation, Trust, and the Supervisory Role (week of March 29, 2027)
+
+Reading: Chapter 9 — Delegation, Trust, and the Supervisory Role. Source:
+chapters/09-delegation-trust-and-the-supervisory-role.md.
+Core question: When should we delegate, intervene, or refuse? Topics: calibrated trust, supervisory
+responsibilities, bounded authority, cognitive offloading, and explicit handoffs. Hands-on: map the research
+project's human and agent responsibilities, evidence requirements, and override points. Agentic application: test
+approval boundaries, escalation, and recovery from repeated or uncertain actions.
+Assignment 7 due: Transparency Dashboard with Reflection.
+
+Week 12 — Visualization Under Validation: Honest, Misleading, and the Choices
+Between (week of April 5, 2027)
+Reading: Chapter 10 — Visualization Under Validation: Honest, Misleading, and the Choices Between. Source:
+chapters/10-visualization-under-validation-honest-misleading-and-the-choices-between.md.
+Core question: Does a visualization support understanding or create false confidence? Topics: truthful scales,
+uncertainty displays, evidence provenance, misleading design choices, and transparency. Hands-on: create an
+honest and a deliberately misleading view of the same data, then explain the differences. Agentic application:
+make actions, evidence, uncertainty, and failures visible without equating dashboard polish with reliability.
+Retained project activity: Peer critique session. Exchange research project drafts and apply structured critique
+using the course validation framework.
+
+Week 13 — Communicating Uncertainty: Calibrating Claims to Evidence (week of April
+12, 2027)
+
+Reading: Chapter 11 — Communicating Uncertainty: Calibrating Claims to Evidence. Source:
+chapters/11-communicating-uncertainty-calibrating-claims-to-evidence.md.
+Core question: How should the strength of a claim match the strength of its evidence? Topics: uncertainty
+language, scientific writing, limitations, audience, and defensible communication. Hands-on: revise research
+claims so each is supported, qualified, or withdrawn. Agentic application: report end-to-end evaluation results
+without presenting proposed, simulated, or unverified tests as observed results.
+Assignment 8 due: Ethics and Governance Case Analysis.
+
+Week 14 — Accountability: Who Is Responsible When the System Fails? (week of April
+19, 2027)
+
+Reading: Chapter 12 — Accountability: Who Is Responsible When the System Fails?. Source:
+chapters/12-accountability-who-is-responsible-when-the-system-fails.md.
+Core question: Who is responsible when the system fails? Topics: accountability, ethical frameworks, governance,
+audit records, responsibility boundaries, and intervention. Hands-on: examine a documented failure and identify
+an earlier governance mechanism that could have exposed or limited it. Agentic application: connect access
+limits, monitoring, human decisions, and recovery to foreseeable harms.
+Single course exam: Thursday, April 22, 2027, 11:45 a.m.–1:25 p.m. Eastern. No class Monday, April 19 (Boston
+holiday). Final-project preparation and peer feedback on complete drafts continue independently alongside the
+accountability reading. No new assignment.
+
+Week 15 — The Limits of AI: What the Tools Cannot Do (week of April 26, 2027)
+
+Reading: Chapter 13 — The Limits of AI: What the Tools Cannot Do. Source:
+chapters/13-the-limits-of-ai-what-the-tools-cannot-do.md.
+Core question: What do the tools fail to establish, and how should that limit deployment? Topics: meaning,
+understanding, representation, philosophical limits, and the limits of tests and supervision. Hands-on: synthesize
+the evidence and unresolved limitations of the research project. Agentic application: distinguish demonstrated
+capability from reliability under changing real-world conditions.
+All students submit completed projects: a written final paper and a video explainer, both produced to the same
+standard. Required content across both: the AI system validated, the full validation pipeline, findings (including
+failures), limitations of your own methodology, and what a practitioner deploying this system needs to know that
+the model's performance metrics alone would not tell them. The written paper carries the methodological detail
+and citations; the video (5–8 minutes) carries the argument for a non-specialist audience. Brutalist Art (optional,
+not required) can save you time producing it, but any tool is acceptable. Both are graded — the video is not
+optional or extra credit.
+
+Agentic application: Submit evidence about the complete agentic workflow, including realistic failures, safeguards,
+monitoring, recovery, and limits of the validation.
+Final paper and video are due Sunday, May 2, 2027, at 11:59 p.m. Eastern. April 26–May 2 is independent
+final-project work: there are no class meetings and no final exam. See Canvas for submission format.
+
+Schedule notes
+
+The schedule may be adjusted based on pacing and class needs. Changes will be announced on Canvas with at
+least one week's notice. Industry guest sessions previously identified for Weeks 1 and 13 remain subject to
+confirmation; they have not been silently reassigned to match the new reading topics.
+
+Course-Specific Policies
+
+Attendance
+This course is in-person. Your presence shapes what we can build together — the discussion-based and
+critique-based sessions only function when the room is full and prepared.
+University policy (SEIS courses — INFO, CSYE, DAMG): you are allowed a maximum of 2 absences for the
+semester. A 3rd absence results in an F for the course, regardless of your standing on every other component of
+the grade. This is a hard university rule, not an instructor policy, and it is not point-based — it overrides the
+100-point attendance tracking below if the two ever conflict.
+Notify me of an absence in advance whenever possible. If you anticipate needing 3 or more absences — medical,
+family, or otherwise — talk to your Academic Advisor (coe-gradadvising@northeastern.edu) about a Medical
+Leave of Absence or other accommodation before it becomes a 3rd absence; that conversation has to happen
+before the cap is hit, not after. International students should also review Office of Global Services guidance on
+visa status, since online/remote attendance does not count toward the on-ground presence requirement.
+Within that hard cap, attendance also counts as 100 points toward your grade. TAs record attendance at each
+session. Zoom attendance does not count as attendance for this course.
+If you are dealing with something ongoing that is affecting your ability to attend, please reach out directly rather
+than quietly accumulating absences. That conversation is easier to have in Week 2 than in Week 10.
+
+Late and Missed Work
+Assignments are due by 11:59 PM on the due date listed on Canvas and in this schedule, in the time zone noted
+there. Communicate with the instructor before the deadline if you anticipate submitting late or need an extension.
+Late work incurs a 10% penalty per day late.
+Solutions may be posted after assignments are graded. Late submissions remain subject to the 10% per-day late
+penalty and academic-integrity requirements.
+Extensions must be requested by email before the deadline, with a specific proposed new due date. One
+extension per semester will be granted without documentation. For situations beyond a single extension — illness,
+family emergency, or other sustained difficulty — contact me directly. I want to find a workable path; I cannot do
+that if I don't know what is happening.
+The single course exam is Thursday, April 22, 2027. There is no final exam. If you anticipate an exam conflict,
+contact the instructor before the exam date; applicable approved accommodations remain in effect.
+A note on effort vs. completion: It is worth thinking carefully about whether additional time on an assignment will
+meaningfully improve your work and your understanding, or whether submitting incomplete work for partial credit
+without penalty is the better call. That judgment is yours to make. The late policy is designed to make the tradeoff
+transparent, not to punish you for getting behind.
+
+Generative AI Policy
+You are encouraged to use generative AI tools in this course. This is not reluctant permission — it is the entire
+point of the course.
+Use Claude to generate your first-pass specification. Use ChatGPT to draft your delegation map. Then ask: What
+decision did it make that I hadn't made yet? What constraint did it omit that I know, from my own domain, is
+load-bearing? What did it get confidently wrong in a way I would only see because I know this field?
+That gap — the space between what the tool produced and what you know — is the irreducibly human part.
+Finding it, naming it, and correcting it is not a side exercise in this course. It is the primary assessment.
+Why this policy is designed this way: The seven-tier Irreducibly Human framework distinguishes cognitive
+capacities by what AI can and cannot do. Pattern recognition and syntactic correctness (Tier 1) are where
+machines are superhuman — delegate freely. Metacognitive and supervisory intelligence (Tier 4) — plausibility
+auditing, problem formulation, knowing when an output is wrong — and causal and counterfactual reasoning (Tier
+5) are where machines are poor to absent. Those tiers are what this course develops. Using AI tools is required.
+Operating at Tiers 4 and 5 to supervise and validate those tools is the work.
+
+AI Use Disclosure (required for all submissions)
+
+Every submission must include an AI Use Disclosure block. The final field is not optional.
+AI USE DISCLOSURE
+Tool(s) used:
+Portions assisted:
+How used:
+What I changed:
+What the AI could not do: [at least one specific judgment call that required
+your values, domain knowledge, or accountability — not a category claim,
+a specific instance]
+The "What the AI could not do" field should name something concrete. Not "AI cannot understand context" — that
+is a category. Something like: "The model produced a confidence interval that was technically correct but did not
+account for the non-stationarity in the underlying data. It had no way to know that the measurement protocol
+changed in Q3 — I know that because I designed the study." That is a Tier 4 observation. That is what this field is
+for.
+Undisclosed AI use is an academic integrity violation. The TA or instructor may ask you to walk through and
+explain any part of your submitted work at any time. Inability to demonstrate understanding may result in grade
+penalties.
+Instructor disclosure: I use generative AI tools in developing this course — for drafting case study scenarios,
+generating first-pass specifications and delegation maps that I then evaluate and revise, and editing course
+materials. I document my own use in the same format I am asking of you.
+
+Academic Integrity
+Academic integrity in this course means that the thinking, analysis, judgment, and validation work you submit
+represents your own intellectual contribution — even when AI tools assisted in its production. Submitting
+AI-generated work that you cannot explain and did not supervise is an integrity violation. Submitting another
+student's work as your own is an integrity violation. Submitting old assignments from previous iterations of this
+course without attribution and meaningful revision is an integrity violation.
+
+Why this matters for this field specifically: AI validation requires that someone be accountable for the claim that a
+system was properly tested. If you cannot explain your validation pipeline, you cannot be accountable for it. The
+professional stakes of that gap are not hypothetical.
+The university's definitions, which apply directly here: cheating (using or attempting to use unauthorized materials,
+information, or study aids in an academic exercise); fabrication (falsifying, misrepresenting, or inventing
+information, data, or citations); plagiarism (using another's words, ideas, data, or code without citation, whether
+accidental or deliberate — "I forgot to cite it" is not a defense); unauthorized collaboration (submitting
+individually-graded work that is substantially similar to a classmate's, absent explicit permission for group work);
+participating in or facilitating academically dishonest activity.
+If you are unsure whether something crosses a line, ask before submitting, not after. That question is always
+easier to answer in advance.
+Full university policy: https://osccr.sites.northeastern.edu/academic-integrity-policy/
+
+Collaboration
+You are encouraged to collaborate on discussing strategies, working through readings before class, and studying.
+All work submitted under your name must represent your own analysis, written in your own words, coded in your
+own style.
+Directly copied code or text from any source — including other students, GitHub, documentation, or AI-generated
+output — must be cited. If you collaborated on ideas leading to a solution, list your collaborators and describe
+what each person contributed. Individuals must be able to explain the function of every aspect of group-produced
+work.
+Handing in the same work for more than one course without explicit permission from both instructors is forbidden.
+Violations of the collaboration policy will receive a zero on the affected assignment. Multiple violations will be
+referred to OSCCR for disciplinary review.
+
+Additional Course Resources and Policies
+
+Writing Center
+412 Holmes Hall and 136 Snell Library. Open to all Northeastern community members, all disciplines, all levels of
+writer: http://www.northeastern.edu/writingcenter/
+
+Graduate Student Support
+
+Relevant graduate student services link: TBD; verify before distribution.
+
+FERPA / Student Records
+
+Student records are protected under the Family Educational Rights and Privacy Act (FERPA). Course materials,
+recordings, and student work are for the use of enrolled students only and may not be shared externally without
+consent.
+
+Recording Policy
+
+Recording of class sessions — audio or video — requires explicit prior consent from the instructor and from any
+students captured in the recording. Requests to record should be made at the start of the semester. Recordings
+made for accessibility accommodations are governed by DAS policy.
+
+Inclement Weather / Class Cancellation
+In the event of class cancellation, notification will be posted on Canvas and sent by email as early as possible.
+See Northeastern's emergency notification system for campus-wide closures:
+https://www.northeastern.edu/emergency/
+
+Grade Appeal Process
+Consult Northeastern's academic policies for the formal grade appeal procedure. Course-level disputes should be
+addressed first with the instructor; unresolved disputes may be escalated through the department.
+
+Course Withdrawal
+
+See the Registrar's office for current deadlines and policies: https://registrar.northeastern.edu/
+
+Incomplete Grades
+
+An incomplete grade may be reported by the instructor when a student has failed to complete a major component
+of a required course, such as homework, a quiz or final examination, a term paper, or a laboratory project.
+Students may make up an incomplete grade by satisfying the requirements of the instructor. Be aware that
+instructors’ policies on the granting of incomplete grades may vary and that the final decision on an incomplete
+grade is up to the instructor. Instructors may deny requests for an incomplete grade. If the missing assignment(s)
+have not been submitted to the instructor within 30 days from the end of the term in which the course was offered,
+or the agreed upon due date, the grade entered will reflect the student’s grade in the course for the work
+completed and the missing assignments receiving no credit toward the final grade.
+
+Attendance/Late Work Policy
+
+Attendance Policy
+In each term, students enrolled in on-ground sections are expected to be on campus and attending class
+beginning with the first day of classes. Students in online sections are expected to log in and participate in class
+beginning with the first day of classes.
+Students who join a class after the first day of class during the university add period, or who are approved for late
+registration by the instructor and the Graduate School of Engineering, are responsible for all coursework missed
+prior to enrolling. In the interest of students’ success, the college does not support the arrival of students to class
+after the university add deadline. Enrolled students who do not attend class during the first week of a semester
+risk being dropped from the course.
+In cases where an enrolled student cannot arrive to campus by the first day of class due to circumstances beyond
+their control, it is the student’s responsibility to contact the instructor for approval and notify the Graduate School
+of Engineering.
+Students registered in SEIS courses (INFO, CSYE, and DAMG) are allowed a maximum of 2 absences per
+course, with 3 or more absences resulting in an ‘F’ for that course. Course instructors are not expected to make
+accommodations, and students are expected to inform their instructors of any absences in advance of the class.
+Should a student anticipate being unable to attend 3 or more classes, they should discuss their situation with their
+Academic Advisor to explore other types of leave and accommodations in accordance with the University’s
+academic and global entry expectations. Students may be asked to share communications about class absences
+with their Academic Advisor. If a student is sick long-term or experiences a medical issue that prevents class
+attendance, it is strongly encouraged that they speak with their Academic Advisor
+(coe-gradadvising@northeastern.edu) to learn more about the Medical Leave of Absence. International students
+should review the Office of Global Services webpage to understand their visa compliance requirements.
+Teaching Assistants (TAs) or Instructional Assistants (IAs) will be present at each class to collect student
+attendance.
+
+Late Work Policy
+Students must submit assignments by the deadline in the time zone noted in the syllabus. Late work incurs a 10%
+penalty per day late. Students should communicate with the faculty before the deadline if they anticipate
+submitting late or need an approved extension.
+
+Absence Because of Religious Beliefs
+
+Any student who is unable, because of their religious beliefs, to attend classes or to participate in any
+examination, study, or work requirement will be provided with an opportunity to make up such examination, study,
+or work requirement that they may have missed because of such absence on any particular day, provided that
+such makeup examination or work does not create an unreasonable burden upon the university. Students should
+make appropriate arrangements with the instructor in advance of the absence, preferably at least two weeks
+before the religious observance. The University Policy on Instructional Accommodations for Student Religious
+Observance can be found at: https://policies.northeastern.edu/policy201/
+A student seeking an accommodation under this policy must provide a written request to the student’s faculty
+member: (i) within 14 calendar days from the first day of classes of the academic semester in which the student is
+requesting accommodations and (ii) identifying the specific dates the student requests accommodations.
+If a student is requesting religious accommodations for multiple classes, the student must submit a written request
+to each of their faculty members.
+The faculty member will evaluate and respond to all requests to reasonably accommodate a student and may
+require the student to provide additional information about the request. The faculty member may consult with the
+Dean for Cultural and Spiritual Life or other appropriate University officials in evaluating the student’s
+accommodation request. The faculty member may deny an accommodation request if it results in the fundamental
+alteration of the nature or operation of the academic program or course or creates an undue hardship. The faculty
+member will provide the student with a written decision regarding the accommodation request.
+Appeals Procedures: A student may appeal a decision made by the faculty member under this policy by
+submitting the appeal in writing to the Office of the Dean of the respective school or college of the class the
+student is seeking accommodations no later than five (5) calendars after the faculty member’s decision on the
+requested accommodation. The decision of the Dean or designee will be final.
+
+Course Evaluations
+
+Student feedback on their learning experience is valuable and helps improve future courses. We encourage all
+students to complete the course evaluation surveys when they become available.
+Surveys are distributed at both the midterm mark and the end of the term via email and are completely
+anonymous and confidential. Any questions about the surveys can be directed to
+SEIS-programs@coe.northeastern.edu
+
+SEIS Student Feedback
+
+Students who would like to provide the SEIS unit with anonymous feedback on this particular course, Teaching
+Assistants, Instructional Assistants, professors, or to provide general feedback regarding their program, may do
+so using this survey: https://neu.co1.qualtrics.com/jfe/form/SV_cTIAbH7ZRaaw0Ki
+
+Academic Integrity
+
+A commitment to the principles of academic integrity is essential to the mission of Northeastern University. The
+promotion of independent and original scholarship ensures that students derive the most from their educational
+experience and their pursuit of knowledge. Academic dishonesty violates the most fundamental values of an
+intellectual community and undermines the achievements of the entire University.
+
+As members of the academic community, students must become familiar with their rights and responsibilities. In
+each course, they are responsible for knowing the requirements and restrictions regarding research and writing,
+examinations of whatever kind, collaborative work, the use of study aids, the appropriateness of assistance, and
+other issues. Students are responsible for learning the conventions of documentation and acknowledgment of
+sources in their fields. Northeastern University expects students to complete all examinations, tests, papers,
+creative projects, and assignments of any kind according to the highest ethical standards, as set forth either
+explicitly or implicitly in this Code or by the direction of instructors.
+The following is a broad overview, but not an all-encompassing definition, of what constitutes a violation of
+academic integrity:
+Cheating: The University defines cheating as using or attempting to use unauthorized materials, information, or
+study aids in any academic exercise. When completing any academic assignment, a student shall rely on their
+own mastery of the subject.
+Fabrication: The University defines fabrication as falsification, misrepresentation, or invention of any information,
+data, or citation in an academic exercise.
+Plagiarism: The University defines plagiarism as using as one’s own the words, ideas, data, code, or other original
+academic material of another without providing proper citation or attribution. Plagiarism can apply to any
+assignment, either final or drafted copies, and it can occur either accidentally or deliberately. Claiming that one
+has “forgotten” to document ideas or material taken from another source does not exempt one from plagiarizing.
+Unauthorized Collaboration: The University defines unauthorized collaboration as instances when students submit
+individual academic works that are substantially similar to one another. While several students may have the
+same source material, any analysis, interpretation, or reporting of data required by an assignment must be each
+individual’s independent work unless the instructor has explicitly granted permission for group work.
+Participation in Academically Dishonest Activities: The University defines participation in academically dishonest
+activities as any action taken by a student with the intention of gaining an unfair advantage over other students.
+Facilitating Academic Dishonesty: The University defines facilitating academic dishonesty as intentionally or
+knowingly helping or contributing to the violation of any provision of this policy.
+Please visit https://osccr.sites.northeastern.edu/academic-integrity-policy/ to access the full academic integrity
+policy.
+
+University Health and Counseling Services
+
+As a student enrolled in this course, you are fully responsible for assignments, work, and course materials as
+outlined in this syllabus and in the classroom. Over the course of the semester if you experience any health
+issues, please contact UHCS.
+For more information, visit https://www.northeastern.edu/uhcs.
+
+Student Accommodations/Disability Access Services (DAS)
+
+Northeastern University and Disability Access Services (DAS) are committed to providing disability services that
+enable students who qualify under Section 504 of the REHABILITATION ACT and THE AMERICANS WITH
+DISABILITIES ACT AMENDMENTS ACT (ADAAA) to participate fully in the activities of the university. To receive
+accommodations through DAS, students must provide documentation of a disability that demonstrates a current
+substantial limitation. Accommodations are approved based on a review of the information that is submitted and
+reviews are done on a case-by-case basis.
+If the course is conducted in an on-ground (in-person) format, students are expected to attend class physically as
+scheduled. Professors are not required to provide virtual attendance links unless a student has documented
+accommodation approved by the Disability Access Services (DAS) office and their Academic Advisor. If a student
+requires accommodation for remote participation, they must submit a formal request through the Disability Office
+and coordinate with their Academic Advisor prior to the course start date.
+
+For more information, visit https://disabilityaccessservices.sites.northeastern.edu/
+
+Office of Global Services
+
+As an F-1, J-1, or Study Permit student, you must meet certain obligations in order to maintain lawful
+nonimmigrant status. Maintaining status is necessary in order to retain eligibility for the benefits of F-1 or J-1
+status, such as employment authorization and program extension, and can be crucial to a successful application
+for a change or adjustment of nonimmigrant status in the future. Failure to maintain your nonimmigrant status can
+result in serious problems with immigration and could lead to deportation from the U.S. or Canada.
+Students must maintain on-ground presence throughout the academic term. At Northeastern, there are four
+different defined instructional methods: Traditional, Hybrid, Live Cast, and Online. Traditional, Hybrid, and Live
+Cast courses meet the Visas’ on-ground presence requirements. Online courses do not meet the Visas’
+on-ground presence requirements.
+Students enrolled in Summer courses should adhere to OGS guidelines on maintaining status during the Summer
+term.
+For more information please visit,
+https://international.northeastern.edu/ogs/current-students/understanding-visa-requirements/guidelines-on-maintai
+ning-status/
+
+Library Services
+
+The Northeastern University Library is at the hub of campus intellectual life. Resources include over 900,000 print
+volumes, 206,500 e-books, and 70,225 electronic journals.
+For more information and for education specific resources, visit https://library.northeastern.edu
+Network Campus Library Services: Northeastern University Library Global Campus Portals
+
+24/7 Canvas Technical Help
+
+For immediate technical support for Canvas, call 617-373-4357 or email help@northeastern.edu
+Canvas Student Resources: https://canvas.northeastern.edu/student-resources/
+For assistance with my Northeastern e-mail, and basic technical support:
+Visit ITS at https://its.northeastern.edu
+Email: help@northeastern.edu
+ITS Customer Service Desk: 617-373-4357
+
+Outreach, Engagement, Belonging
+
+Northeastern University is committed to fostering a community of belonging, which is essential to the
+advancement of Northeastern University’s mission of teaching and research. Our university is stronger as a result
+of the varied backgrounds, experiences, and perspectives that all members of our global community bring to the
+pursuit of knowledge. Embracing this pluralism is not the work of one office, department, or academic unit. It is a
+shared responsibility that spans disciplines and boundaries. By harnessing the power of our differences, we will
+continue to light the path to bold new ideas and life-changing discoveries.
+It is my intention that students from all backgrounds and perspectives will be well served by this course, and that
+the diverse experiences that students bring to this class will be viewed as an asset. I welcome individuals of all
+ages, backgrounds, beliefs, ethnicities, genders, gender identities, gender expressions, national origins, religious
+affiliations, sexual orientations, socioeconomic background, family education level, ability – and other visible and
+nonvisible differences. All members of this class are expected to contribute to a respectful, welcoming and
+belonging environment for every other member of the class. Your suggestions are encouraged and appreciated.
+
+Please visit Belonging at Northeastern – Northeastern Provost for complete information.
+
+Policy on Sexual and Gender-Based Harassment and Title IX
+
+Northeastern University prohibits sex discrimination, sexual harassment, sexual assault, dating violence, domestic
+violence, stalking, sexual exploitation, gender-based harassment, and retaliation. The Policy on Sexual and
+Gender-Based Harassment and Title IX (https://policies.northeastern.edu/policy104/) describes how the university
+responds to reports of this conduct and sets out the rights and responsibilities of everyone involved. It applies to
+students, faculty, staff, volunteers, guests, alumni, and third parties participating in university programs or
+activities, including admission and employment. The university can also address conduct that occurs on co-op or
+in other external work settings when the effects reach a student's education here.
+All university employees other than designated Confidential Employees, including faculty and teaching assistants,
+must report information about possible violations to the Office for University Equity and Compliance. Confidential
+resources are available to students who want to speak with someone who is not required to report. These include
+University Health and Counseling Services, the Sexual Violence Resource Center, and Confidential Resource
+Advising, reachable at 617-373-4459 through the Office of Prevention and Education.
+Students who are pregnant or have a related condition may request reasonable modifications, including schedule
+changes, extensions on coursework, and rescheduled exams, through the Title IX Coordinator or Disability
+Access Services.
+Reports may be made to OUEC at https://ouec.northeastern.edu, ouec@northeastern.edu, or 617.373.4644. A
+full list of reporting options and confidential resources appears at https://ouec.northeastern.edu/resources/. For
+emergencies, contact NUPD at 617-373-3333.
+

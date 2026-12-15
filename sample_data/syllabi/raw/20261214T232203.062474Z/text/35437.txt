@@ -1,0 +1,464 @@
+Page | 1 
+INFO 6105: Data Science Engineering Methods and Tools 
+Spring 2027 
+Course Information 
+Course Title: Data Science Engineering Methods and Tools 
+Course Number: INFO 6105  
+Section: 05 
+Term and Year: Spring 2027 (Wednesday, January 13, 2027 – Sunday, May 2, 2027) 
+Credit Hour: 4 SH 
+CRN: 35437 
+Course Format: On the ground (Traditional instructional method) 
+Meeting Time: Mondays, 10:35 a.m. – 1:55 p.m. (Pacific Time) 
+Location: Seattle Campus, 401 Terry Ave, Room 141, Seattle, WA 
+Instructor Information 
+Full Name: Ramkumar Hariharan 
+Email Address: rmhariharan@northeastern.edu 
+Office Hours: TBD 
+Instructor Biography 
+Ramkumar Hariharan is Associate Program Director and Data Science Engineering Faculty at 
+Northeastern, Seattle. He is also Senior Scientist at Northeastern’s Institute for Experiential AI 
+(EAI). Previously, he has led multiple high-impact data-driven projects at some of the leading 
+institutes in Seattle. These include Fred Hutch, University of Washington (UW), and the Institute 
+for Systems Biology. His areas of focus include data analyses, data visualization, and predictive 
+analytics of both structured and unstructured data. Ram has 10 plus years experience of 
+developing and delivering more than 20 computational, biomedical, and data science courses at 
+a variety of levels. His courses, lectures, online teaching, and motivational talks have been 
+overwhelmingly well-received in Seattle, Japan and in India. Ram has been on Television in 
+India and in the US. Ram serves as affiliate of UW e-sciences institute, bootcamp leader at 
+General Assembly, and mentor with Springboard. He has also led education and training 
+programs for Fred Hutch. He specializes in using powerful, yet simple analogies to explain 
+seemingly complex computational and data science concepts and math. Ram’s teaching 
+philosophy is grounded in one strong belief: there is no one size fits all approach to teach, or to 
+learn a new concept. 
+Teaching Assistant Information 
+Full Name: TBD 
+Email Address: TBD 
+Office Hours: TBD
+
+Page | 2 
+Course Prerequisites 
+Please check academic catalog 
+Course Description 
+Are you looking to explore a high-paying career as a data scientist in the future? Or you are 
+thinking about how best you can hone your existing skills towards becoming a professional data 
+scientist? If you are then, check out INFO 6105. Since we have a very different teaching 
+philosophy, individuals from a variety of backgrounds and strengths will find this course useful. 
+This means that if you currently have just high-school level math knowledge, you can still think 
+about taking this course and aspire to become a good data scientist. 
+The goal of this course is to introduce the fundamentals of machine learning (ML) and data 
+science. Instead of surveying every machine learning algorithm, we focus deeply on the 
+algorithms most commonly used by practicing data scientists in industry, and we study each one 
+from a conceptual, mathematical, and programming point of view. There are two unique and 
+foundational pillars of this course— (1) We use real-world situational analogies to intuitively 
+understand the algorithmic aspects of data science and ML, and (2) We use real-world datasets 
+and use powerful machine learning libraries in Python, to put these algorithms to practice. 
+Throughout the course, students will use generative AI as a coding and analytical collaborator, 
+with emphasis on verifying outputs, debugging code, interpreting results, and being able to 
+explain the final work. Students will also learn how AI agents can run machine learning 
+algorithms on their behalf. Datasets and algorithms will be placed behind a Model Context 
+Protocol (MCP) server, an open standard that lets AI agents discover and call data sources and 
+tools in a controlled, auditable way, and students will compare agent-run models with models 
+they build and evaluate themselves. 
+Course Learning Outcomes 
+1) Machine Learning Foundations: Students will explain the central principles of machine 
+learning, including supervised and unsupervised learning, classification and regression, 
+loss functions, gradient descent, and the bias–variance tradeoff, from a conceptual, 
+mathematical, and programming point of view. 
+2) Data Pre-processing and Model Evaluation: Students will prepare real-world data for 
+machine learning, apply train–validation–test practices, measure model performance, 
+and address common problems such as imbalanced datasets. 
+3) Core Algorithms in Practice: Students will build, tune, and compare k-nearest 
+neighbors, linear and logistic regression, decision trees, random forests, clustering, and 
+principal component analysis using Python. 
+4) Deep Learning and Generative AI Foundations: Students will explain and implement 
+neural networks, backpropagation, convolutional neural networks, and transfer learning, 
+and will describe how transformers underpin today’s generative AI. 
+5) Agentic Machine Learning Workflows: Students will expose datasets and machine 
+learning algorithms as tools on an MCP server, direct an AI agent to use them, and 
+critically verify the agent’s outputs against their own code.
+
+Page | 3 
+Required Tools and Course Textbooks 
+1) Practical treatment: Introduction to Machine Learning with Python: A Guide for Data 
+Scientists, Andreas C. Müller and Sarah Guido 
+2) Practical treatment: Python Machine Learning: Machine Learning and Deep Learning 
+with Python, scikit-learn, and TensorFlow, Sebastian Raschka and Vahid Mirjalili, 2nd 
+Edition or later 
+3) Theoretical treatment: An Introduction to Statistical Learning, Gareth James, Daniela 
+Witten, Trevor Hastie, and Robert Tibshirani (legally free e-book: 
+https://www.statlearning.com) 
+4) Theoretical treatment: The Elements of Statistical Learning, Trevor Hastie, Robert 
+Tibshirani, and Jerome H. Friedman (legally free e-book: 
+https://hastie.su.domains/ElemStatLearn/) 
+5) Theoretical treatment: Pattern Recognition and Machine Learning, Christopher Bishop 
+Open resources and tools 
+• These textbooks are suggestions; the course does not follow any single textbook. 
+• MIT 6.390 Introduction to Machine Learning open course notes: 
+https://introml.mit.edu/notes/ 
+• Model Context Protocol documentation and Python SDK: https://modelcontextprotocol.io 
+• scikit-learn user guide: https://scikit-learn.org 
+Course Schedule/Topics Covered 
+The schedule below follows the Northeastern University 2026–2027 Academic Calendar. It is 
+subject to change; any changes will be announced in class and on Canvas. 
+Week Date Lesson Title and Topics Due / Notes 
+Wed 01/13: First day of spring classes. Mon 01/18: Martin Luther King Jr. Day (no class). This section first 
+meets Mon 01/25. 
+1 Mon 01/25 Why Machines Learn 
+Course overview; what machine learning is, with 
+examples; supervised and unsupervised learning; 
+classification and regression; Python and the core data 
+science libraries; norms for AI-assisted coding and 
+verification. 
+Last day of add/drop is 
+Tue 01/26 
+2 Mon 02/01 Learning from Neighbors 
+Train–validation–test split; k-nearest neighbors; data 
+pre-processing; bias–variance tradeoff; AI pair-
+programming and code verification. 
+Project title and theme 
+due 
+3 Mon 02/08 Downhill All the Way: Regression and Gradient 
+Descent 
+Linear regression; loss functions; gradient descent and 
+stochastic gradient descent; regularization. 
+Assignment released
+
+Page | 4 
+Week Date Lesson Title and Topics Due / Notes 
+Mon 02/15: Presidents Day (no class). 
+4 Mon 02/22 Drawing the Line: Classification 
+Logistic regression; measures of classifier performance 
+(confusion matrix, precision, recall, ROC/AUC); 
+imbalanced datasets; critically evaluating AI model 
+recommendations. 
+ 
+5 Mon 03/01 Exam 1 + Agents 101: Your First MCP Server 
+Exam 1, in person (Weeks 1–4). Then: what an AI agent 
+is; tool calling; introduction to the Model Context 
+Protocol (MCP); building a minimal MCP server that 
+exposes a dataset. 
+Exam 1 (20%) 
+Spring Break: Mon 03/08 – Sun 03/14 (no class Mon 03/08). 
+6 Mon 03/15 Trees to Decide, Forests to Agree 
+Decision trees; random forests; ensembles and bagging; 
+hyperparameter tuning. Exposing k-nearest neighbors, 
+regression, tree, and random forest routines as MCP 
+tools that an agent can select and run. 
+Assignment due 
+7 Mon 03/22 Finding Structure: Unsupervised Learning 
+Clustering (k-means); principal component analysis to 
+visualize high-dimensional data; agent-driven 
+exploratory analysis through the MCP server; comparing 
+agent-run and hand-coded pipelines; logging and 
+reproducibility. 
+Project proposal due 
+8 Mon 03/29 Neurons, Layers, and Backprop 
+Neural networks as successive transformations of the 
+input; activation functions (logistic, tanh, ReLU, 
+softmax); cross-entropy loss; backpropagation; learning 
+rate and the loss landscape; PyTorch and Keras. 
+ 
+9 Mon 04/05 Exam II+ Seeing with Convolutions 
+Convolutional neural networks in theory and practice; 
+transfer learning; comparison with standard neural 
+network architectures. 
+Exam II 
+10 Mon 04/12 Attention Is the Engine: Transformers and 
+Generative AI 
+Representation learning; transformers and attention; 
+how large language models are trained, including a brief 
+look at Markov decision processes and reinforcement 
+learning from human feedback; why agents succeed 
+and where they fail.
+
+Page | 5 
+Week Date Lesson Title and Topics Due / Notes 
+11 Mon 04/19 Final Project Presentations 
+In-class presentations of final projects. (Patriots Day 
+applies to Boston and Portland only; this Seattle section 
+meets.) 
+Final project submission 
+due 
+Sun 04/25: Last day of full-semester classes with final exams. Final exam period: Mon 04/26 – Sun 05/02. 
+12 TBD Advanced Topics in Gen AI, Make up Lesson Make up lesson 
+ 
+• Martin Luther King Jr. Day (01/18), Presidents Day (02/15), and spring break (03/08–
+03/14) each remove a Monday. The section meets for 11 regular sessions plus the 
+Exam 2 session. 
+• Last day to withdraw from full-semester spring classes: Sun 04/25/2027. 
+Assignment Grading 
+Component Weight 
+Exam 1 (in person) 20% 
+Exam 2 (in person) 20% 
+Assignment 20% 
+Final Project 40% 
+Total 100% 
+ 
+Deadlines. All deadlines are 11:59 p.m. Pacific Time (PT) on the date listed, unless stated 
+otherwise in Canvas. 
+Exams. There are two in-person written exams, each worth 20% of the final grade, held at the 
+regular class time and room. Exam 1 covers Weeks 1–4. Exam 2 covers Weeks 5–10 and is 
+held during the university final exam period. 
+Assignment. There is one multi-part assignment, worth 20% of the final grade, covering k-
+nearest neighbors, regression, and classification on a real-world dataset. It combines written 
+responses with Python code. The submission must include an AI Collaboration Record, and 
+students may be asked to explain their code in a live code review. 
+Final Project. Students will complete one final project, worth 40% of the final grade. Students 
+may choose from an instructor-provided selection of real-world datasets or propose their own 
+project idea for instructor approval (preferred). Each project is expected to go all the way from 
+data pre-processing to final results, with clear model performance plots, and to include an 
+agentic component: the project data and at least one machine learning algorithm exposed 
+through an MCP server and used by an AI agent, alongside a hand-coded baseline for 
+comparison. Project milestones and deliverables: 
+• Project title and theme (Mon 02/01/2027).
+
+Page | 6 
+• One-page project proposal describing the question, the dataset, the planned algorithms, 
+and the planned MCP tools (Mon 03/22/2027). 
+• Final submission: a code repository with a README, the MCP server code, a short 
+written report comparing agent-run and hand-coded results, and an AI Collaboration 
+Record (Mon 04/19/2027). 
+• In-class presentation (Mon 04/19/2027). 
+Grading Scale 
+Please note: This is the department’s standardized grading scale. While we understand that 
+some classes may apply a curve, faculty must establish and include a clear grading scale within 
+the syllabus, regardless of the chosen grading method. 
+Percentage Range Letter Grade Grade Point Equivalent 
+95.0–100.0% A 4.000 
+90.0–94.9% A- 3.667 
+87.0–89.9% B+ 3.333 
+84.0–86.9% B 3.000 
+80.0–83.9% B- 2.667 
+77.0–79.9% C+ 2.333 
+74.0–76.9% C 2.000 
+70.0–73.9% C- 1.667 
+69.9% and Below F 0.000 
+ 
+Use of Generative AI 
+Generative AI tools may be used for assignments unless an assignment explicitly states 
+otherwise. For each assignment, students must include a brief AI Collaboration Record 
+identifying the AI tool used, what assistance was requested, and at least one AI suggestion that 
+was verified, corrected, improved, or rejected. Students remain responsible for the accuracy and 
+originality of submitted work. Students will be required to explain each line of code in live code 
+reviews. 
+The two exams are in-person assessments of individual understanding; generative AI tools and 
+other electronic aids are not permitted during exams unless the instructor explicitly states 
+otherwise. 
+Incomplete Grades 
+An incomplete grade may be reported by the instructor when a student has failed to complete a 
+major component of a required course, such as homework, a quiz or final examination, a term 
+paper, or a laboratory project. Students may make up an incomplete grade by satisfying the 
+requirements of the instructor. Be aware that instructors’ policies on the granting of incomplete
+
+Page | 7 
+grades may vary and that the final decision on an incomplete grade is up to the instructor. 
+Instructors may deny requests for an incomplete grade. If the missing assignment(s) have not 
+been submitted to the instructor within 30 days from the end of the term in which the course was 
+offered, or the agreed upon due date, the grade entered will reflect the student’s grade in the 
+course for the work completed and the missing assignments receiving no credit toward the final 
+grade. 
+Attendance/Late Work Policy 
+Attendance Policy 
+In each term, students enrolled in on-ground sections are expected to be on campus and 
+attending class beginning with the first day of classes. Students in online sections are expected 
+to log in and participate in class beginning with the first day of classes. 
+Students who join a class after the first day of class during the university add period, or who are 
+approved for late registration by the instructor and the Graduate School of Engineering, are 
+responsible for all coursework missed prior to enrolling. In the interest of students’ success, the 
+college does not support the arrival of students to class after the university add deadline. 
+Enrolled students who do not attend class during the first week of a semester risk being 
+dropped from the course. 
+In cases where an enrolled student cannot arrive to campus by the first day of class due to 
+circumstances beyond their control, it is the student’s responsibility to contact the instructor for 
+approval and notify the Graduate School of Engineering. 
+Students registered in SEIS courses (INFO, CSYE, and DAMG) are allowed a maximum of 2 
+absences per course, with 3 or more absences resulting in an ‘F’ for that course. Course 
+instructors are not expected to make accommodations, and students are expected to inform 
+their instructors of any absences in advance of the class. Should a student anticipate being 
+unable to attend 3 or more classes, they should discuss their situation with their Academic 
+Advisor to explore other types of leave and accommodations in accordance with the University’s 
+academic and global entry expectations. Students may be asked to share communications 
+about class absences with their Academic Advisor. If a student is sick long-term or experiences 
+a medical issue that prevents class attendance, it is strongly encouraged that they speak with 
+their Academic Advisor (coe-gradadvising@northeastern.edu) to learn more about the Medical 
+Leave of Absence. International students should review the Office of Global Services webpage 
+to understand their visa compliance requirements. 
+Teaching Assistants (TAs) or Instructional Assistants (IAs) will be present at each class to 
+collect student attendance. 
+Late Work Policy 
+Students must submit assignments by the deadline in the time zone noted in the syllabus. 
+Students must communicate with the faculty prior to the deadline if they anticipate work will be 
+submitted late. Work submitted late without prior communication with faculty will not be graded.
+
+Page | 8 
+Absence Because of Religious Beliefs 
+Any student who is unable, because of their religious beliefs, to attend classes or to participate 
+in any examination, study, or work requirement will be provided with an opportunity to make up 
+such examination, study, or work requirement that they may have missed because of such 
+absence on any particular day, provided that such makeup examination or work does not create 
+an unreasonable burden upon the university. Students should make appropriate arrangements 
+with the instructor in advance of the absence, preferably at least two weeks before the religious 
+observance. The University Policy on Instructional Accommodations for Student Religious 
+Observance can be found at: https://policies.northeastern.edu/policy201/ 
+A student seeking an accommodation under this policy must provide a written request to the 
+student’s faculty member: (i) within 14 calendar days from the first day of classes of the 
+academic semester in which the student is requesting accommodations and (ii) identifying the 
+specific dates the student requests accommodations. 
+If a student is requesting religious accommodations for multiple classes, the student must 
+submit a written request to each of their faculty members. 
+The faculty member will evaluate and respond to all requests to reasonably accommodate a 
+student and may require the student to provide additional information about the request. The 
+faculty member may consult with the Dean for Cultural and Spiritual Life or other appropriate 
+University officials in evaluating the student’s accommodation request. The faculty member may 
+deny an accommodation request if it results in the fundamental alteration of the nature or 
+operation of the academic program or course or creates an undue hardship. The faculty 
+member will provide the student with a written decision regarding the accommodation request. 
+Appeals Procedures: A student may appeal a decision made by the faculty member under this 
+policy by submitting the appeal in writing to the Office of the Dean of the respective school or 
+college of the class the student is seeking accommodations no later than five (5) calendar days 
+after the faculty member’s decision on the requested accommodation. The decision of the Dean 
+or designee will be final. 
+Course Evaluations 
+Student feedback on their learning experience is valuable and helps improve future courses. We 
+encourage all students to complete the course evaluation surveys when they become available. 
+Surveys are distributed at both the midterm mark and the end of the term via email and are 
+completely anonymous and confidential. Any questions about the surveys can be directed to 
+SEIS-programs@coe.northeastern.edu 
+SEIS Student Feedback 
+Students who would like to provide the SEIS unit with anonymous feedback on this particular 
+course, Teaching Assistants, Instructional Assistants, professors, or to provide general 
+feedback regarding their program, may do so using this survey: 
+https://neu.co1.qualtrics.com/jfe/form/SV_cTIAbH7ZRaaw0Ki
+
+Page | 9 
+Academic Integrity 
+A commitment to the principles of academic integrity is essential to the mission of Northeastern 
+University. The promotion of independent and original scholarship ensures that students derive 
+the most from their educational experience and their pursuit of knowledge. Academic dishonesty 
+violates the most fundamental values of an intellectual community and undermines the 
+achievements of the entire University. 
+As members of the academic community, students must become familiar with their rights and 
+responsibilities. In each course, they are responsible for knowing the requirements and 
+restrictions regarding research and writing, examinations of whatever kind, collaborative work, 
+the use of study aids, the appropriateness of assistance, and other issues. Students are 
+responsible for learning the conventions of documentation and acknowledgment of sources in 
+their fields. Northeastern University expects students to complete all examinations, tests, 
+papers, creative projects, and assignments of any kind according to the highest ethical 
+standards, as set forth either explicitly or implicitly in this Code or by the direction of instructors. 
+The following is a broad overview, but not an all-encompassing definition, of what constitutes a 
+violation of academic integrity: 
+Cheating: The University defines cheating as using or attempting to use unauthorized materials, 
+information, or study aids in any academic exercise. When completing any academic 
+assignment, a student shall rely on their own mastery of the subject. 
+Fabrication: The University defines fabrication as falsification, misrepresentation, or invention of 
+any information, data, or citation in an academic exercise. 
+Plagiarism: The University defines plagiarism as using as one’s own the words, ideas, data, 
+code, or other original academic material of another without providing proper citation or 
+attribution. Plagiarism can apply to any assignment, either final or drafted copies, and it can 
+occur either accidentally or deliberately. Claiming that one has “forgotten” to document ideas or 
+material taken from another source does not exempt one from plagiarizing. 
+Unauthorized Collaboration: The University defines unauthorized collaboration as instances 
+when students submit individual academic works that are substantially similar to one another. 
+While several students may have the same source material, any analysis, interpretation, or 
+reporting of data required by an assignment must be each individual’s independent work unless 
+the instructor has explicitly granted permission for group work. 
+Participation in Academically Dishonest Activities: The University defines participation in 
+academically dishonest activities as any action taken by a student with the intention of gaining 
+an unfair advantage over other students. 
+Facilitating Academic Dishonesty: The University defines facilitating academic dishonesty as 
+intentionally or knowingly helping or contributing to the violation of any provision of this policy. 
+Please visit https://osccr.sites.northeastern.edu/academic-integrity-policy/ to access the full 
+academic integrity policy.
+
+Page | 10 
+University Health and Counseling Services 
+As a student enrolled in this course, you are fully responsible for assignments, work, and course 
+materials as outlined in this syllabus and in the classroom. Over the course of the semester if 
+you experience any health issues, please contact UHCS. 
+For more information, visit https://www.northeastern.edu/uhcs. 
+Student Accommodations/Disability Access Services (DAS) 
+Northeastern University and Disability Access Services (DAS) are committed to providing 
+disability services that enable students who qualify under Section 504 of the REHABILITATION 
+ACT and THE AMERICANS WITH DISABILITIES ACT AMENDMENTS ACT (ADAAA) to 
+participate fully in the activities of the university. To receive accommodations through DAS, 
+students must provide documentation of a disability that demonstrates a current substantial 
+limitation. Accommodations are approved based on a review of the information that is submitted 
+and reviews are done on a case-by-case basis. 
+If the course is conducted in an on-ground (in-person) format, students are expected to attend 
+class physically as scheduled. Professors are not required to provide virtual attendance 
+links unless a student has documented accommodation approved by the Disability Access 
+Services (DAS) office and their Academic Advisor. If a student requires accommodation for 
+remote participation, they must submit a formal request through the Disability Office and 
+coordinate with their Academic Advisor prior to the course start date. 
+For more information, visit https://disabilityaccessservices.sites.northeastern.edu/ 
+Office of Global Services 
+As an F-1, J-1, or Study Permit student, you must meet certain obligations in order to maintain 
+lawful nonimmigrant status. Maintaining status is necessary in order to retain eligibility for the 
+benefits of F-1 or J-1 status, such as employment authorization and program extension, and can 
+be crucial to a successful application for a change or adjustment of nonimmigrant status in the 
+future. Failure to maintain your nonimmigrant status can result in serious problems with 
+immigration and could lead to deportation from the U.S. or Canada. 
+Students must maintain on-ground presence throughout the academic term. At Northeastern, 
+there are four different defined instructional methods: Traditional, Hybrid, Live Cast, and Online. 
+Traditional, Hybrid, and Live Cast courses meet the Visas’ on-ground presence requirements. 
+Online courses do not meet the Visas’ on-ground presence requirements. 
+Students enrolled in Summer courses should adhere to OGS guidelines on maintaining status 
+during the Summer term. 
+For more information please visit, https://international.northeastern.edu/ogs/current-
+students/understanding-visa-requirements/guidelines-on-maintaining-status/ 
+Library Services 
+The Northeastern University Library is at the hub of campus intellectual life. Resources include 
+over 900,000 print volumes, 206,500 e-books, and 70,225 electronic journals. 
+For more information and for education specific resources, visit https://library.northeastern.edu
+
+Page | 11 
+Network Campus Library Services: Northeastern University Library Global Campus Portals 
+24/7 Canvas Technical Help 
+For immediate technical support for Canvas, call 617-373-4357 or email help@northeastern.edu 
+Canvas Student Resources: https://canvas.northeastern.edu/student-resources/ 
+For assistance with my Northeastern e-mail, and basic technical support: Visit ITS at 
+https://its.northeastern.edu; Email: help@northeastern.edu; ITS Customer Service Desk: 617-
+373-4357 
+Outreach, Engagement, Belonging 
+Northeastern University is committed to fostering a community of belonging, which is essential 
+to the advancement of Northeastern University’s mission of teaching and research. Our 
+university is stronger as a result of the varied backgrounds, experiences, and perspectives that 
+all members of our global community bring to the pursuit of knowledge. Embracing this pluralism 
+is not the work of one office, department, or academic unit. It is a shared responsibility that 
+spans disciplines and boundaries. By harnessing the power of our differences, we will continue 
+to light the path to bold new ideas and life-changing discoveries. 
+It is my intention that students from all backgrounds and perspectives will be well served by this 
+course, and that the diverse experiences that students bring to this class will be viewed as an 
+asset. I welcome individuals of all ages, backgrounds, beliefs, ethnicities, genders, gender 
+identities, gender expressions, national origins, religious affiliations, sexual orientations, 
+socioeconomic background, family education level, ability – and other visible and nonvisible 
+differences. All members of this class are expected to contribute to a respectful, welcoming and 
+belonging environment for every other member of the class. Your suggestions are encouraged 
+and appreciated. 
+Please visit Belonging at Northeastern – Northeastern Provost for complete information. 
+Policy on Sexual and Gender-Based Harassment and Title IX  
+Northeastern University prohibits sex discrimination, sexual harassment, sexual assault, dating 
+violence, domestic violence, stalking, sexual exploitation, gender-based harassment, and 
+retaliation. The Policy on Sexual and Gender-Based Harassment and Title IX 
+(https://policies.northeastern.edu/policy104/) describes how the university responds to reports 
+of this conduct and sets out the rights and responsibilities of everyone involved. It applies to 
+students, faculty, staff, volunteers, guests, alumni, and third parties participating in university 
+programs or activities, including admission and employment. The university can also address 
+conduct that occurs on co-op or in other external work settings when the effects reach a 
+student's education here.  
+All university employees other than designated Confidential Employees, including faculty and 
+teaching assistants, must report information about possible violations to the Office for University 
+Equity and Compliance. Confidential resources are available to students who want to speak with 
+someone who is not required to report. These include University Health and Counseling 
+Services, the Sexual Violence Resource Center, and Confidential Resource Advising, reachable 
+at 617-373-4459 through the Office of Prevention and Education.
+
+Page | 12 
+Students who are pregnant or have a related condition may request reasonable modifications, 
+including schedule changes, extensions on coursework, and rescheduled exams, through the 
+Title IX Coordinator or Disability Access Services.  
+Reports may be made to OUEC at https://ouec.northeastern.edu, ouec@northeastern.edu, or 
+617.373.4644. A full list of reporting options and confidential resources appears at 
+https://ouec.northeastern.edu/resources/. For emergencies, contact NUPD at 617-373-3333.
+

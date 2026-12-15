@@ -1,0 +1,469 @@
+Syllabus
+Course
+Syllabus:
+INFO
+5100
+Application
+Engineering
+and
+Development
+CSYE
+6200
+Concepts
+of
+Object-Oriented
+Design 
+ 
+Course
+Information
+Course
+Title: Application Engineering and Development / Concepts of Object-Oriented Design
+Term
+and
+Year: Spring 2027
+Credit
+Hours: 4.0
+Course
+Format: In-class (exam review lectures are online using this link:
+https://northeastern.zoom.us/my/o.badreldin
+(https://northeastern.zoom.us/my/o.badreldin)
+.
+(https://northeastern.zoom.us/my/o.badreldin)
+Meeting
+times: Fridays, 12:00-3:00 PM. Thursdays 2:00-5:00 PM
+Corequisite(s): INFO 5101.
+For advising questions, please contact: coe-toronto-gradadvising@northeastern.edu
+(mailto:coe-
+toronto-gradadvising@northeastern.edu)
+ 
+Instructor Information:
+Name: Omar Badreddin
+NEU Email Address: o.badreldin@northeastern.edu
+(mailto:o.badreldin@northeastern.edu)
+12/11/26, 3:38 PM Syllabus: INFO5100/CSYE6200
+https://northeastern.instructure.com/courses/283523/pages/syllabus?module_item_id=14876268 1/10
+
+Oﬃce
+Hours: Thursdays 1 to 3 PM, Friday 10 am to 12 PM, and by appointment.
+Instructor Biography
+Dr. Badreddin (aka Badreldin) is an Associate Teaching Professor and Associate Director at
+Northeastern University. He is the director of the Super Twin Research Laboratory; AI-Enabled
+Software and Hardware Continuous Re-Design. His research is focused on predicting software and
+systems evolution with the goal of enhancing upfront designs and enabling eﬀective continuous re-
+engineering. This research creates Super Digital Twins (Digital Twins augmented with the power of
+predictive analytics), which opens up new discovery pathways in resilient and adaptable
+architectures. Dr. Badreddin has extensive industrial experience and has contributed to the design
+and engineering of major world-class software, including the Eclipse Platform. He consults in the
+area of software design, re-engineering, and software testing.
+Teaching Assistant:
+Name:
+TBD
+NEU
+Email: TBD
+Oﬃce
+Hours
+virtual: TBD
+Oﬃce
+hours
+in
+person: TTBD
+(https://northeastern.zoom.us/my/ramanathan.ak)
+Virtual
+Oﬃce
+Hours: TBD
+Course Description:
+Takes students in a step-by-step manner through the process of systematically combining UX
+techniques, business processes, and complex data models to assemble applications that are user-
+friendly and meet business requirements. Employs the object-oriented paradigm, visual user
+experience, and system design principles to put together complicated, powerful, real-world
+applications. The primary objective of this course is to practice social-technical software engineering
+methods and tools to solve real-world problems. Oﬀers students an opportunity to learn innovative
+design and programming techniques to build signiﬁcant business applications quickly; to practice
+simple and smart ways of making software construction enjoyable; and to master the art of how to
+systematically write software programs to solve any business problem.
+ 
+Program Learning Outcomes (PLOs) (MSIS):
+12/11/26, 3:38 PM Syllabus: INFO5100/CSYE6200
+https://northeastern.instructure.com/courses/283523/pages/syllabus?module_item_id=14876268 2/10
+
+The main objective of this course is to introduce the students to the discipline of Software
+Engineering. In particular:
+Identify the problems that one should expect when developing large software systems.
+The methods that the software developer can use to deal with each of the problems.
+The tools that the software developer can use.
+The procedures that can be followed in developing software.
+ 
+Course
+Learning
+Outcomes
+(CLO):
+CLO
+1: Apply Social-Technical Software Engineering Techniques: Students will be able to practice
+and implement social-technical software engineering methods and tools to analyze and solve real-
+world business problems across various domains.
+CLO
+2: Design and Implement Software Applications: Students will be able to innovate design and
+utilize programming techniques to rapidly build signiﬁcant business applications.
+CLO
+3: Acquire Foundational Programming Skills: Students will develop foundational programming
+skills to be able to design, develop, and debug applications using core Java programming concepts
+such as object-oriented programming, data structures, and exception handling.
+Additional Learning Outcomes
+Based on satisfactory completion of this course, a student should be able to:
+CLO1: Formulate use-case diagrams and scenarios to support understanding of user requirements.
+CLO2: Use object-oriented design notations, including UML class diagrams and state machine
+diagrams to  
+            model problem solutions.
+CLO3: Use basic object-oriented design patterns to structure solutions to software design
+problems.
+CLO4: Translate design features, such as classes and relationships, to implementations.
+CLO5: Design and implement software employing the principles of modularity, encapsulation,
+information
+            hiding, abstraction, and polymorphism.
+CLO6: Design, implement, and use classes and methods that follow conventions and styles, and
+make
+            appropriate use of advanced features such as inheritance, exception handling, and generics.
+12/11/26, 3:38 PM Syllabus: INFO5100/CSYE6200
+https://northeastern.instructure.com/courses/283523/pages/syllabus?module_item_id=14876268 3/10
+
+CLO7: Evaluate existing classes and software for the purposes of extension through inheritance.
+CLO8: Create API documents for classes, ﬁelds, and methods.
+CLO9: Design and implement test suites for automated unit testing.
+CLO10: Re-factor existing source code to improve its design or eﬃciency.
+ 
+Course Outline:
+Topic Name ~
+Duration
+(hours) Discussion
+Material
+A Introduction to Modern Software Engineering 2 -
+B UML Use Case Modeling 2
+Requirement Gathering Techniques For A
+Business Analyst:
+https://youtu.be/8EBWxW5Cn1g
+C UML Class Diagrams 4
+UML Diagrams in Software
+Engineering:https://www.youtube.com/watch?
+v=efJPNX03JVk
+D UML State Machines 3 SpaceX and Software Engineering: https://youtu.be/v8f6q4ruvds
+E Introduction to MVC 2
+Becoming a better Software
+Architect:https://www.youtube.com/watch?
+v=VK_tDNtiAT4
+F Advanced Java Features 4 A Deep Look Into The INSANE Software That Runs Starlink: https://youtu.be/iKtOW92ncq0
+- Midterm revision and exam 3 -
+G Documenting with Javadoc 2 -
+H Testing using Unit Test 2 Boeing 737 MAX: How its MCAS software works: https://youtu.be/GdkP9Y4QfRg
+I Design Patterns 4 -
+J User Interface Design 3 How Robinhood Gets Casual Traders Hooked: https://youtu.be/lxzMNomgQS8
+K Multi-threaded Programming 2
+12/11/26, 3:38 PM Syllabus: INFO5100/CSYE6200
+https://northeastern.instructure.com/courses/283523/pages/syllabus?module_item_id=14876268 4/10
+
+L Introduction to Business Process Modeling 3
+M Introduction to Software Testing 3
+- Final revision and exam 2
+Policy
+on
+late
+work: late submissions of course work will not be graded or considered without a
+documented and approved excuse.
+ 
+Grade Breakdown*:
+Assignments (ﬁve assignments) 25%
+Labs and Project (Attendance
+Mandatory) 40%
+Midterm 15%
+Final Exam 20%
+* Subject to change.
+ 
+Grading: Graduate Programs Final Grading Scale
+9 5-100%
+         
+A
+87-89 .9 %
+        
+B+ 77-79 .9 %
+        
+C+
+69.9% or below      
+F84-86.9 %
+        
+B 74-76.9 %
+        
+C
+9 0-9 4.9 %
+        
+A- 80-83.9 %         
+B- 70-73.9 %
+        
+C-
+ 
+Academic Integrity:
+A commitment to the principles of academic integrity is essential to the mission of Northeastern
+University. The promotion of independent and original scholarship ensures that students derive the
+most from their educational experience and their pursuit of knowledge. Academic dishonesty
+12/11/26, 3:38 PM Syllabus: INFO5100/CSYE6200
+https://northeastern.instructure.com/courses/283523/pages/syllabus?module_item_id=14876268 5/10
+
+violates the most fundamental values of an intellectual community and undermines
+the achievements of the entire University.
+ 
+As members of the academic community, students must become familiar with their rights and
+responsibilities. In each course, they are responsible for knowing the requirements and restrictions
+regarding research and writing, examinations of whatever kind, collaborative work, the use of study
+aids, the appropriateness of assistance, and other issues. Students are responsible for learning
+the conventions of documentation and acknowledgment of sources in their ﬁelds. Northeastern
+University expects students to complete all examinations, tests, papers, creative projects, and
+assignments of any kind according to the highest ethical standards, as set forth either explicitly or
+implicitly in this Code or by the direction of instructors.
+ 
+Go to http://www.northeastern.edu/osccr/academic-integrity-policy/
+(http://www.northeastern.edu/osccr/academic-integrity-policy/)
+ to access the full academic integrity
+policy.
+ 
+Dishonesty and/or carelessness violates fundamental values of an intellectual and professional
+community and will be reported to the Oﬃce of Student Conduct and Conﬂict Resolution (OSCCR)
+as a violation of the Academic Integrity Policy. To safeguard the integrity of assignments and
+programs, your course may use systems such as TurnItIn, which checks written work, and Examity,
+an online exam proctoring system. Work that contains academic integrity violations (AIV) will be
+graded on a case by case basis. Work displaying AIV may earn a failing grade, a zero, or even result
+in the instructor assigning the student a failing grade for the class. Students may not withdraw from
+a class to avoid the grade penalty for serious academic integrity violations.
+For additional information or for answers to frequently asked questions, please visit:
+https://cps.northeastern.edu/academic-resources/academic-integrity
+(https://cps.northeastern.edu/academic-resources/academic-integrity)
+You may also email CPS-AcademicIntegrity@northeastern.edu
+(mailto:CPS-
+AcademicIntegrity@northeastern.edu)
+.
+ 
+Copyright Statement:
+This course material is copyrighted and the institution reserves all rights. No part of this course
+material may be reproduced, transmitted, transcribed, stored in a retrieval system, or translated into
+any language or computer language, in any form or by any means, electronic, mechanical, magnetic,
+12/11/26, 3:38 PM Syllabus: INFO5100/CSYE6200
+https://northeastern.instructure.com/courses/283523/pages/syllabus?module_item_id=14876268 6/10
+
+optical, chemical, manual, or otherwise, without the express prior written permission of Northeastern
+University.
+ 
+Student Accommodations:
+The College is committed to providing equitable access to learning opportunities to students with
+documented disabilities (e.g. mental health, attentional, learning, chronic health, sensory, or
+physical). To ensure access to this class, and program, please contact The Disability Resource
+Center    (http://www.northeastern.edu/drc/
+(https://nam05.safelinks.protection.outlook.com/?
+url=http%3A%2F%2Fwww.northeastern.edu%2Fdrc%2F&data=02%7C01%7Cm.saxena%40northeaster
+n.edu%7Cc3afa3dd56534327801808d725a1bﬀ6%7Ca8eec281aaa34daeac9 b9 a39 8b9 215e7%7C0%7C0%
+7C637019 2489 46219 757&sdata=7Yd3U2Xu20BSQGWDjl3HE9 EZcvA7G1SKtVnFqBk9 %2Fo8%3D&reserve
+d=0)
+) to engage in a conﬁdential conversation about the process for requesting reasonable
+accommodations in the classroom and clinical or lab settings. Accommodations are not provided
+retroactively so students are encouraged to register with the Disability Resource Center (DRC) as
+soon as they begin their program. The College of Professional Studies encourages students to
+access all resources available through the DRC for consistent support.
+ 
+Student Well-Being:
+All students have access to We Care – 617-373-7591   wecare@northeastern.edu
+(mailto:wecare@northeastern.edu)
+ for health concerns, referrals for mental health and assistance
+with leaves of absence.  Additionally we have FIND@ Northeastern - Available 24/7/365         1-877-
+233-9477 (domestic)    1-781-457-7777 (international) https://www.northeastern.edu/uhcs/ﬁnd-
+at-northeastern/
+(https://nam12.safelinks.protection.outlook.com/?
+url=https%3A%2F%2Fwww.northeastern.edu%2Fuhcs%2Fﬁnd-at-
+northeastern%2F&data=04%7C01%7Cm.saxena%40northeastern.edu%7Cbcb9 13a80003440b89 dd08d9 f
+c842e29 %7Ca8eec281aaa34daeac9 b9 a39 8b9 215e7%7C0%7C0%7C6378184669 049 58125%7CUnknown
+%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7
+C3000&sdata=51IfB42UxfqGetLDWH%2F8CM%2BqzfvSxeJkVCSf8S5woUE%3D&reserved=0)
+ 
+Library Services:
+The Northeastern University Library is at the hub of campus intellectual life. Resources include over
+900,000 print volumes, 206,500 e-books, and 70,225 electronic journals. For more information,
+visit http://library.northeastern.edu/
+(http://library.northeastern.edu/)
+.
+12/11/26, 3:38 PM Syllabus: INFO5100/CSYE6200
+https://northeastern.instructure.com/courses/283523/pages/syllabus?module_item_id=14876268 7/10
+
+Wyzant Tutoring Services:
+Northeastern University’s College of Professional Studies is covering the cost of twenty-ﬁve hours
+per academic year of tutoring from Wyzant to help ensure your success in challenging courses.
+Tutors on Wyzant have helped thousands of students in 300+ subjects ranging from College Algebra
+to Academic Writing, Statistical Analysis to Microbiology.To access your free Wyzant Tutoring for
+students in the College of Professional Studies, please complete the following steps:
+Login to Northeastern University’s Canvas
+(https://nam12.safelinks.protection.outlook.com/?
+url=https%3A%2F%2Fcanvas.northeastern.edu%2F&data=04%7C01%7Cm.saxena%40northeastern
+.edu%7C2781cbeb5a6446ba2b4508d9 4adab470%7Ca8eec281aaa34daeac9 b9 a39 8b9 215e7%7C0%7
+C0%7C637623125461677360%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2l
+uMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C1000&sdata=cn%2FV7I9 EYF0k9 hUCRtpMx4qdBsmK
+aUJmyJGxmIEKj6c%3D&reserved=0)
+ platform and click on your active course.
+Once you are logged in your class, scroll to the bottom red link on the left side of the course
+navigation that says “Wyzant Tutoring”.
+After clicking this link, you will be prompted to access your free tutoring using your Northeastern
+login credentials. Indicate your program, time zone, the course you’d like support in, and the
+speciﬁc topics or materials you’d like help with.
+You’ll receive an activation email from Wyzant for Higher Ed. (If you don’t see it, check your
+spam or junk folders.) From the email, click on the activation button.
+Potential tutors will begin reaching out to you. Their messages will be sent to your Northeastern
+email inbox and will be accessible via your Wyzant account dashboard.
+Respond back to the tutors you believe might be a good ﬁt to schedule an online session when
+it’s convenient for you — even late at night!
+Technical
+Help: 
+For immediate technical support for Canvas, call 1-833-450-3937. You can chat and report an issue
+to Canvas technical support right from within Canvas through the Help icon located in the Canvas
+global navigation.
+myNortheastern, e-mail, and basic technical support 
+Visit the  Information Technology Services
+(ITS)
+Support
+Portal
+(https://service.northeastern.edu/tech)
+ 
+Email: help@northeastern.edu
+(mailto:help@northeastern.edu)
+ 
+ITS Customer Service Desk: 617-373-4357 (help)
+Diversity and Inclusion:
+12/11/26, 3:38 PM Syllabus: INFO5100/CSYE6200
+https://northeastern.instructure.com/courses/283523/pages/syllabus?module_item_id=14876268 8/10
+
+Northeastern University and the and the Oﬃce of Institutional Diversity and Inclusion (OIDI) is
+committed to equal opportunity, aﬃrmative action, diversity and social justice while building a
+climate of inclusion on and beyond campus.  In the classroom, member of the University community
+work to cultivate an inclusive environment that denounces discrimination through innovation,
+collaboration and an awareness of global perspectives on social justice.
+Please visit http://www.northeastern.edu/oidi/
+(http://www.northeastern.edu/oidi/)
+ for complete
+information on Diversity and Inclusion
+TITLE IX:
+Title
+IX
+of
+the
+Education
+Amendments
+of
+19 72
+protects
+individuals
+from
+sex
+or
+gender-based
+discrimination,
+including
+discrimination
+based
+on
+gender-identity,
+in
+educational
+programs
+and
+activities
+that
+receive
+federal
+ﬁnancial
+assistance.
+Northeastern’s Title
+IX
+Policy 
+(https://www.northeastern.edu/policies/pdfs/Title_IX_Policy.pdf)
+prohibits sex and gender-based discrimination, including sexual harassment, sexual assault, sexual
+exploitation, relationship or domestic violence, and stalking. The Title IX Policy refers to sex and
+gender-based discrimination as “Prohibited Oﬀenses.” The Title IX Policy applies to the entire
+Northeastern community, including students, faculty and staﬀ of all gender identities. Allegations of
+Prohibited Oﬀenses can be reported to the Title IX Coordinator within The
+Oﬃce
+for
+University
+Equity
+and
+Compliance at:
+titleix@northeastern.edu 
+(mailto:titleix@northeastern.edu)
+and/or
+through the
+Northeastern
+University
+Police
+Department
+(NUPD) by phone: for an Emergency
+617.373.3333; for Non-Emergency 617.373.2121. Reporting to NUPD does NOT commit the
+victim/aﬀected party to future legal action.
+Faculty membe rs are considered “responsible  employees”at Northeastern University, meaning they
+are required to report all reports of and information about alleged Prohibited Oﬀenses to the Oﬃce
+for University Equity and Compliance.
+If you or someone you know has experienced a Prohibited Oﬀense, conﬁdential support and
+guidance can be found through (https://www.northeastern.edu/ouec/resources/main-campus-
+resources/
+(https://nam12.safelinks.protection.outlook.com/?
+url=https%3A%2F%2Fwww.northeastern.edu%2Fouec%2Fresources%2Fmain-campus-
+resources%2F&data=02%7C01%7Cm.saxena%40northeastern.edu%7C515666bcbd9 e462d77fa08d829 c
+9 37d4%7Ca8eec281aaa34daeac9 b9 a39 8b9 215e7%7C0%7C0%7C63730529 1482180830&sdata=G1F5OR
+mpWAPWpG8q6OkXErj3O0KRwdkd2MMqFBfI5Dw%3D&reserved=0)
+), University
+Health
+and
+Counseling
+Services (UHCS) staﬀ (http://www.northeastern.edu/uhcs/
+(https://nam12.safelinks.protection.outlook.com/?
+url=http%3A%2F%2Fwww.northeastern.edu%2Fuhcs%2F&data=02%7C01%7Cm.saxena%40northeaste
+rn.edu%7C515666bcbd9 e462d77fa08d829 c9 37d4%7Ca8eec281aaa34daeac9 b9 a39 8b9 215e7%7C0%7C0
+%7C63730529 148219 0825&sdata=HUf79 tuEjbP6rLcSGni9 MLT1f2rEq4LO8LxJWL7MfKg%3D&reserved=0)
+12/11/26, 3:38 PM Syllabus: INFO5100/CSYE6200
+https://northeastern.instructure.com/courses/283523/pages/syllabus?module_item_id=14876268 9/10
+
+) and the Center
+for
+Spiritual
+Dialogue
+and
+Service (CSDS) clergy
+members (http://www.northeastern.edu/spirituallife/
+(https://nam12.safelinks.protection.outlook.com/?
+url=http%3A%2F%2Fwww.northeastern.edu%2Fspirituallife%2F&data=02%7C01%7Cm.saxena%40nort
+heastern.edu%7C515666bcbd9 e462d77fa08d829 c9 37d4%7Ca8eec281aaa34daeac9 b9 a39 8b9 215e7%7C
+0%7C0%7C63730529 1482200819 &sdata=5PgwUdMW6xzyz6kOaIezCm8htAaSYhmk1DRJjwMSTKw%3D
+&reserved=0)
+). Employees within the VRC, UHCS, and CSDS are not required to report allegations of
+Prohibited Oﬀenses to the Oﬃcefor University Equity and Compliance.
+In case of an emergency, please call 911 OR NUPD’S Emergencyline: 617-373-3333.
+ Please visit
+www.northeastern.edu/titleix
+(https://nam12.safelinks.protection.outlook.com/?
+url=http%3A%2F%2Fwww.northeastern.edu%2Ftitleix&data=02%7C01%7Cm.saxena%40northeastern.e
+du%7C515666bcbd9 e462d77fa08d829 c9 37d4%7Ca8eec281aaa34daeac9 b9 a39 8b9 215e7%7C0%7C0%7
+C63730529 1482200819 &sdata=C2lPayB0XouFZSQZs2MRNvsBXIQNG2h1A3T2Cem0lOM%3D&reserved=
+0)
+ for a complete list of reporting
+options
+(https://nam12.safelinks.protection.outlook.com/?
+url=https%3A%2F%2Fwww.northeastern.edu%2Fouec%2Freporting-
+options%2F&data=02%7C01%7Cm.saxena%40northeastern.edu%7C515666bcbd9 e462d77fa08d829 c9 3
+7d4%7Ca8eec281aaa34daeac9 b9 a39 8b9 215e7%7C0%7C0%7C63730529 1482210813&sdata=bBhLYjmTZ
+pQbjrcQOiEMPYVU5N3qGMs9 %2FAt4i1xglNY%3D&reserved=0)
+ and resources, both on-and oﬀ-
+campus.
+Northeastern University Online Copyright Statement:
+Northeastern University Online is a registered trademark of Northeastern University. All other brand
+and product names are trademarks or registered trademarks of their respective companies.
+This course material is copyrighted and Northeastern University Online reserves all rights. No part of
+this publication may be reproduced, transmitted, transcribed, stored in a retrieval system, or
+translated into any language or computer language, in any form or by any means, electronic,
+mechanical, magnetic, optical, chemical, manual, or otherwise, without the express prior written
+permission of Northeastern University Online.
+Copyright 2023 © by Northeastern University. All Rights Reserved.
+The instructor reserves the right to amend this syllabus, both online and the document itself, during
+the term.  The revised syllabus is the oﬃcial record of class policies and schedule of due dates
+12/11/26, 3:38 PM Syllabus: INFO5100/CSYE6200
+https://northeastern.instructure.com/courses/283523/pages/syllabus?module_item_id=14876268 10/10
+

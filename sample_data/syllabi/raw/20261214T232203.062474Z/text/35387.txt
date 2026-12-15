@@ -1,0 +1,470 @@
+DAMG 7245: Big-Data Systems and Intelligence Analytics
+Spring 2027
+Course Information 
+Course Title: Big-Data Systems and Intelligence Analytics (Big Data and Intelligent Analytics)
+Course Number: DAMG 7245-01
+Term and Year: Spring 2027
+Credit Hour: 4 SH
+CRN: 35387
+Course Format: In person (Traditional), Boston campus: weekly graduate seminar, weekly TA 
+engineering lab, graded async pre-work, six cumulative releases, and a dual-panel final defense
+Instructor Information 
+Full Name: Srikanth (Sri) Krishnamurthy, CFA
+Email Address: s.krishnamurthy@northeastern.edu
+Office Hours: By appointment. Email the instructor to schedule an in-person or virtual meeting.
+Instructor Biography
+Sri Krishnamurthy, CFA, is the founder and CEO of QuantUniversity, a Boston-based firm 
+specializing in machine learning and AI for financial services, and previously worked at 
+Citigroup, Endeca, and MathWorks. He is the author of AI and Risk Management for Financial 
+Professionals (Wiley), the required text for this course. He holds an MS in Computer Systems 
+Engineering and an MS in Computer Science from Northeastern University and an MBA from 
+Babson College.
+Teaching Assistant Information
+Full Name: To be announced on Canvas at the start of the term
+Email Address: To be announced on Canvas at the start of the term
+Office Hours: Posted on Canvas at the start of the term
+Course Prerequisites 
+DAMG 6105 (Data Science Engineering with Python) or INFO 6105 (Data Science Engineering 
+Methods and Tools), with a minimum grade of B.
+Course Description
+This course examines the full lifecycle of production AI in financial services, from big data and 
+predictive analytics through generative AI, retrieval, tools, agents, evaluation, security, 
+deployment, platform architecture, economics, adoption, and enterprise scaling. Students build 
+one evolving Financial Intelligence System across six releases while measuring quality, cost, 
+latency, and autonomy. Financial cases from the Wiley text are analyzed through both a value 
+lens and a risk lens. The course emphasizes not only whether AI works, but whether it can be 
+Page | 1
+
+funded, released, operated, scaled, and defended. Students use contemporary AI-assisted 
+engineering environments and conclude with separate Investment Committee and Production 
+Readiness defenses.
+The semester is organized in five acts: Intelligence (how data becomes predictions and 
+decisions), Build (how modern generative AI and agentic systems are engineered), Assure (how 
+we know they work and how they fail), Operate & Release (how systems reach production and 
+stay there), and Scale & Monetize (how an institution runs a portfolio of systems and captures 
+value). The central question is how to build financial AI systems that are valuable enough to 
+fund, measurable enough to validate, controlled enough to trust, robust enough to operate, and 
+repeatable enough to scale. A thread runs from the first week to the last: minimum necessary 
+agency is introduced as a risk principle and then tested as an economic principle, using 
+students’ own measurements of whether added autonomy created enough value to justify its 
+cost and assurance burden.
+Each week combines a seminar anchored in a financial case, a TA engineering lab that teaches 
+one transferable engineering primitive, and progress on the semester system. Predictive-model 
+and embedding mechanics are covered in graded asynchronous pre-work so that class time can 
+focus on judgment, economics, architecture, and failure modes.
+Course Learning Outcomes
+By the end of this course, students will be able to:
+ Differentiate predictive ML, generative AI, RAG, tool-using workflows, copilots, and 
+autonomous agents, and select the lowest-complexity architecture appropriate to a 
+financial use case.
+ Design data and context pipelines combining structured financial data, unstructured 
+documents, retrieved evidence, tools, and model outputs.
+ Implement financial analytics and generative AI systems using modern AI-assisted 
+development tools with an explicit verification workflow.
+ Construct RAG systems and diagnose retrieval, grounding, context, and generation 
+failures separately.
+ Engineer reliable tools and agent workflows using typed interfaces, state, memory, 
+routing, delegation, and approval boundaries.
+ Explain when MCP, agent skills, and A2A-style interoperability are useful and identify the 
+trust boundaries each creates.
+ Build evaluation harnesses using deterministic metrics, financial rules, model-based 
+graders, human rubrics, and trajectory-level metrics.
+ Validate AI systems through independent challenge, benchmark design, stress testing, 
+explainability where material, limitations analysis, and production acceptance criteria.
+ Red-team generative AI and agentic systems for prompt injection, tool misuse, data 
+leakage, privilege failures, and excessive agency.
+ Design runtime controls, observability, human-in-the-loop escalation, access restrictions, 
+monitoring, incident response, and rollback.
+Page | 2
+
+ Architect a reusable AI platform and distinguish application, platform, and foundation 
+concerns.
+ Release an AI system through a staged deployment path with versioned artifacts, 
+blocking evaluation gates, canary comparison, SLOs, runbooks, and demonstrated 
+rollback.
+ Model unit economics and total cost of ownership across build, serve, and assure cost 
+curves, and construct a defensible business case with sensitivity analysis.
+ Evaluate build-versus-buy-versus-partner decisions and prioritize an AI portfolio under 
+joint budget and assurance-capacity constraints.
+ Design for adoption through workflow redesign, trust calibration, interaction design, and 
+adoption measurement.
+ Map financial AI systems into enterprise operating models and governance structures, 
+articulate accountability for autonomous action, and defend a production architecture to 
+both an investment committee and a risk committee.
+Required Tools and Course Textbooks. 
+The course is framework-agnostic: durable architecture and engineering primitives take 
+precedence over any single vendor library. Students will need the following:
+ Python and contemporary AI-assisted engineering tools, for example Cursor or VS Code, 
+ChatGPT, Claude, Gemini, Git, notebooks, APIs, vector retrieval tools, MCP-compatible 
+tooling, and basic container and environment workflows.
+ A laptop on which you can install software (administrator access) and run containers. Lab 
+guides include setup notes for Windows and macOS.
+ Canvas for materials, submissions, and grades, and Microsoft Teams for course 
+communication and team coordination.
+Course Schedule/Topics Covered. The class meets weekly on Fridays. Each session pairs a 
+seminar anchored in a financial case with a TA engineering lab. The schedule follows the 
+Spring 2027 university academic calendar; topics and due dates may be adjusted during the 
+term, and any changes will be announced on Canvas. Unless otherwise noted, all deliverables 
+are due at 11:59 p.m. Eastern Time on the date listed.
+Week Date In Class Topic Assignment Due
+1 Jan 15 From Big Data to Intelligent and Agentic 
+Systems. Act I: Intelligence. Case 12: 
+Automation Scorecard. Lab: AI-assisted 
+engineering workflow.
+Async pre-work A + B 
+and problem framing 
+released
+2 Jan 22 Predictive and Unstructured Intelligence. 
+Act I: Intelligence. Cases 5 + 16: Credit 
+Default / FinBERT. Lab: async notebooks + 
+design studio.
+Pre-work A + B and 
+problem framing due; A1 
+released
+Page | 3
+
+Week Date In Class Topic Assignment Due
+3 Jan 29 LLM Engineering: Prompting to Context 
+Engineering. Act II: Build. Case 25: Earnings 
+Call Summarization. Lab: structured output.
+A1 (Data + Predict) due; 
+A2 released
+4 Feb 5 Retrieval-Augmented Generation and 
+Grounding. Act II: Build. Case 29: 10-K RAG. 
+Lab: retrieval + cost/latency.
+A2 build week
+5 Feb 12 Tools, Function Calling, and Reliable 
+Workflows. Act II: Build. Case 30: Proxy Data 
+Extraction. Lab: typed finance tool.
+A2 (Generate + Ground) 
+due; A3 released
+6 Feb 19 Agent Architecture: Planning, State, 
+Memory. Act II: Build. Case 31: Fundamental 
+Screener Agent. Lab: bounded agent loop.
+A3 build week
+7 Feb 26 Multi-Agent Systems, MCP, Skills, A2A. Act 
+II: Build. Case 33: Portfolio Workflow Agent. 
+Lab: MCP integration.
+A3 (Tool + Agentify) due; 
+A4 released
+8 Mar 5 Evaluation Engineering and Independent 
+Challenge. Act III: Assure. Case 35 + 
+validation lens. Lab: evaluation harness.
+A4 build week
+— Mar 8–14 Spring break: no class —
+9 Mar 19 Red Teaming and Agentic Security. Act III: 
+Assure. Case 42: Professional Conduct. Lab: 
+adversarial attack.
+A4 (Evaluate + Validate) 
+due; A5 released
+10 Mar 26 Observability, Runtime Control, and AI 
+Operations. Act IV: Operate & Release. Case 
+47: Monitoring & Drift. Lab: tracing + runtime 
+policy.
+A5 build week
+11 Apr 2 Platform Architecture and Deployment 
+Engineering. Act IV: Operate & Release. Case 
+47 extension + institutional platform anchor. 
+Lab: ship, canary, rollback.
+A5 (Attack + Harden) 
+due; A6 released
+12 Apr 9 AI Economics, Build-vs-Buy, and the 
+Business Case. Act V: Scale & Monetize. 
+Case 12 repriced + public deployment 
+economics. Lab: price your own system.
+Final project released
+13 Apr 16 Scaling AI: Operating Model, Adoption, 
+Governance. Act V: Scale & Monetize. Cases 
+39 + 42. Lab: approval gate + adoption 
+instrument.
+A6 (Control + Deploy) 
+due
+14 Apr 23 Dual Defense: Investment Committee + 
+Production Readiness. Synthesize. Student-
+selected finance domain. No TA lab.
+Final project due; Panel A 
+and Panel B defenses
+Key Spring 2027 dates: classes begin Wednesday, January 13; no classes on Martin Luther King Jr. Day 
+(January 18), Presidents Day (February 15), or Patriots Day (April 19); last day to add or drop full-
+Page | 4
+
+semester classes is January 26; spring break is March 8–14; the last day of full-semester classes and of 
+the withdrawal period is April 25; the final exam period is April 26 – May 2.
+Assignment Grading
+Students build one evolving Financial Intelligence System in teams of three across six 
+cumulative releases: R1 Data + Predict, R2 Generate + Ground, R3 Tool + Agentify, R4 Evaluate + 
+Validate, R5 Attack + Harden, and R6 Control + Deploy. Within each release, the standing five-
+line unit-economics table (cost per completed task, latency p50/p95, human minutes saved per 
+task, primary quality metric, and tasks per month at deployment) and the autonomy-rung 
+statement are fixed rubric items.
+ Six cumulative assignments/releases (R1–R6) – 60%
+ Final project, Panel A: Investment Committee defense – 15%
+ Final project, Panel B: Production Readiness defense – 15%
+ Class participation, architecture critiques, and case discussion – 10%
+Grading Scale
+Final letter grades are assigned using the SEIS standardized grading scale below.
+Percentage Range Letter Grade Grade Point Equivalent
+95.0–100.0% A 4.000
+90.0–94.9% A- 3.667
+87.0–89.9% B+ 3.333
+84.0–86.9% B 3.000
+80.0–83.9% B- 2.667
+77.0–79.9% C+ 2.333
+74.0–76.9% C 2.000
+70.0–73.9% C- 1.667
+69.9% and Below F 0.000
+Incomplete Grades
+An incomplete grade may be reported by the instructor when a student has failed to complete a 
+major component of a required course, such as homework, a quiz or final examination, a term 
+paper, or a laboratory project. Students may make up an incomplete grade by satisfying the 
+requirements of the instructor. Be aware that instructors’ policies on the granting of incomplete 
+Page | 5
+
+grades may vary and that the final decision on an incomplete grade is up to the instructor. 
+Instructors may deny requests for an incomplete grade.  If the missing assignment(s) have not 
+been submitted to the instructor within 30 days from the end of the term in which the course 
+was offered, or the agreed upon due date, the grade entered will reflect the student’s grade in 
+the course for the work completed and the missing assignments receiving no credit toward the 
+final grade.
+Generative AI Policy
+Course category: AI Permitted with Disclosure. Generative AI and AI-assisted coding tools are 
+expected components of this course. Students may use tools such as ChatGPT, Claude, Gemini, 
+Cursor, and comparable systems for ideation, research support, coding, debugging, analysis, 
+documentation, testing, and refinement, unless an individual assignment states otherwise. 
+Students remain fully responsible for every submitted artifact, including the accuracy of results, 
+the validity of sources, the security of code, and the appropriateness of architectural decisions. 
+Students must be able to explain, modify, test, and defend any code or analysis produced with 
+AI assistance.
+Required disclosure: the AI Engineering Log. Every major submission must include an AI 
+Engineering Log documenting:
+ The tool or model used and the task performed.
+ What code, analysis, design, or text the AI contributed.
+ How the contribution was independently verified or tested.
+ What the student changed and why.
+ At least one failure, limitation, or uncertainty discovered, where material.
+ A confidence assessment and a responsibility statement confirming the student can 
+explain, modify, test, and defend the submitted artifact.
+Not permitted:
+ Fabricating citations, quotations, sources, data, calculations, evaluation results, or other 
+evidence through AI, or submitting AI output without verifying it.
+ Entering confidential, proprietary, or personal information into AI tools that are not 
+approved for that use.
+ Using AI in any assessment or activity where the instructor or the assignment states that 
+outside assistance is not allowed.
+Individual assignment instructions may narrow permitted AI use and take precedence over this 
+general statement. Fabricated citations, unverified claims, AI use outside the rules in this 
+syllabus or an assignment, or inability to explain submitted work may be handled under 
+Northeastern’s Academic Integrity Policy. AI-detection scores are not used as the sole evidence 
+of a violation.
+Attendance/Late Work Policy 
+Attendance Policy
+Page | 6
+
+In each term, students enrolled in on-ground sections are expected to be on campus and 
+attending class beginning with the first day of classes. Students in online sections are expected 
+to log in and participate in class beginning with the first day of classes.
+Students who join a class after the first day of class during the university add period, or who are 
+approved for late registration by the instructor and the Graduate School of Engineering, are 
+responsible for all coursework missed prior to enrolling. In the interest of students’ success, the 
+college does not support the arrival of students to class after the university add deadline. 
+Enrolled students who do not attend class during the first week of a semester risk being 
+dropped from the course.
+In cases where an enrolled student cannot arrive to campus by the first day of class due to 
+circumstances beyond their control, it is the student’s responsibility to contact the instructor for 
+approval and notify the Graduate School of Engineering.
+Students registered in SEIS courses (INFO, CSYE, and DAMG) are allowed a maximum of 2 
+absences per course, with 3 or more absences resulting in an ‘F’ for that course. Course 
+instructors are not expected to make accommodations, and students are expected to inform 
+their instructors of any absences in advance of the class. Should a student anticipate being 
+unable to attend 3 or more classes, they should discuss their situation with their Academic 
+Advisor to explore other types of leave and accommodations in accordance with the University’s 
+academic and global entry expectations. Students may be asked to share communications about 
+class absences with their Academic Advisor. If a student is sick long-term or experiences a 
+medical issue that prevents class attendance, it is strongly encouraged that they speak with their 
+Academic Advisor (coe-gradadvising@northeastern.edu) to learn more about the Medical Leave 
+of Absence. International students should review the Office of Global Services webpage to 
+understand their visa compliance requirements.
+Teaching Assistants (TAs) or Instructional Assistants (IAs) will be present at each class to collect 
+student attendance.
+Late Work Policy
+Students must submit assignments by the deadline in the time zone noted in the syllabus. 
+Students must communicate with the faculty prior to the deadline if they anticipate work will be 
+submitted late. Work submitted late without prior communication with faculty will not be graded. 
+Absence Because of Religious Beliefs
+Any student who is unable, because of their religious beliefs, to attend classes or to participate 
+in any examination, study, or work requirement will be provided with an opportunity to make up 
+such examination, study, or work requirement that they may have missed because of such 
+absence on any particular day, provided that such makeup examination or work does not create 
+an unreasonable burden upon the university. Students should make appropriate arrangements 
+with the instructor in advance of the absence, preferably at least two weeks before the religious 
+Page | 7
+
+observance. The University Policy on Instructional Accommodations for Student Religious 
+Observance can be found at: https://policies.northeastern.edu/policy201/
+A student seeking an accommodation under this policy must provide a written request to the 
+student’s faculty member: (i) within 14 calendar days from the first day of classes of the 
+academic semester in which the student is requesting accommodations and (ii) identifying the 
+specific dates the student requests accommodations.
+If a student is requesting religious accommodations for multiple classes, the student must 
+submit a written request to each of their faculty members. 
+The faculty member will evaluate and respond to all requests to reasonably accommodate a 
+student and may require the student to provide additional information about the request. The 
+faculty member may consult with the Dean for Cultural and Spiritual Life or other appropriate 
+University officials in evaluating the student’s accommodation request. The faculty member may 
+deny an accommodation request if it results in the fundamental alteration of the nature or 
+operation of the academic program or course or creates an undue hardship. The faculty member 
+will provide the student with a written decision regarding the accommodation request.     
+Appeals Procedures: A student may appeal a decision made by the faculty member under this 
+policy by submitting the appeal in writing to the Office of the Dean of the respective school or 
+college of the class the student is seeking accommodations no later than five (5) calendars after 
+the faculty member’s decision on the requested accommodation.  The decision of the Dean or 
+designee will be final.
+Course Evaluations
+Student feedback on their learning experience is valuable and helps improve future courses. We 
+encourage all students to complete the course evaluation surveys when they become available. 
+Surveys are distributed at both the midterm mark and the end of the term via email and are 
+completely anonymous and confidential. Any questions about the surveys can be directed to 
+SEIS-programs@coe.northeastern.edu 
+SEIS Student Feedback
+Students who would like to provide the SEIS unit with anonymous feedback on this particular 
+course, Teaching Assistants, Instructional Assistants, professors, or to provide general feedback 
+regarding their program, may do so using this survey: 
+https://neu.co1.qualtrics.com/jfe/form/SV_cTIAbH7ZRaaw0Ki 
+Academic Integrity 
+A commitment to the principles of academic integrity is essential to the mission of Northeastern 
+University. The promotion of independent and original scholarship ensures that students derive 
+the most from their educational experience and their pursuit of knowledge. Academic dishonesty 
+Page | 8
+
+violates the most fundamental values of an intellectual community and undermines 
+the achievements of the entire University.
+As members of the academic community, students must become familiar with their rights and 
+responsibilities. In each course, they are responsible for knowing the requirements and 
+restrictions regarding research and writing, examinations of whatever kind, collaborative work, 
+the use of study aids, the appropriateness of assistance, and other issues. Students are 
+responsible for learning the conventions of documentation and acknowledgment of sources in 
+their fields. Northeastern University expects students to complete all examinations, 
+tests, papers, creative projects, and assignments of any kind according to the highest ethical 
+standards, as set forth either explicitly or implicitly in this Code or by the direction of instructors. 
+The following is a broad overview, but not an all-encompassing definition, of what constitutes a 
+violation of academic integrity:
+Cheating: The University defines cheating as using or attempting to use unauthorized materials, 
+information, or study aids in any academic exercise. When completing any academic 
+assignment, a student shall rely on their own mastery of the subject.
+Fabrication: The University defines fabrication as falsification, misrepresentation, or invention of 
+any information, data, or citation in an academic exercise.
+Plagiarism: The University defines plagiarism as using as one’s own the words, ideas, data, 
+code, or other original academic material of another without providing proper citation or 
+attribution. Plagiarism can apply to any assignment, either final or drafted copies, and it can 
+occur either accidentally or deliberately. Claiming that one has “forgotten” to document ideas or 
+material taken from another source does not exempt one from plagiarizing.
+Unauthorized Collaboration: The University defines unauthorized collaboration as instances 
+when students submit individual academic works that are substantially similar to one another. 
+While several students may have the same source material, any analysis, interpretation, or 
+reporting of data required by an assignment must be each individual’s independent work unless 
+the instructor has explicitly granted permission for group work.
+Participation in Academically Dishonest Activities: The University defines participation in 
+academically dishonest activities as any action taken by a student with the intention of gaining 
+an unfair advantage over other students.
+Facilitating Academic Dishonesty: The University defines facilitating academic dishonesty as 
+intentionally or knowingly helping or contributing to the violation of any provision of this policy.
+Page | 9
+
+Please visit https://osccr.sites.northeastern.edu/academic-integrity-policy/ to access the full 
+academic integrity policy.
+University Health and Counseling Services
+As a student enrolled in this course, you are fully responsible for assignments, work, and course 
+materials as outlined in this syllabus and in the classroom. Over the course of the semester if 
+you experience any health issues, please contact UHCS. 
+For more information, visit https://www.northeastern.edu/uhcs. 
+Student Accommodations/Disability Access Services (DAS)
+Northeastern University and Disability Access Services (DAS) are committed to providing 
+disability services that enable students who qualify under Section 504 of the REHABILITATION 
+ACT and THE AMERICANS WITH DISABILITIES ACT AMENDMENTS ACT (ADAAA) to participate 
+fully in the activities of the university. To receive accommodations through DAS, students must 
+provide documentation of a disability that demonstrates a current substantial limitation. 
+Accommodations are approved based on a review of the information that is submitted and 
+reviews are done on a case-by-case basis.
+If the course is conducted in an on-ground (in-person) format, students are expected to attend 
+class physically as scheduled. Professors are not required to provide virtual attendance links 
+unless a student has documented accommodation approved by the Disability Access Services 
+(DAS) office and their Academic Advisor. If a student requires accommodation for remote 
+participation, they must submit a formal request through the Disability Office and coordinate 
+with their Academic Advisor prior to the course start date.
+For more information, visit https://disabilityaccessservices.sites.northeastern.edu/ 
+Office of Global Services
+As an F-1, J-1, or Study Permit student, you must meet certain obligations in order to maintain 
+lawful nonimmigrant status. Maintaining status is necessary in order to retain eligibility for the 
+benefits of F-1 or J-1 status, such as employment authorization and program extension, and can 
+be crucial to a successful application for a change or adjustment of nonimmigrant status in the 
+future. Failure to maintain your nonimmigrant status can result in serious problems with 
+immigration and could lead to deportation from the U.S. or Canada.
+Students must maintain on-ground presence throughout the academic term. At Northeastern, 
+there are four different defined instructional methods: Traditional, Hybrid, Live Cast, and Online. 
+Traditional, Hybrid, and Live Cast courses meet the Visas’ on-ground presence requirements. 
+Online courses do not meet the Visas’ on-ground presence requirements.
+Page | 10
+
+Students enrolled in Summer courses should adhere to OGS guidelines on maintaining status 
+during the Summer term. 
+For more information please visit, 
+https://international.northeastern.edu/ogs/current-students/understanding-visa-requirements/
+guidelines-on-maintaining-status/ 
+Library Services 
+The Northeastern University Library is at the hub of campus intellectual life. Resources include 
+over 900,000 print volumes, 206,500 e-books, and 70,225 electronic journals.
+For more information and for education specific resources, visit https://library.northeastern.edu
+Network Campus Library Services: Northeastern University Library Global Campus Portals 
+24/7 Canvas Technical Help 
+For immediate technical support for Canvas, call 617-373-4357 or email help@northeastern.edu
+Canvas Student Resources:  https://canvas.northeastern.edu/student-resources/ 
+For assistance with my Northeastern e-mail, and basic technical support: 
+Visit ITS at https://its.northeastern.edu 
+Email: help@northeastern.edu 
+ITS Customer Service Desk: 617-373-4357
+Page | 11
+
+Outreach, Engagement, Belonging
+Northeastern University is committed to fostering a community of belonging, which is essential 
+to the advancement of Northeastern University’s mission of teaching and research. Our 
+university is stronger as a result of the varied backgrounds, experiences, and perspectives that 
+all members of our global community bring to the pursuit of knowledge. 
+Embracing this pluralism is not the work of one office, department, or academic unit. It is a 
+shared responsibility that spans disciplines and boundaries. By harnessing the power of our 
+differences, we will continue to light the path to bold new ideas and life-changing discoveries. 
+It is my intention that students from all backgrounds and perspectives will be well served by this 
+course, and that the diverse experiences that students bring to this class will be viewed as an 
+asset. I welcome individuals of all ages, backgrounds, beliefs, ethnicities, genders, gender 
+identities, gender expressions, national origins, religious affiliations, sexual orientations, 
+socioeconomic background, family education level, ability – and other visible and nonvisible 
+differences. All members of this class are expected to contribute to a respectful, welcoming and 
+belonging environment for every other member of the class. Your suggestions are encouraged 
+and appreciated.
+Please visit Belonging at Northeastern – Northeastern Provost for complete information.
+Policy on Sexual and Gender-Based Harassment and Title IX 
+Northeastern University prohibits sex discrimination, sexual harassment, sexual assault, dating 
+violence, domestic violence, stalking, sexual exploitation, gender-based harassment, and 
+retaliation. The Policy on Sexual and Gender-Based Harassment and Title IX 
+(https://policies.northeastern.edu/policy104/) describes how the university responds to reports 
+of this conduct and sets out the rights and responsibilities of everyone involved. It applies to 
+students, faculty, staff, volunteers, guests, alumni, and third parties participating in university 
+programs or activities, including admission and employment. The university can also address 
+conduct that occurs on co-op or in other external work settings when the effects reach a 
+student's education here. 
+All university employees other than designated Confidential Employees, including faculty and 
+teaching assistants, must report information about possible violations to the Office for University 
+Equity and Compliance. Confidential resources are available to students who want to speak with 
+someone who is not required to report. These include University Health and Counseling 
+Services, the Sexual Violence Resource Center, and Confidential Resource Advising, reachable 
+at 617-373-4459 through the Office of Prevention and Education. 
+ 
+Page | 12
+
+Students who are pregnant or have a related condition may request reasonable modifications, 
+including schedule changes, extensions on coursework, and rescheduled exams, through the 
+Title IX Coordinator or Disability Access Services. 
+Reports may be made to OUEC at https://ouec.northeastern.edu, ouec@northeastern.edu, or 
+617.373.4644. A full list of reporting options and confidential resources appears at 
+https://ouec.northeastern.edu/resources/. For emergencies, contact NUPD at 617-373-3333. 
+Page | 13
+

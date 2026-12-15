@@ -1,0 +1,473 @@
+Page | 1 
+ 
+   
+CSYE 7280 User Experience Design and Testing 
+Fall 26 
+ 
+ 
+Course Information  
+Course Title: User Experience Design and Testing 
+Course Number: CSYE 7280 
+Term and Year: Spring 27 
+Credit Hour: 4 
+CRN: 35356 
+Course Format: On-Ground/Traditional 
+Class Room: TBD 
+Class Day: Wednesday 
+ 
+Instructor Information  
+Full Name: Vishal Chawla 
+Email Address: vishal.chawla@northeastern.edu 
+Phone: 339-293-2010 
+Office Hours: On Demand by Zoom or Before/After class 
+ 
+Instructor Biography 
+Vishal Chawla is the Director of Enterprise Collaboration, AI and Web Services at MIT Lincoln Labs, with over 25 
+years of professional experience. He holds a Master’s degree in Information Technology from Northeastern 
+University, where he specialized in Web Design, Web Development, User Experience, Application Development, 
+Quality Assurance, Web Services, Database Management, Open Source Development, and GenAI. 
+ 
+Chawla is an esteemed adjunct faculty member at Northeastern University, teaching courses in Web Design and 
+User Experience Engineering, as well as User Experience Design and Testing. He is recognized as an industry 
+expert with a deep knowledge of technology and a strong track record in leadership roles. His work has 
+significantly contributed to the development of innovative technological solutions and products. 
+ 
+In addition to his professional achievements, Chawla is passionate about teaching and mentoring. His interactive 
+teaching style and dedication to student success have earned him high regard among his students. He is 
+committed to fostering his students’ potential and guiding them toward successful careers. A lifelong learner, 
+Chawla believes in the importance of continuous self-improvement and adaptation in the ever-evolving field of 
+technology.
+
+Page | 2 
+ 
+Course Prerequisites  
+No Prerequisites Required 
+Course Description  
+Introduces user experience concepts and advanced interaction concepts while working on UX and Design 
+projects. Offers students an opportunity to build the necessary skill sets to make better decisions when 
+designing contemporary websites/apps that cater to customer needs. Students practice interview techniques to 
+understand user requirements while keeping user experience central to the effort. Students use wireframes and 
+user scenarios to drive the creative design process. Students practice with tools like wireframes, Mid-fidelity, 
+and advanced prototype tools for user research understanding, which will cause the creative design process. 
+Uses quality assurance and usability testing to drive validation and user-acceptance testing and approvals. 
+ 
+Course Learning Outcomes  
+1. Understand the advanced User Experience concepts and user interactions for the websites, including the 
+importance of making usable websites or products 
+2. Understand the importance of gathering business and user requirements early on during the design 
+phase of the project to map the strategy to the usability roadmap 
+3. Learn widely used wireframing tools like Moqups and Balsamiq and their interaction techniques 
+4. Learn prototyping tools like Figma & *Framer for advanced prototyping 
+5. Learn how to test the products or websites with usability and inclusivity in mind 
+6. Learn the visualization techniques and concepts 
+7. Develop and display critical thinking and analytical skills through project presentations 
+8. Learn using complex case studies and group discussions in a friendly setting 
+9. Learn Quality Assurance techniques and understand automation tools like Selenium 
+10. Apply the knowledge readily to the next assignment or job 
+11. Apply advanced User Experience concepts and scoping for the websites/apps, including the importance 
+of identifying the right use cases to follow while designing a product. 
+12. Design intuitive and functional solutions for products by understanding and applying User Experience 
+principles, wireframing, and various prototyping methods. 
+13. Develop user research and advanced techniques to gather insights that significantly improve 
+website/app design. 
+14. Apply UX laws and design logos principles and their types. 
+ 
+15. This class assumes no prior experience in the User Experience design and User Experience testing 
+concepts.  
+ 
+Required Tools and Course Textbooks. No required Textbooks and all materials will be provided.  
+ 
+Recommended Text: (Some reading materials will be provided via pdf files) 
+1. The Design of Everyday Things by Don Norman (ISBN-10: 0465050654). 
+2. Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability by Steve Krug (ISBN-13: 
+978-0321965516) 
+3. Rocket Surgery Made Easy: By Steve Krug (ISBN-13:978-0-321-65729-9) 
+4. The Elements of User Experience By Jesse James Garett (ISBN-13: 075-2064712022) 
+5. Articles from Nielson Norman Group (http://www.nngroup.com/articles/)
+
+Page | 3 
+ 
+6. Web Development and Design Foundations with HTML5by Terry Felke-Morris 
+7. (ISBN-13: 9780133571783) 
+8. User-Centered Web Site Development: A Human-Computer Interaction by Daniel D. McCracken (ISBN-
+13: 9780130411617) 
+9. Selenium testing tool and documentation (www.seleniumhq.org) 
+ 
+ 
+Tentative Course Schedule/Topics Covered: 
+  
+Class 1  Explain Course Outline.  
+ 
+You'll learn the why and how of UX, including 
+core principles like Miller's Law and be able to 
+apply them to create innovative designs.  
+ 
+Additionally, you'll gain skills in developing 
+comprehensive use cases, which include both 
+broad overviews and in-depth analyses, to fully 
+grasp user interactions.  
+ 
+Get ready to go beyond theory and put UX into 
+action! 
+Class 2  In this module, you will explore the essential 
+principles that highlight the importance of User 
+Experience (UX).  
+ 
+Moreover, you'll dive into the art of visual 
+design, examining various logo types, from the 
+simple Letter Marks to the detailed complexity of 
+Combination Marks, enhancing your 
+understanding of brand identity. 
+Class 3  We will learn how to do User Onboarding and its 
+critical role in usability and organization success. 
+ 
+Additionally, we will focus on creating user 
+personas and Introduce user experience through 
+the lens of five planes starting with Strategy 
+Plane (Business Objectives and User Needs), 
+Human Psychology, and its role in Human-
+Computer Interaction. 
+ 
+ 
+Create project teams and identify project topics. 
+Note: Project topic will remain the same through-
+
+Page | 4 
+ 
+out the semester. 
+  
+Class 4  This module teaches you how to transform ideas 
+into low-fidelity blueprints. Through interactive 
+activities and guided lab sessions, you will 
+become proficient in creating clear, functional 
+wireframes with industry-standard tools like 
+Balsamiq.  
+ 
+Moreover, you will explore the dynamic stages of 
+IBM Design Thinking, gaining proficiency in 
+applying this renowned framework to real-world 
+problem-solving scenarios. 
+Class 5  In this module, you will begin a exploration to 
+master the user research. You will learn to 
+distinguish between qualitative and quantitative 
+research techniques and get hold of UX Research 
+methods like Competitive Analysis, Empathy 
+Map, StoryBoarding(Storyboardthat), Affinity 
+maps, Card Sorting, Usability Testing, and A/B 
+design techniques, Journey Maps, User Flows, 
+etc. 
+ 
+You will move beyond and learn to assemble UX 
+portfolios, which is a vital component for 
+advancing in UI/UX careers. 
+ 
+Class 6  In this module, you will not only learn the ins and 
+outs of Moqups, a powerful wireframing tool, 
+but you will also gain hands-on experience in 
+crafting mid-fidelity prototypes. 
+Class 7  User Research Presentation for students to 
+showcase any 3 user research methods for 
+chosen project topic as a group. 
+  BREAK – NO CLASSES 
+Class 8  Midterm Project presentations                                                                                                     
+Class 9  In this module, you will navigate on the art of 
+defining the project scope to ensure a clear 
+vision and purpose, we will also learn about 
+whiteboarding technique.  
+ 
+*Additionally, this module includes a guest
+
+Page | 5 
+ 
+lecture, offering key insights from seasoned 
+industry experts. 
+ 
+Class 10  In this module, you'll explore the complexities of 
+Interaction Design and Information Architecture, 
+learning how to create seamless and intuitive 
+user experiences. While navigating through the 
+Structure Plane, you'll understand how to 
+organize information, design user interfaces, and 
+foster meaningful interactions.  
+ 
+Further, through hands-on  FIGMA lab, you will 
+enhance your proficiency in high-fidelity 
+prototyping, transforming your design concepts 
+into detailed and sophisticated realities.  
+Class 11  In this module, you will focus on the practical 
+techniques of applying the skeleton plane to 
+information design, navigation design.  
+ 
+You’ll also learn about key UX Principles and on 
+the later part we will explore the features and 
+functionalities of FigJam and utilize Figma to 
+create detailed website layouts and user 
+interfaces.  
+ 
+Extra attention to design-to-code, where you’ll 
+learn how to convert designs into React code 
+using the Figma plugins, effectively narrowing 
+the divide between design and development. 
+ 
+  
+*Additionally, the module covers the concept of 
+no-code websites with Framer, providing insight 
+into the changing world of web development 
+without the need for traditional coding.  
+ 
+Class 12  In this module, you will explore the Surface 
+Plane, the final stage in the UX design process, 
+and you’ll also explore the guidelines of Google 
+Material Design.  
+ 
+The module further examines Quality Assurance 
+(QA), where you'll learn testing techniques to 
+identify and resolve issues in software products.  
+ 
+You'll explore both black box and white box 
+testing methods to ensure the highest quality in
+
+Page | 6 
+ 
+UX designs and use of Selenium IDE. 
+Class 13  Final Exam 
+Class 14  Final Project Presentations 
+ 
+ 
+Assignment Grading(Relative): Grade Weightage 
+Assignments 40% 
+Midterm Project Presentations 15% 
+Final Exam/Whiteboarding 30% 
+Final Project Presentations 15% 
+ 
+Final Team Project: 
+A team of 4-5 students will complete the final projects. The project details will be provided during the 
+second/third week of the course. Students are encouraged to choose their topic from healthcare, business, and 
+technology-related fields. Details on project deliverable requirements will be specified at a later time. 
+ 
+Grading Scale (Relative) 
+ 
+ 
+95-100% A  
+87-89.9% B+  77-79.9% C+   
+ 
+ 
+ 
+69.9% or below F 
+84-86.9% B  74-76.9% C 
+90-94.9% A-  80-83.9% B- 70-73.9% C- 
+ 
+Incomplete Grades  
+ An incomplete grade may be reported by the instructor when a student has failed to complete a major 
+component of a required course, such as homework, a quiz or final examination, a term paper, or a laboratory 
+project. Students may make up an incomplete grade by satisfying the requirements of the instructor. Be aware 
+that instructors’ policies on the granting of incomplete grades may vary and that the final decision on an 
+incomplete grade is up to the instructor. Instructors may deny requests for an incomplete grade.  If the missing 
+assignment(s) have not been submitted to the instructor within 30 days from the end of the term in which the 
+course was offered, or the agreed upon due date, the grade entered will reflect the student’s grade in the 
+course for the work completed and the missing assignments receiving no credit toward the final grade.  
+  
+Attendance/Late Work Policy   
+Attendance Policy
+
+Page | 7 
+ 
+In each term, students enrolled in on-ground sections are expected to be on campus and attending class 
+beginning with the first day of classes. Students in online sections are expected to log in and participate in class 
+beginning with the first day of classes.  
+Students who join a class after the first day of class during the university add period, or who are approved for 
+late registration by the instructor and the Graduate School of Engineering, are responsible for all coursework 
+missed prior to enrolling. In the interest of students’ success, the college does not support the arrival of students 
+to class after the university add deadline. Enrolled students who do not attend class during the first week of a 
+semester risk being dropped from the course.  
+In cases where an enrolled student cannot arrive to campus by the first day of class due to circumstances 
+beyond their control, it is the student’s responsibility to contact the instructor for approval and notify the 
+Graduate School of Engineering.  
+Students registered in SEIS courses (INFO, CSYE, and DAMG) are allowed a maximum of 2 absences per 
+course, with 3 or more absences resulting in an ‘F’ for that course. Course instructors are not expected to 
+make accommodations, and students are expected to inform their instructors of any absences in advance of the 
+class. Should a student anticipate being unable to attend 3 or more classes, they should discuss their situation 
+with their Academic Advisor to explore other types of leave and accommodations in accordance with the 
+University’s academic and global entry expectations. Students may be asked to share communications about 
+class absences with their Academic Advisor. If a student is sick long-term or experiences a medical issue that 
+prevents class attendance, it is strongly encouraged that they speak with their Academic Advisor (coe-
+gradadvising@northeastern.edu) to learn more about the Medical Leave of Absence. International students 
+should review the Office of Global Services webpage to understand their visa compliance requirements.  
+Teaching Assistants (TAs) or Instructional Assistants (IAs) will be present at each class to collect student 
+attendance.  
+Late Work Policy  
+Students must submit assignments by the deadline in the time zone noted in the syllabus. Students must 
+communicate with the faculty prior to the deadline if they anticipate work will be submitted late. Work 
+submitted late without prior communication with faculty will not be graded.   
+Absence Because of Religious Beliefs  
+Any student who is unable, because of their religious beliefs, to attend classes or to participate in any 
+examination, study, or work requirement will be provided with an opportunity to make up such examination, 
+study, or work requirement that they may have missed because of such absence on any particular day, provided 
+that such makeup examination or work does not create an unreasonable burden upon the university. Students 
+should make appropriate arrangements with the instructor in advance of the absence, preferably at least two 
+weeks before the religious observance. The University Policy on Instructional Accommodations for Student 
+Religious Observance can be found at: https://policies.northeastern.edu/policy201/  
+A student seeking an accommodation under this policy must provide a written request to the student’s faculty 
+member: (i) within 14 calendar days from the first day of classes of the academic semester in which the student 
+is requesting accommodations and (ii) identifying the specific dates the student requests accommodations.  
+If a student is requesting religious accommodations for multiple classes, the student must submit a written 
+request to each of their faculty members.
+
+Page | 8 
+ 
+The faculty member will evaluate and respond to all requests to reasonably accommodate a student and may 
+require the student to provide additional information about the request. The faculty member may consult with 
+the Dean for Cultural and Spiritual Life or other appropriate University officials in evaluating the student’s 
+accommodation request. The faculty member may deny an accommodation request if it results in the 
+fundamental alteration of the nature or operation of the academic program or course or creates an undue 
+hardship. The faculty member will provide the student with a written decision regarding the accommodation 
+request.       
+Appeals Procedures: A student may appeal a decision made by the faculty member under this policy by 
+submitting the appeal in writing to the Office of the Dean of the respective school or college of the class the 
+student is seeking accommodations no later than five (5) calendars after the faculty member’s decision on the 
+requested accommodation.  The decision of the Dean or designee will be final.  
+  
+Course Evaluations  
+Student feedback on their learning experience is valuable and helps improve future courses. We encourage all 
+students to complete the course evaluation surveys when they become available.   
+  
+Surveys are distributed at both the midterm mark and the end of the term via email and are completely 
+anonymous and confidential. Any questions about the surveys can be directed to SEIS-
+programs@coe.northeastern.edu   
+  
+SEIS Student Feedback  
+Students who would like to provide the SEIS unit with anonymous feedback on this particular course, Teaching 
+Assistants, Instructional Assistants, professors, or to provide general feedback regarding their program, may do 
+so using this survey: https://neu.co1.qualtrics.com/jfe/form/SV_cTIAbH7ZRaaw0Ki   
+  
+Academic Integrity   
+A commitment to the principles of academic integrity is essential to the mission of Northeastern University. The 
+promotion of independent and original scholarship ensures that students derive the most from their 
+educational experience and their pursuit of knowledge. Academic dishonesty violates the most fundamental 
+values of an intellectual community and undermines the achievements of the entire University.  
+  
+As members of the academic community, students must become familiar with their rights and responsibilities. In 
+each course, they are responsible for knowing the requirements and restrictions regarding research and writing, 
+examinations of whatever kind, collaborative work, the use of study aids, the appropriateness of assistance, and 
+other issues. Students are responsible for learning the conventions of documentation and acknowledgment of 
+sources in their fields. Northeastern University expects students to complete all examinations, tests, papers, 
+creative projects, and assignments of any kind according to the highest ethical standards, as set forth either 
+explicitly or implicitly in this Code or by the direction of instructors.
+
+Page | 9 
+ 
+The following is a broad overview, but not an all-encompassing definition, of what constitutes a violation of 
+academic integrity:  
+  
+Cheating: The University defines cheating as using or attempting to use unauthorized materials, information, or 
+study aids in any academic exercise. When completing any academic assignment, a student shall rely on their 
+own mastery of the subject.  
+  
+Fabrication: The University defines fabrication as falsification, misrepresentation, or invention of any 
+information, data, or citation in an academic exercise.  
+  
+Plagiarism: The University defines plagiarism as using as one’s own the words, ideas, data, code, or other 
+original academic material of another without providing proper citation or attribution. Plagiarism can apply to 
+any assignment, either final or drafted copies, and it can occur either accidentally or deliberately. Claiming that 
+one has “forgotten” to document ideas or material taken from another source does not exempt one from 
+plagiarizing.  
+  
+Unauthorized Collaboration: The University defines unauthorized collaboration as instances when students 
+submit individual academic works that are substantially similar to one another. While several students may have 
+the same source material, any analysis, interpretation, or reporting of data required by an assignment must 
+be each individual’s independent work unless the instructor has explicitly granted permission for group work.  
+  
+Participation in Academically Dishonest Activities: The University defines participation in academically dishonest 
+activities as any action taken by a student with the intention of gaining an unfair advantage over other students.  
+  
+Facilitating Academic Dishonesty: The University defines facilitating academic dishonesty as intentionally or 
+knowingly helping or contributing to the violation of any provision of this policy.  
+  
+Please visit https://osccr.sites.northeastern.edu/academic-integrity-policy/ to access the full academic integrity 
+policy.  
+  
+University Health and Counseling Services  
+As a student enrolled in this course, you are fully responsible for assignments, work, and course materials as 
+outlined in this syllabus and in the classroom. Over the course of the semester if you experience any health 
+issues, please contact UHCS.   
+  
+For more information, visit https://www.northeastern.edu/uhcs.
+
+Page | 10 
+ 
+Student Accommodations/Disability Access Services (DAS)  
+Northeastern University and Disability Access Services (DAS) are committed to providing disability services that 
+enable students who qualify under Section 504 of the REHABILITATION ACT and THE AMERICANS WITH 
+DISABILITIES ACT AMENDMENTS ACT (ADAAA) to participate fully in the activities of the university. To 
+receive accommodations through DAS, students must provide documentation of a disability that demonstrates a 
+current substantial limitation. Accommodations are approved based on a review of the information that is 
+submitted and reviews are done on a case-by-case basis.  
+If the course is conducted in an on-ground (in-person) format, students are expected to attend class physically 
+as scheduled. Professors are not required to provide virtual attendance links unless a student has documented 
+accommodation approved by the Disability Access Services (DAS) office and their Academic Advisor. If a 
+student requires accommodation for remote participation, they must submit a formal request through 
+the Disability Office and coordinate with their Academic Advisor prior to the course start date.  
+For more information, visit https://disabilityaccessservices.sites.northeastern.edu/   
+  
+Office of Global Services  
+As an F-1, J-1, or Study Permit student, you must meet certain obligations in order to maintain lawful 
+nonimmigrant status. Maintaining status is necessary in order to retain eligibility for the benefits of F-1 or J-1 
+status, such as employment authorization and program extension, and can be crucial to a successful application 
+for a change or adjustment of nonimmigrant status in the future. Failure to maintain your nonimmigrant status 
+can result in serious problems with immigration and could lead to deportation from the U.S. or Canada.  
+  
+Students must maintain on-ground presence throughout the academic term. At Northeastern, there are four 
+different defined instructional methods: Traditional, Hybrid, Live Cast, and Online. Traditional, Hybrid, and Live 
+Cast courses meet the Visas’ on-ground presence requirements. Online courses do not meet the Visas’ on-
+ground presence requirements.  
+  
+Students enrolled in Summer courses should adhere to OGS guidelines on maintaining status during the Summer 
+term.   
+  
+For more information please visit, https://international.northeastern.edu/ogs/current-students/understanding-
+visa-requirements/guidelines-on-maintaining-status/   
+  
+Library Services   
+The Northeastern University Library is at the hub of campus intellectual life. Resources include over 900,000 
+print volumes, 206,500 e-books, and 70,225 electronic journals.  
+  
+For more information and for education specific resources, visit https://library.northeastern.edu  
+Network Campus Library Services: Northeastern University Library Global Campus Portals
+
+Page | 11 
+ 
+  
+24/7 Canvas Technical Help   
+For immediate technical support for Canvas, call 617-373-4357 or email help@northeastern.edu  
+Canvas Student Resources:  https://canvas.northeastern.edu/student-resources/   
+For assistance with my Northeastern e-mail, and basic technical support:   
+Visit ITS at https://its.northeastern.edu   
+Email: help@northeastern.edu   
+ITS Customer Service Desk: 617-373-4357  
+Outreach, Engagement, Belonging  
+Northeastern University is committed to fostering a community of belonging, which is essential to the 
+advancement of Northeastern University’s mission of teaching and research. Our university is stronger as a 
+result of the varied backgrounds, experiences, and perspectives that all members of our global community bring 
+to the pursuit of knowledge. Embracing this pluralism is not the work of one office, department, or academic 
+unit. It is a shared responsibility that spans disciplines and boundaries. By harnessing the power of our 
+differences, we will continue to light the path to bold new ideas and life-changing discoveries.   
+It is my intention that students from all backgrounds and perspectives will be well served by this course, and 
+that the diverse experiences that students bring to this class will be viewed as an asset. I welcome individuals of 
+all ages, backgrounds, beliefs, ethnicities, genders, gender identities, gender expressions, national origins, 
+religious affiliations, sexual orientations, socioeconomic background, family education level, ability – and other 
+visible and nonvisible differences. All members of this class are expected to contribute to a respectful, 
+welcoming and belonging environment for every other member of the class. Your suggestions are encouraged 
+and appreciated.  
+Please visit Belonging at Northeastern – Northeastern Provost for complete information.  
+Title IX   
+Title IX of the Education Amendments of 1972 protects individuals from sex or gender-based discrimination, 
+including discrimination based on gender-identity, in educational programs and activities that receive federal 
+financial assistance. Northeastern’s Title IX Policy prohibits Prohibited Offenses, which are defined as sexual 
+harassment, sexual assault, relationship or domestic violence, and stalking. The Title IX Policy applies to the 
+entire community, including male, female, transgender students, faculty and staff. In case of an emergency, 
+please call 911.  
+The Office for University Equity and Compliance (OUEC) leads Northeastern University’s efforts in maintaining 
+compliance with all federal, state, and provincial civil rights laws and prohibits discrimination within any of its 
+programs, activities, and services. Please visit https://ouec.northeastern.edu/ for more information and for the 
+link to file a report.
+

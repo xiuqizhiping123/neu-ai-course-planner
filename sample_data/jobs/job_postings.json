@@ -4,10 +4,9 @@
     "title": "Co-op – Data Engineer (Biocompatibility)",
     "company": "Philips",
     "location": "Murrysville, PA",
-    "area": "Data Engineering",
     "employment_type": "co-op",
-    "source_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Murrysville-Pennsylvania-United-States/Co-op---Data-Engineer--Biocompatibility----Murrysville--PA---January-to-June-2027_591730",
-    "captured_on": "2026-12-15",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Murrysville-Pennsylvania-United-States/Co-op---Data-Engineer--Biocompatibility----Murrysville--PA---January-to-June-2027_591730",
+    "posted_at": "2026-12-15",
     "summary": "Design a relational database for lab data and build extraction, transformation, and validation methods for irregular inputs. The January–June 2027 role accepts bachelor’s and master’s students and asks for Python, basic SQL, and relational database design. Lab experience is preferred. The posting says visa sponsorship is unavailable."
   },
   {
@@ -15,10 +14,9 @@
     "title": "Full Stack Data Engineer (Masters Coop)",
     "company": "Honeywell",
     "location": "Atlanta, GA",
-    "area": "Data Engineering",
     "employment_type": "co-op",
-    "source_url": "https://careers.honeywell.com/en/sites/Honeywell/job/159301",
-    "captured_on": "2026-12-15",
+    "url": "https://careers.honeywell.com/en/sites/Honeywell/job/159301",
+    "posted_at": "2026-12-15",
     "summary": "Design and test data applications, troubleshoot defects, review code, and document requirements. The role asks for master’s enrollment, a GPA of at least 3.0, and experience with Python, Java, or C++. The posting lists an export-control eligibility restriction."
   },
   {
@@ -26,10 +24,9 @@
     "title": "Data Engineer Internship - 2027 (US)",
     "company": "Amazon",
     "location": "Seattle, WA",
-    "area": "Data Engineering",
     "employment_type": "internship",
-    "source_url": "https://www.amazon.jobs/pl/jobs/10553907/data-engineer-internship-2027-us",
-    "captured_on": "2026-12-15",
+    "url": "https://www.amazon.jobs/pl/jobs/10553907/data-engineer-internship-2027-us",
+    "posted_at": "2026-12-15",
     "summary": "Work on automated data pipelines, distributed log processing, schemas, warehouses, and pipeline operations. The posting asks for SQL, a scripting language such as Python or Scala, and experience with data transformation and databases, warehouses, or lakes. Master’s students can meet the degree requirement. The posting considers applicants across U.S. hiring locations."
   },
   {
@@ -37,10 +34,9 @@
     "title": "Data Engineer Intern - Cloud Data Platform, ML & AI",
     "company": "Farm Credit Bank of Texas",
     "location": "Austin, TX",
-    "area": "Data Engineering",
     "employment_type": "internship",
-    "source_url": "https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009",
-    "captured_on": "2026-12-15",
+    "url": "https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009",
+    "posted_at": "2026-12-15",
     "summary": "Build cloud ingestion and transformation utilities on Databricks or Azure. Help automate validation, reconciliation, monitoring, and CI/CD. The posting targets current or recent master’s students and asks for Python, SQL, data modeling, and batch and stream processing fundamentals."
   },
   {
@@ -48,10 +44,9 @@
     "title": "Data Analytics Engineer Intern",
     "company": "CarGurus",
     "location": "Boston, MA",
-    "area": "Data Engineering",
     "employment_type": "internship",
-    "source_url": "https://job-boards.greenhouse.io/ecjobb/jobs/8231510",
-    "captured_on": "2026-12-15",
+    "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8231510",
+    "posted_at": "2026-12-15",
     "summary": "Build and test analytics data models with dbt and Snowflake, write modular SQL and Python, and review code. The posting asks for a SQL foundation and specifies current bachelor’s enrollment."
   },
   {
@@ -59,10 +54,9 @@
     "title": "Data Engineering & Product, Technology Intern",
     "company": "State Street",
     "location": "Boston, MA",
-    "area": "Data Engineering",
     "employment_type": "internship",
-    "source_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801274",
-    "captured_on": "2026-12-15",
+    "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801274",
+    "posted_at": "2026-12-15",
     "summary": "Source, ingest, validate, and document data to support an enterprise AI product. The role emphasizes lineage, data quality, and controls in Databricks and cloud environments. This archived January–June 2027 posting accepts bachelor’s, master’s, and PhD students and lists December 4, 2026 as its application deadline."
   },
   {
@@ -70,10 +64,9 @@
     "title": "Data Infra Engineer, New Grad",
     "company": "NewsBreak",
     "location": "Mountain View, CA",
-    "area": "Data Engineering",
     "employment_type": "new-grad",
-    "source_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4728809006",
-    "captured_on": "2026-12-15",
+    "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4728809006",
+    "posted_at": "2026-12-15",
     "summary": "Build Kafka streaming pipelines and Spark batch jobs, run backfills, and model warehouse tables. Add freshness monitoring and data quality checks. Required foundations include programming and SQL. Big-data tools, AWS, and Airflow are preferences."
   },
   {
@@ -81,10 +74,9 @@
     "title": "Data Engineer, 2027 Graduate U.S.",
     "company": "Atlassian",
     "location": "Seattle, WA",
-    "area": "Data Engineering",
     "employment_type": "new-grad",
-    "source_url": "https://www.atlassian.com/company/careers/details/25998",
-    "captured_on": "2026-12-15",
+    "url": "https://www.atlassian.com/company/careers/details/25998",
+    "posted_at": "2026-12-15",
     "summary": "Support product measurement through event logging, ingestion, data modeling, and transformations. The posting describes a hybrid Seattle role and explicitly excludes F-1 and J-1 students and work sponsorship."
   },
   {
@@ -92,10 +84,9 @@
     "title": "Software Engineering Internship - Subscriptions Team",
     "company": "Smartsheet",
     "location": "Bellevue, WA",
-    "area": "Software Engineering",
     "employment_type": "internship",
-    "source_url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811",
-    "captured_on": "2026-12-15",
+    "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811",
+    "posted_at": "2026-12-15",
     "summary": "Develop Java backend services for payments and licensing, work with AWS infrastructure, and help test and troubleshoot releases. The posting asks for strong Java and Python and experience with infrastructure as code, with Terraform as an example."
   },
   {
@@ -103,10 +94,9 @@
     "title": "New Grad Software Engineer",
     "company": "Authentic",
     "location": "New York, NY",
-    "area": "Software Engineering",
     "employment_type": "new-grad",
-    "source_url": "https://job-boards.greenhouse.io/authenticinsurance/jobs/4114318009",
-    "captured_on": "2026-12-15",
+    "url": "https://job-boards.greenhouse.io/authenticinsurance/jobs/4114318009",
+    "posted_at": "2026-12-15",
     "summary": "Build full-stack insurance platform features using React and a Python/FastAPI backend. The role asks for web application experience and foundations in data structures, algorithms, and software design. React, FastAPI, PostgreSQL, and AWS or GCP are preferences."
   },
   {
@@ -114,10 +104,9 @@
     "title": "Software Engineer-Helios-New Grad 2027",
     "company": "SingleStore",
     "location": "United States",
-    "area": "Software Engineering",
     "employment_type": "new-grad",
-    "source_url": "https://job-boards.greenhouse.io/singlestore/jobs/8205389",
-    "captured_on": "2026-12-15",
+    "url": "https://job-boards.greenhouse.io/singlestore/jobs/8205389",
+    "posted_at": "2026-12-15",
     "summary": "Develop and test a cloud control plane for managed databases. The posting emphasizes operating systems, concurrency, server architecture, algorithms, and data structures, along with JavaScript, TypeScript, or Go programming."
   },
   {
@@ -125,10 +114,9 @@
     "title": "Applied AI Engineer, Advertising Agents (New Grad)",
     "company": "NewsBreak",
     "location": "Mountain View, CA",
-    "area": "Software Engineering",
     "employment_type": "new-grad",
-    "source_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4700278006",
-    "captured_on": "2026-12-15",
+    "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4700278006",
+    "posted_at": "2026-12-15",
     "summary": "Build and monitor LLM-based advertising applications. The role asks for testable code, API integration, and hands-on exposure to retrieval-augmented generation (RAG), tool use, and structured model outputs. Docker or Kubernetes exposure is a plus."
   },
   {
@@ -136,10 +124,9 @@
     "title": "AI Engineer Intern - Summer 2027",
     "company": "DV Trading",
     "location": "Chicago, IL",
-    "area": "Software Engineering",
     "employment_type": "internship",
-    "source_url": "https://job-boards.greenhouse.io/dvtrading/jobs/4732429005",
-    "captured_on": "2026-12-15",
+    "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4732429005",
+    "posted_at": "2026-12-15",
     "summary": "Prototype an AI application that grounds operational suggestions in approved internal documents and monitoring data. The posting calls for Python, API and JSON integration, Git, and hands-on RAG development and evaluation. Linux, networking, Kubernetes, and observability are preferred."
   },
   {
@@ -147,10 +134,9 @@
     "title": "Machine Learning Engineer Intern, Summer 2027",
     "company": "GoFundMe",
     "location": "San Francisco, CA",
-    "area": "Software Engineering",
     "employment_type": "internship",
-    "source_url": "https://job-boards.greenhouse.io/gofundme/jobs/8438752",
-    "captured_on": "2026-12-15",
+    "url": "https://job-boards.greenhouse.io/gofundme/jobs/8438752",
+    "posted_at": "2026-12-15",
     "summary": "Take a model or AI service from prototype to deployment with an API, evaluation, and monitoring. Work can include recommendations, feature pipelines, or LLM retrieval. The posting targets final-year master’s or PhD students and asks for software engineering, SQL, and hands-on model training and evaluation."
   },
   {
@@ -158,10 +144,9 @@
     "title": "Data Science Intern, Masters or PHD Summer 2027",
     "company": "GoFundMe",
     "location": "San Francisco, CA",
-    "area": "Data Science",
     "employment_type": "internship",
-    "source_url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488",
-    "captured_on": "2026-12-15",
+    "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488",
+    "posted_at": "2026-12-15",
     "summary": "Analyze product and fundraising questions with SQL, Python, statistics, and machine learning. Design experiments and evaluate predictive models or AI-assisted workflows. The role is for master’s or PhD students entering their final year. Causal inference and forecasting are examples of preferred experience."
   },
   {
@@ -169,10 +154,9 @@
     "title": "Data Scientist, 2027 Graduate U.S.",
     "company": "Atlassian",
     "location": "Seattle, WA",
-    "area": "Data Science",
     "employment_type": "new-grad",
-    "source_url": "https://www.atlassian.com/company/careers/details/26000",
-    "captured_on": "2026-12-15",
+    "url": "https://www.atlassian.com/company/careers/details/26000",
+    "posted_at": "2026-12-15",
     "summary": "Analyze product rollouts and telemetry using experiments and statistical models. The posting asks for SQL, Python or R, and visualization skills. It targets master’s students graduating by August 2027 and explicitly excludes F-1 and J-1 students and work sponsorship."
   },
   {
@@ -180,10 +164,9 @@
     "title": "Machine Learning Intern (Masters) - Summer 2027",
     "company": "DoorDash",
     "location": "San Francisco, CA; Sunnyvale, CA; New York, NY; Seattle, WA",
-    "area": "Data Science",
     "employment_type": "internship",
-    "source_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8204111",
-    "captured_on": "2026-12-15",
+    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8204111",
+    "posted_at": "2026-12-15",
     "summary": "Research and build machine learning models for problems such as ranking, recommendations, computer vision, and forecasting. The posting asks for a current master’s student with research experience and strong skills in a programming language or ML framework, such as Python, PyTorch, or TensorFlow."
   }
 ]

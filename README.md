@@ -22,10 +22,12 @@ Run these commands from the root of a fresh checkout with `uv` installed. The pr
 
    ```dotenv
    OPENAI_API_KEY=your_deepseek_api_key
+   # Optional: enable live U.S. job search via Headcount Labs (falls back to local data/jobs/job_postings.json if omitted)
+   HEADCOUNTLABS_API_KEY=your_headcountlabs_api_key
    ```
 
    For another OpenAI-compatible provider, set `OPENAI_BASE_URL` and `PLANNER_MODEL` to match that provider.
-   The model call requires internet access. Course data and validation run locally.
+   The model call (and live job search, if enabled) requires internet access. Course data and validation run locally.
 
 3. Start the Agent, then paste a prompt from [Evaluation & Demo Scenarios](#3-evaluation--demo-scenarios).
    Type `exit` to quit.
@@ -38,14 +40,7 @@ Run these commands from the root of a fresh checkout with `uv` installed. The pr
 
 ## 1. Project Scope & Architecture Strategy
 
-The bundled Spring 2027 release covers on-campus MSIS at eight campuses and MS-SES at three campuses. It includes
-30 program options across Coursework, Project, and Thesis, with Coursework available at the U.S. campuses.
-
-The release contains 149 catalog course records and 112 section records, including 35 Boston sections and
-24 Online sections. Course records include credits and prerequisites. Section records include meeting details
-where available.
-
-Explainable Schedules: Every recommendation explains how it meets prerequisites, credit limits, and graduation rules.
+The bundled Spring 2027 dataset supports on-campus MSIS across eight campuses and MS-SES across three campuses. It includes 149 catalog courses with credits and prerequisites, along with 112 scheduled sections (35 in Boston and 24 Online) containing meeting details where available. Every schedule recommendation explains how it satisfies prerequisites, credit limits, and graduation rules.
 
 ---
 
@@ -80,11 +75,13 @@ The Python functions live in `course_planner.planning_tools`.
 7. **`get_first_semester_guidance(program, campus, entry_term=None)`** returns the shared program template.
    A known entry term also selects any published course recommendations for that campus and intake.
    Use the target term to look up section availability separately.
-8. **`search_job_postings(query, employment_type=None, limit=5)`** searches local snapshots of U.S. jobs in data
-   engineering, software engineering, applied AI, and data science. Each record in `data/jobs/job_postings.json`
-   includes searchable metadata, a short prose summary, the employer's posting link, and the capture date.
-   Use short English keywords such as `Airflow SQL`, `RAG`, or `data science`, and optionally filter by `co-op`,
-   `internship`, or `new-grad`.
+8. **`search_job_postings(query, employment_type=None, limit=5)`** searches U.S. jobs in data engineering,
+   software engineering, applied AI, and data science. When `HEADCOUNTLABS_API_KEY` is set, it queries the
+   Headcount Labs `/v1/jobs` API (`country=US`, `currentness=current`) and extracts `id`, `title`, `company`,
+   `location`, `employment_type`, `url`, `posted_at`, and a `summary` capped at 2,500 characters (preserving
+   requirements/qualifications sections). If the key is omitted or the request fails, it falls back to local
+   sample postings in `data/jobs/job_postings.json`. Use 1–2 short English keywords such as `data engineering`,
+   `RAG`, or `data science`, and optionally filter by `co-op`, `internship`, or `new-grad`.
 
 Maintain advising templates and campus guidance in `data/advising/`. In `data/advising/campus-advising.json`,
 index first-semester guidance by Banner entry term and base program ID. Keep the source PDF under `docs/` and
@@ -141,7 +138,7 @@ confirms prerequisite eligibility after receiving `B-`.
 > I'm a Boston MS-SES student preparing for a U.S. Data Engineering Co-op. Find relevant postings and
 > recommend courses that would help me build the skills they ask for.
 
-**Pass when** the assistant uses `search_job_postings` to find Co-op snapshots, cites employer links, and connects
+**Pass when** the assistant uses `search_job_postings` to find Co-op postings, cites employer links, and connects
 the skills in those postings to courses supported by the catalog or Spring 2027 syllabus excerpts.
 
 ## 4. Course Data Pipeline

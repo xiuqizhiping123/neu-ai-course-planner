@@ -20,6 +20,19 @@ class ModelSettings(BaseSettings):
     request_timeout: float = 60.0
     max_retries: int = 2
 
+
+class JobSearchSettings(BaseSettings):
+    """Optional settings for live Headcount Labs job search."""
+
+    model_config = SettingsConfigDict(
+        env_file=ENV_FILE,
+        env_file_encoding="utf-8",
+        extra="ignore",
+    )
+    headcountlabs_api_key: SecretStr | None = None
+    headcountlabs_base_url: str = "https://api.headcountlabs.com"
+    headcountlabs_timeout: float = 10.0
+
 def create_model(
     settings: ModelSettings | None = None,
     *,

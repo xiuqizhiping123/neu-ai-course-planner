@@ -4,15 +4,17 @@ import json
 import re
 from collections import Counter, defaultdict
 from datetime import date
-from typing import Any
+from typing import Any, Literal
 
 from langchain_core.tools import tool
 from pydantic import BaseModel, ConfigDict, Field, StrictFloat, StrictInt
 
 from course_planner.catalog_data import DEFAULT_DATA_ROOT, is_elective, load_runtime_data
+from course_planner.job_posting_tools import search_job_postings
 from course_planner.syllabus_tools import read_syllabus
 
-DEFAULT_PROGRAM = "ms-ses-boston"
+ProgramName = Literal["ms-is", "ms-ses"]
+DegreeOption = Literal["coursework", "project", "thesis"]
 ADVISING_ROOT = DEFAULT_DATA_ROOT.parent / "advising"
 GRADE_RANK = {
     grade: index
@@ -43,9 +45,10 @@ class StudentProfile(BaseModel):
         ge=0,
         description="Optional maximum credit limit for the term (nonnegative number).",
     )
-    program_id: str = Field(
-        default=DEFAULT_PROGRAM,
-        description="Target program identifier (defaults to 'ms-ses-boston').",
+    program: ProgramName
+    campus: str
+    degree_option: DegreeOption | None = Field(
+        default=None, description="Student's confirmed degree option, if known."
     )
 
 
@@ -77,11 +80,34 @@ def _transcript(
     return {code: normalized_grades.get(code) for code in codes}
 
 
-def _program(data: dict[str, Any], program_id: str) -> dict[str, Any]:
-    for program in data["programs"]:
-        if program["program_id"] == program_id.strip().lower():
-            return program
-    raise ValueError(f"Unknown program: {program_id}")
+def _program_options(
+    data: dict[str, Any], program: ProgramName, campus: str
+) -> dict[str, dict[str, Any]]:
+    base_id = f"{program}-{'-'.join(campus.casefold().split())}"
+    option_ids = {base_id, f"{base_id}-project", f"{base_id}-thesis"}
+    options = {row["option"]: row for row in data["programs"] if row["program_id"] in option_ids}
+    if not options:
+        raise ValueError(f"No published requirements for {program} at {campus!r}.")
+    return options
+
+
+def _select_options(
+    options: dict[str, dict[str, Any]], degree_option: DegreeOption | None
+) -> dict[str, dict[str, Any]]:
+    if degree_option is None:
+        return options
+    if degree_option not in options:
+        available = ", ".join(sorted(options))
+        raise ValueError(f"Degree option {degree_option!r} is unavailable. Options: {available}.")
+    return {degree_option: options[degree_option]}
+
+
+def _common_required_courses(options: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
+    first = next(iter(options.values()))
+    return [
+        course for course in first["required_courses"]
+        if all(course in row["required_courses"] for row in options.values())
+    ]
 
 
 def _credit_range(
@@ -99,51 +125,199 @@ def _credit_range(
     return low, high
 
 
-def _sections(data: dict[str, Any], program: dict[str, Any]) -> list[dict[str, Any]]:
-    campus = program["campus"].casefold()
+def _sections(
+    data: dict[str, Any], campus: str, include_online: bool = True
+) -> list[dict[str, Any]]:
+    campuses = {campus.strip().casefold()}
+    if include_online:
+        campuses.add("online")
     return [
         row for row in data["sections"]
-        if row["campus"].casefold() in {campus, "online"}
+        if row["campus"].casefold() in campuses
         and "EDGE" not in row.get("section_attributes", [])
     ]
 
 
+def _term_key(term: str) -> str:
+    return " ".join(term.casefold().split()).removesuffix(" semester")
+
+
+def _matching_term_codes(terms: dict[str, str | None], term: str) -> set[str]:
+    key = _term_key(term)
+    return {code for code, name in terms.items() if key in (code, _term_key(name or ""))}
+
+
+def _degree_categories(
+    code: str, core: set[str], electives: dict[str, Any]
+) -> list[str]:
+    if code in core:
+        return ["required"]
+    categories = []
+    if is_elective(code, electives):
+        categories.append("elective")
+    restricted = electives.get("restricted_electives")
+    if restricted is not None and code in restricted["courses"]:
+        categories.append("restricted_elective")
+    return categories
+
+
 @tool
-def get_available_courses(program_id: str = DEFAULT_PROGRAM) -> dict[str, Any]:
-    """List published degree rules, course catalog records, and active sections.
+def get_program_requirements(program: ProgramName, campus: str) -> dict[str, Any]:
+    """Return shared requirements and the rules for every published degree option.
 
     Args:
-        program_id: Program identifier (defaults to ``'ms-ses-boston'``).
+        program: 'ms-is' for MSIS or 'ms-ses' for MS-SES.
+        campus: Home campus, such as 'Boston' or 'Toronto'.
 
-    Returns:
-        Dictionary with ``program`` (degree requirements and credit/grade rules),
-        ``courses`` (catalog metadata and prerequisites), and ``sections``
-        (sections for the program campus and Online, with snapshot seat counts).
+    Each option's requirements combine the shared requirements with its additional
+    required courses and option-specific rules. The result describes all options.
     """
-    if not program_id.strip():
-        raise ValueError("program_id must be a non-empty string.")
-    data = load_runtime_data()
-    program = _program(data, program_id)
-    courses = {row["course_code"]: row for row in data["courses"]}
-    sections = []
-    for row in _sections(data, program):
-        low, high = _credit_range(courses[row["course_code"]], row)
-        sections.append({**row, "credits_min": low, "credits_max": high})
+    options = _program_options(load_runtime_data(), program, campus)
+    first = next(iter(options.values()))
+    common_required = _common_required_courses(options)
+    option_fields = {"program_id", "option", "required_courses", "electives"}
+    shared = {
+        key: value for key, value in first.items() if key not in option_fields
+        and all(key in row and row[key] == value for row in options.values())
+    }
     return {
         "program": program,
-        "courses": [row for row in data["courses"] if not row.get("catalog_only")],
+        "common_required_courses": common_required,
+        **shared,
+        "options": {
+            option: {
+                **{
+                    key: value for key, value in row.items()
+                    if key not in shared and key not in {"program_id", "option", "required_courses"}
+                },
+                "additional_required_courses": [
+                    course for course in row["required_courses"] if course not in common_required
+                ],
+            }
+            for option, row in options.items()
+        },
+    }
+
+
+@tool
+def search_courses(
+    keywords: list[str] | None = None,
+    course_codes: list[str] | None = None,
+    program: ProgramName | None = None,
+    campus: str | None = None,
+    degree_option: DegreeOption | None = None,
+) -> list[dict[str, Any]]:
+    """Look up catalog courses by topic or exact course code.
+
+    Supply either keywords or course codes. Keyword searches return up to eight
+    courses. With a program and campus, results include eligibility by degree
+    option. Supply degree_option only when the student has confirmed it.
+
+    Args:
+        keywords: Short English skills, topics, or course codes. Any can match.
+        course_codes: Exact catalog course codes, such as ['CSYE 6200'].
+        program: Optional 'ms-is' or 'ms-ses'.
+        campus: Home campus. Supply together with program.
+        degree_option: Optional confirmed option: 'coursework', 'project', or 'thesis'.
+    """
+    phrases = {" ".join(term.casefold().split()) for term in keywords or [] if term.strip()}
+    codes = {_code(code) for code in course_codes or []}
+    if "" in codes or bool(phrases) == bool(codes):
+        raise ValueError("Provide either non-empty keywords or non-empty course codes.")
+    if (program is None) != (campus is None) or (program is None and degree_option is not None):
+        raise ValueError("Provide program and campus together for degree eligibility.")
+    patterns = [
+        re.compile(
+            r"(?<!\w)" + r"[\s-]+".join(map(re.escape, phrase.split())) + r"(?!\w)"
+        )
+        for phrase in sorted(phrases)
+    ]
+    data = load_runtime_data()
+    options = (
+        _select_options(_program_options(data, program, campus), degree_option)
+        if program is not None and campus is not None else {}
+    )
+    rules = {
+        option: ({course["course_code"] for course in row["required_courses"]}, row["electives"])
+        for option, row in options.items()
+    }
+    ranked: list[tuple[int, dict[str, Any]]] = []
+    for course in data["courses"]:
+        code = course["course_code"]
+        score = int(code in codes)
+        if patterns:
+            title_and_code = f"{code} {course['title']}".casefold()
+            description = (course.get("description") or "").casefold()
+            for pattern in patterns:
+                if pattern.search(title_and_code):
+                    score += 2
+                elif pattern.search(description):
+                    score += 1
+        if not score:
+            continue
+        if rules:
+            eligibility = {
+                option: categories for option, (core, electives) in rules.items()
+                if (categories := _degree_categories(code, core, electives))
+            }
+            if not eligibility:
+                continue
+            course = {**course, "degree_categories_by_option": eligibility}
+        ranked.append((score, course))
+    ranked.sort(key=lambda item: (-item[0], item[1]["course_code"]))
+    return [course for _, course in (ranked[:8] if patterns else ranked)]
+
+
+@tool
+def list_sections(
+    course_codes: list[str], term: str, campus: str, include_online: bool = False
+) -> dict[str, Any]:
+    """List published sections for specific courses, one term, and one campus.
+
+    The result includes snapshot_terms so callers can distinguish an unpublished
+    term from a published term with no matching sections. Seats reflect the snapshot.
+
+    Args:
+        course_codes: Exact course codes for the selected courses.
+        term: Banner term code or name, e.g. '202730' or 'Spring 2027'. Use
+            'latest' to find sections for syllabus reference when no term is known.
+        campus: Published campus name, e.g. 'Boston'.
+        include_online: Include Online sections alongside the selected campus.
+    """
+    codes = {_code(code) for code in course_codes}
+    if not codes or "" in codes or not term.strip() or not campus.strip():
+        raise ValueError("Provide course codes, a term, and a campus.")
+    data = load_runtime_data()
+    terms = {row["term"]: row.get("term_name") for row in data["sections"]}
+    term_codes = sorted(terms)
+    if _term_key(term) == "latest":
+        matching_terms = set(term_codes[-1:])
+    else:
+        matching_terms = _matching_term_codes(terms, term)
+    catalog = {row["course_code"]: row for row in data["courses"]}
+    sections = []
+    for row in _sections(data, campus, include_online):
+        code = row["course_code"]
+        if code in codes and row["term"] in matching_terms:
+            low, high = _credit_range(catalog[code], row)
+            sections.append({**row, "credits_min": low, "credits_max": high})
+    return {
         "sections": sections,
+        "snapshot_terms": [
+            {"term": code, "term_name": terms[code]} for code in term_codes
+        ],
     }
 
 
 @tool
 def get_first_semester_guidance(
-    program_id: str, entry_term: str | None = None
+    program: ProgramName, campus: str, entry_term: str | None = None
 ) -> dict[str, Any]:
     """Read first-semester course recommendations for a specific intake.
 
     Args:
-        program_id: Published program ID, including the campus and degree option.
+        program: 'ms-is' for MSIS or 'ms-ses' for MS-SES.
+        campus: Home campus, such as 'Boston' or 'Toronto'.
         entry_term: Six-digit Banner term when the student entered the program.
             Omit when unknown. Spring 2027 is '202730'.
     """
@@ -151,16 +325,15 @@ def get_first_semester_guidance(
         entry_term = entry_term.strip()
         if not re.fullmatch(r"[0-9]{6}", entry_term):
             raise ValueError("Use a six-digit Banner entry term, e.g. '202730'.")
-    program = _program(load_runtime_data(), program_id)
-    base_id = program["program_id"].removesuffix("-project").removesuffix("-thesis")
-    template = (
-        "ses-advising.txt" if base_id.startswith("ms-ses-") else "info-advising.txt"
-    )
+    options = _program_options(load_runtime_data(), program, campus)
+    program_row = next(iter(options.values()))
+    base_id = program_row["program_id"].removesuffix("-project").removesuffix("-thesis")
+    template = "ses-advising.txt" if program == "ms-ses" else "info-advising.txt"
     guides = json.loads((ADVISING_ROOT / "campus-advising.json").read_bytes())
     cohort = guides["entry_terms"].get(entry_term, {}).get(base_id)
     return {
-        "program_id": program["program_id"],
-        "campus": program["campus"],
+        "program": program,
+        "campus": program_row["campus"],
         "entry_term": entry_term,
         "program_guidance": (ADVISING_ROOT / template).read_text(encoding="utf-8"),
         "first_semester_guidance": cohort,
@@ -340,6 +513,37 @@ def _schedule(
     return None
 
 
+def _select_plan_sections(
+    sections: list[dict[str, Any]], course_codes: list[str],
+    courses: dict[str, dict[str, Any]], pinned: dict[str, str], cap: float | None,
+) -> tuple[list[dict[str, Any]] | None, list[str]]:
+    issues = [
+        f"{code}: section specified for a course outside the plan."
+        for code in sorted(pinned.keys() - set(course_codes))
+    ]
+    choices = []
+    for code in course_codes:
+        if code not in courses:
+            continue
+        available = [
+            row for row in sections if row["course_code"] == code
+            and (code not in pinned or row["crn"] == pinned[code])
+        ]
+        if not available:
+            detail = f"no matching section ({pinned[code]})" if code in pinned else "no section"
+            issues.append(f"{code}: {detail} in the published term.")
+        choices.append(available)
+
+    if len(choices) != len(course_codes) or not all(choices):
+        return None, issues
+    selected = _schedule(choices, [], courses, cap)
+    if selected is None and cap is not None:
+        selected = _schedule(choices, [], courses)
+    if selected is None:
+        issues.append("No section combination avoids time conflicts.")
+    return selected, issues
+
+
 def _degree_progress(
     program: dict[str, Any], courses: dict[str, dict[str, Any]],
     transcript: dict[str, str | None], selected: list[dict[str, Any]],
@@ -374,8 +578,9 @@ def _degree_progress(
             if code not in courses:
                 unverified_transcript.append(code)
                 continue
-            counts_as_other = is_elective(code, electives)
-            counts_as_restricted = restricted is not None and code in restricted["courses"]
+            categories = _degree_categories(code, core, electives)
+            counts_as_other = "elective" in categories
+            counts_as_restricted = "restricted_elective" in categories
             if not counts_as_other and not counts_as_restricted:
                 continue
             minimum, _ = _credit_range(courses[code], sections.get(code))
@@ -424,114 +629,142 @@ def _degree_progress(
 def validate_course_plan(
     student_profile: StudentProfile,
     proposed_courses: list[str],
+    target_term: str,
     section_crns: dict[str, str] | None = None,
 ) -> dict[str, Any]:
     """Validate a single-term course plan and report projected degree progress.
 
-    Checks prerequisites, corequisites, duplicate/already-completed courses,
-    section availability, meeting-time conflicts, and the supplied credit limit.
+    Academic checks cover prerequisites, corequisites, duplicate/already-completed
+    courses, and the credit limit. Section and time checks require a term snapshot.
 
     Args:
-        student_profile: Student academic profile (``completed_courses``, ``grades``,
-            ``max_credits``, ``program_id``).
+        student_profile: Academic profile with program, campus, completed courses,
+            grades, credit limit, and degree option if the student confirmed it.
         proposed_courses: Non-empty list of course codes proposed for this term.
+        target_term: The student's intended Banner term code or name, such as '202730'
+            or 'Spring 2027'. Pass the intended term even when the snapshot is older.
         section_crns: Optional mapping from course code to CRN to pin specific sections.
 
     Returns:
-        Dictionary with ``valid`` (bool), ``issues``, ``warnings``,
-        ``schedule_complete`` (bool), ``checks``, ``sections``, ``credits_min``,
-        ``credits_max``, and ``graduation_progress``.
+        ``academic_valid`` reports the course and credit checks. ``schedule_status``
+        is 'complete', 'incomplete', or 'term_unavailable'. When the target term
+        is unavailable, ``valid`` and ``schedule_complete`` are false, and credit
+        totals use catalog ranges. Graduation progress requires a confirmed degree
+        option and a published target term.
     """
     if not proposed_courses:
         raise ValueError("proposed_courses must contain at least one course code.")
     normalized_proposed = [_code(course) for course in proposed_courses]
     if any(not code for code in normalized_proposed):
         raise ValueError("proposed_courses must not contain empty course codes.")
+    target_term = target_term.strip()
+    if not target_term:
+        raise ValueError("Provide the student's target term.")
 
     data = load_runtime_data()
-    program = _program(data, student_profile.program_id)
+    terms = {row["term"]: row.get("term_name") for row in data["sections"]}
+    matching_terms = _matching_term_codes(terms, target_term)
+    term_code = next(iter(matching_terms)) if len(matching_terms) == 1 else None
+    degree_options = _select_options(
+        _program_options(data, student_profile.program, student_profile.campus),
+        student_profile.degree_option,
+    )
+    first = next(iter(degree_options.values()))
+    common_core = {row["course_code"] for row in _common_required_courses(degree_options)}
+    core_grades = {row["minimum_core_grade"] for row in degree_options.values()}
+    core_minimum = first["minimum_core_grade"] if len(core_grades) == 1 else None
     courses = {row["course_code"]: row for row in data["courses"]}
     transcript = _transcript(student_profile.completed_courses, student_profile.grades)
     counts = Counter(normalized_proposed)
-    pinned = {_code(code): crn.strip() for code, crn in (section_crns or {}).items()}
     cap = student_profile.max_credits
-    issues = []
+    academic_issues = []
     warnings = []
     checks = {}
-    options = []
-    sections = _sections(data, program)
-    for code in sorted(pinned.keys() - counts.keys()):
-        issues.append(f"{code}: section specified for a course outside the plan.")
     for code, count in counts.items():
         if count > 1:
-            issues.append(f"{code}: duplicate course in the plan.")
+            academic_issues.append(f"{code}: duplicate course in the plan.")
         if code in transcript and transcript[code] != "F":
             grade = transcript[code]
-            is_core = any(
-                row["course_code"] == code for row in program["required_courses"]
-            )
-            minimum = program["minimum_core_grade"]
             retaking_core = (
-                is_core and minimum is not None and grade in GRADE_RANK
-                and GRADE_RANK[grade] < GRADE_RANK[minimum]
+                code in common_core and core_minimum is not None and grade in GRADE_RANK
+                and GRADE_RANK[grade] < GRADE_RANK[core_minimum]
             )
             if not retaking_core:
-                issues.append(f"{code}: already completed.")
+                academic_issues.append(f"{code}: already completed.")
         if code not in courses:
-            issues.append(f"{code}: no published course rules.")
+            academic_issues.append(f"{code}: no published course rules.")
             continue
         check = _check(courses[code], transcript, set(counts) - {code})
         checks[code] = check
         if check["eligible"] is not True:
-            issues.append(f"{code}: {check['reason']}")
-        available = [
-            row for row in sections if row["course_code"] == code
-                                       and (code not in pinned or row["crn"] == pinned[
-                code])
-        ]
-        if not available:
-            detail = f"no matching section ({pinned[code]})" if code in pinned else "no section"
-            issues.append(f"{code}: {detail} in the published term.")
-        options.append(available)
+            academic_issues.append(f"{code}: {check['reason']}")
 
     selected = None
-    if len(options) == len(counts) and all(options):
-        selected = _schedule(options, [], courses, cap)
-        if selected is None and cap is not None:
-            selected = _schedule(options, [], courses)
-        if selected is None:
-            issues.append("No section combination avoids time conflicts.")
+    section_issues = []
+    if term_code is None:
+        available = ", ".join(
+            f"{name} ({code})" if name else code for code, name in sorted(terms.items())
+        ) or "none"
+        warnings.append(
+            f"Section checks are unavailable for {target_term!r}. "
+            f"Published snapshot terms: {available}."
+        )
+    else:
+        sections = [row for row in _sections(data, first["campus"]) if row["term"] == term_code]
+        pinned = {_code(code): crn.strip() for code, crn in (section_crns or {}).items()}
+        selected, section_issues = _select_plan_sections(
+            sections, list(counts), courses, pinned, cap
+        )
     planned = selected or []
     low = high = None
-    if selected is not None and len(planned) == len(counts):
-        ranges = [_credit_range(courses[row["course_code"]], row) for row in planned]
+    if all(code in courses for code in counts):
+        selected_by_code = {row["course_code"]: row for row in planned}
+        ranges = [_credit_range(courses[code], selected_by_code.get(code)) for code in counts]
         low, high = sum(value[0] for value in ranges), sum(value[1] for value in ranges)
         if cap is not None and low > cap:
-            issues.append(
-                f"Minimum planned credits ({low:g}) exceed the {cap:g} limit.")
+            academic_issues.append(
+                f"Minimum planned credits ({low:g}) exceed the {cap:g}-credit limit."
+            )
         elif cap is not None and high > cap:
-            issues.append(f"Confirm variable credits within the {cap:g}-credit limit.")
+            credit_note = f"Confirm variable credits within the {cap:g}-credit limit."
+            if term_code is None:
+                warnings.append(credit_note)
+            else:
+                academic_issues.append(credit_note)
     for row in planned:
         meetings = row["meetings"]
         if not meetings or not all(map(_timed, meetings)):
             warnings.append(f"{row['crn']}: at least one meeting time is unavailable.")
+    schedule_complete = selected is not None and not section_issues and not warnings
+    schedule_status = "complete" if schedule_complete else "incomplete"
+    if term_code is None:
+        schedule_status = "term_unavailable"
     return {
-        "valid": not issues,
-        "issues": issues,
+        "target_term": term_code or target_term,
+        "valid": term_code is not None and not academic_issues and not section_issues,
+        "academic_valid": not academic_issues,
+        "schedule_status": schedule_status,
+        "issues": [*academic_issues, *section_issues],
         "warnings": warnings,
-        "schedule_complete": selected is not None and not warnings,
+        "schedule_complete": schedule_complete,
         "checks": checks,
         "sections": planned,
         "credits_min": low,
         "credits_max": high,
-        "graduation_progress": _degree_progress(program, courses, transcript, planned),
+        "graduation_progress": (
+            _degree_progress(first, courses, transcript, planned)
+            if student_profile.degree_option is not None and term_code is not None else None
+        ),
     }
 
 
 PLANNING_TOOLS = [
-    get_available_courses,
+    get_program_requirements,
+    search_courses,
+    list_sections,
     get_first_semester_guidance,
     check_prerequisites,
     validate_course_plan,
     read_syllabus,
+    search_job_postings,
 ]

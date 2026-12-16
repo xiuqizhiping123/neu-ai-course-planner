@@ -7,16 +7,16 @@ semester course plans with deterministic prerequisite validation and explainable
 
 Run these commands from the root of a fresh checkout with `uv` installed. The project requires Python 3.14 or newer.
 
-1. Install the locked dependencies and copy the bundled Spring 2027 release and advising files into `data/`.
+1. Install the locked dependencies and copy the bundled data into `data/`.
 
    ```text
    uv sync --locked
-   uv run python -c "from shutil import copytree; copytree('sample_data/runtime', 'data/runtime')"
-   uv run python -c "from shutil import copytree; copytree('sample_data/advising', 'data/advising')"
+   uv run python -c "from shutil import copytree; copytree('sample_data', 'data')"
    ```
 
-   Skip either copy command if that destination already contains the data you want to use. The bundled release
-   includes the supported MSIS and MS-SES campuses and is ready for the scheduling demos.
+   If `data/` already exists, keep it and copy any missing `runtime/`, `advising/`, `syllabi/`, or `jobs/` folder
+   from `sample_data/` individually. The bundled course, advising, and syllabus data supports the Spring 2027
+   (Banner `202730`) demos. Syllabi include converted text, and job snapshots support career-based recommendations.
 
 2. Create a `.env` file in the repository root and supply your own API key. The default model is DeepSeek.
 
@@ -56,24 +56,35 @@ The agent uses deterministic local Python tools to execute a
 
 The Python functions live in `course_planner.planning_tools`.
 
-1. **`get_available_courses(program_id="ms-ses-boston")`** returns the program rules, course metadata, and
-   sections in the active release. Coursework uses the campus program ID. Append `-project` or `-thesis` for those paths,
-   for example `ms-ses-toronto-project`.
-   Courses without listed sections can still appear in the catalog data.
-2. **`check_prerequisites(completed_courses, target_course, grades=None, planned_courses=None)`** checks prerequisites
+1. **`get_program_requirements(program, campus)`** returns shared graduation criteria and the rules for every published
+   degree option. Each option adds its own required courses and elective rules to the common requirements.
+2. **`search_courses(keywords=None, course_codes=None, program=None, campus=None, degree_option=None)`** searches
+   the catalog by topic or exact course code. Keyword searches return up to eight courses. Supplying a program and
+   campus adds `degree_categories_by_option` for eligible courses. A confirmed option narrows eligibility to that option.
+3. **`list_sections(course_codes, term, campus, include_online=False)`** finds published sections by course code,
+   term, and campus. Pass `include_online=True` to include Online sections. `snapshot_terms` lists the terms in
+   the release. Use `term="latest"` to locate a syllabus reference when the target term is unknown. Section times
+   and seat counts come from the snapshot.
+4. **`check_prerequisites(completed_courses, target_course, grades=None, planned_courses=None)`** checks prerequisites
    and corequisites. Pass known letter grades as a mapping from course codes to grades. An `eligible` value of
    `None` means the available information is insufficient to decide.
-3. **`validate_course_plan(student_profile, proposed_courses, section_crns=None)`** checks one term for applicable
-   prerequisites, corequisites, duplicates, known time conflicts and a supplied credit limit. The student profile
-   accepts `completed_courses`, `grades`, `max_credits`, and `program_id`. Pass a course-to-CRN mapping to pin
-   sections. The result includes selected sections, a credit range, and projected degree progress. Check
-   `schedule_complete` for missing meeting times. Seat counts reflect the snapshot.
-4. **`read_syllabus(term, crn, view="full")`** reads converted text for one section from the latest local syllabus
-   snapshot for its Banner term. The `coursework` view omits recognized template paragraphs for course comparisons.
-   Use the full view for course policies. Output includes the source URL and page numbers when available.
-5. **`get_first_semester_guidance(program_id, entry_term=None)`** returns the shared program template.
+5. **`validate_course_plan(student_profile, proposed_courses, target_term, section_crns=None)`** checks one term for
+   prerequisites, corequisites, duplicates, time conflicts, and the credit limit. Pass the student's `program`, `campus`,
+   completed courses, known grades, and confirmed `degree_option` when available. `academic_valid` reports the course
+   and credit checks. Outside the published snapshot, the tool still checks those rules and uses catalog credits while
+   returning `schedule_status: "term_unavailable"` and `valid: false`. Projected degree progress requires a confirmed
+   option and a published target term. Use `section_crns` to pin specific sections and check `schedule_complete`.
+6. **`read_syllabus(crn, keywords=None)`** reads the syllabus for a section in the active course release. The tool
+   determines the Banner term from that release. Pass keywords for up to four coursework excerpts of 600 characters
+   each, or omit keywords for the full text. Output includes the term, source URL, and PDF page numbers when available.
+7. **`get_first_semester_guidance(program, campus, entry_term=None)`** returns the shared program template.
    A known entry term also selects any published course recommendations for that campus and intake.
    Use the target term to look up section availability separately.
+8. **`search_job_postings(query, employment_type=None, limit=5)`** searches local snapshots of U.S. jobs in data
+   engineering, software engineering, applied AI, and data science. Each record in `data/jobs/job_postings.json`
+   includes searchable metadata, a short prose summary, the employer's posting link, and the capture date.
+   Use short English keywords such as `Airflow SQL`, `RAG`, or `data science`, and optionally filter by `co-op`,
+   `internship`, or `new-grad`.
 
 Maintain advising templates and campus guidance in `data/advising/`. In `data/advising/campus-advising.json`,
 index first-semester guidance by Banner entry term and base program ID. Keep the source PDF under `docs/` and
@@ -124,6 +135,14 @@ confirms prerequisite eligibility after receiving `B-`.
   `INFO 6105` + `CSYE 7380`, which supports the student's AI and data engineering interests.
 - Identifies `CSYE 7230` as the remaining core course and distinguishes the 24 credits still needed today from
   the 16 credits projected to remain after completing the revised plan.
+
+### Scenario 4 — Courses for a data engineering Co-op
+
+> I'm a Boston MS-SES student preparing for a U.S. Data Engineering Co-op. Find relevant postings and
+> recommend courses that would help me build the skills they ask for.
+
+**Pass when** the assistant uses `search_job_postings` to find Co-op snapshots, cites employer links, and connects
+the skills in those postings to courses supported by the catalog or Spring 2027 syllabus excerpts.
 
 ## 4. Course Data Pipeline
 

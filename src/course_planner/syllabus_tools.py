@@ -1,4 +1,4 @@
-"""Read locally converted syllabi for a Banner term and section."""
+"""Read locally converted syllabi for sections in the active Banner release."""
 
 import json
 import re
@@ -6,10 +6,12 @@ from typing import Any, Literal
 
 from langchain_core.tools import tool
 
-from course_planner.catalog_data import DEFAULT_DATA_ROOT
+from course_planner.catalog_data import DEFAULT_DATA_ROOT, load_runtime_sections
 
 SYLLABUS_ROOT = DEFAULT_DATA_ROOT.parent / "syllabi" / "raw"
 PARAGRAPH_BREAK = re.compile(r"\n(?:[^\S\n]*\n)+")
+MAX_EXCERPTS = 4
+EXCERPT_CHARS = 600
 
 # Match familiar template text without assuming that later sections are boilerplate.
 TEMPLATE_PREFIXES = (
@@ -35,21 +37,85 @@ TEMPLATE_PREFIXES = (
 
 
 @tool
-def read_syllabus(
-    term: str, crn: str, view: Literal["full", "coursework"] = "full"
-) -> dict[str, Any]:
-    """Read a section's local syllabus and its available PDF page references.
+def read_syllabus(crn: str, keywords: list[str] | None = None) -> dict[str, Any]:
+    """Read a current section's syllabus or find short excerpts by keyword.
 
     Args:
-        term: Banner term code from the section record, for example '202730'.
-        crn: CRN from the same section record, for example '35332'.
-        view: Use 'coursework' for course comparisons or 'full' for all policies.
-    """
-    term, crn = term.strip(), crn.strip()
-    if not re.fullmatch(r"[0-9]{6}", term) or not re.fullmatch(r"[0-9]+", crn):
-        raise ValueError("Use the section's six-digit Banner term code and numeric CRN.")
+        crn: Banner CRN from a section in the active release, for example '35332'.
+        keywords: Up to eight short skills or topic phrases. Returns up to four
+            coursework excerpts. Omit when the question requires the full text.
 
+    Includes the Banner term and PDF page references when available. A no_matches
+    result means the wording did not appear in the searchable coursework text.
+    """
+    if keywords is None:
+        return _read_syllabus(crn, "full")
+    return _search_excerpts(crn, keywords)
+
+
+def _search_excerpts(crn: str, keywords: list[str]) -> dict[str, Any]:
+    phrases = list(dict.fromkeys(
+        " ".join(keyword.split()) for keyword in keywords if keyword.strip()
+    ))
+    if not phrases or len(phrases) > 8 or any(len(phrase) > 80 for phrase in phrases):
+        raise ValueError("Enter one to eight keyword phrases of up to 80 characters each.")
+    patterns = [
+        re.compile(r"(?<!\w)" + re.escape(phrase) + r"(?!\w)", re.IGNORECASE)
+        for phrase in phrases
+    ]
+    result = _read_syllabus(crn, "coursework")
+    if result["status"] != "available":
+        return result
+
+    pages = result.pop("pages")
+    # The coursework reader falls back to full text when only templates remain.
+    paragraphs = [
+        (page["page"], " ".join(paragraph.split()))
+        for page in pages if result["view"] == "coursework"
+        for paragraph in PARAGRAPH_BREAK.split(page["text"])
+    ]
+    excerpts: list[dict[str, Any]] = []
+    for pattern in patterns:
+        if any(pattern.search(excerpt["text"]) for excerpt in excerpts):
+            continue
+        for page, text in paragraphs:
+            match = pattern.search(text)
+            if match:
+                start = min(max(0, match.start() - 160), max(0, len(text) - EXCERPT_CHARS))
+                excerpts.append({"page": page, "text": text[start:start + EXCERPT_CHARS]})
+                break
+        if len(excerpts) == MAX_EXCERPTS:
+            break
+
+    return {
+        **result,
+        "view": "excerpts",
+        "status": "available" if excerpts else "no_matches",
+        "excerpts": excerpts,
+    }
+
+
+def _read_syllabus(
+    crn: str, view: Literal["full", "coursework"]
+) -> dict[str, Any]:
+    crn = crn.strip()
+    if not re.fullmatch(r"[0-9]+", crn):
+        raise ValueError("Use the section's numeric Banner CRN.")
+
+    try:
+        sections = load_runtime_sections()
+    except FileNotFoundError:
+        return {"crn": crn, "status": "no_runtime_snapshot"}
+    terms = {section["term"] for section in sections}
+    if not terms:
+        return {"crn": crn, "status": "no_runtime_snapshot"}
+    if len(terms) > 1:
+        return {"crn": crn, "status": "ambiguous_term"}
+
+    (term,) = terms
     result = {"term": term, "crn": crn}
+    if not any(section["crn"] == crn for section in sections):
+        return {**result, "status": "section_not_found"}
     for report_path in sorted(SYLLABUS_ROOT.glob("*/syllabi.json"), reverse=True):
         report = json.loads(report_path.read_text(encoding="utf-8"))
         if report["term"] == term:

@@ -9,6 +9,7 @@ import hashlib
 import json
 import re
 import sys
+from collections.abc import Callable
 from datetime import UTC, datetime
 from http.client import HTTPException
 from http.cookiejar import CookieJar
@@ -17,16 +18,36 @@ from urllib.parse import quote, urlencode
 from urllib.request import OpenerDirector, Request, build_opener, HTTPCookieProcessor
 
 CATALOG = "https://catalog.northeastern.edu"
-PROGRAM = (
-    f"{CATALOG}/graduate/engineering/multidisciplinary/"
-    "software-engineering-systems-ms/"
-)
+PROGRAM_CATALOG = f"{CATALOG}/graduate/engineering/multidisciplinary"
+PROGRAM_PAGES = {
+    "ms-ses-boston": "software-engineering-systems-ms",
+    "ms-ses-arlington": "software-engineering-systems-ms-arl",
+    "ms-ses-toronto": "software-engineering-systems-ms-tor",
+    "ms-is-boston": "information-systems-msis",
+    "ms-is-arlington": "information-systems-msis-arl",
+    "ms-is-miami": "information-systems-msis-mia",
+    "ms-is-portland": "information-systems-msis-ptl",
+    "ms-is-seattle": "information-systems-msis-sea",
+    "ms-is-silicon-valley": "information-systems-msis-sjo",
+    "ms-is-toronto": "information-systems-msis-tor",
+    "ms-is-vancouver": "information-systems-msis-van",
+}
+BANNER_CAMPUSES = {
+    "Boston": "Boston",
+    "Arlington, VA": "Arlington",
+    "Miami, FL": "Miami",
+    "Portland, Maine": "Portland",
+    "Seattle, WA": "Seattle",
+    "Silicon Valley, CA": "Silicon Valley",
+    "Toronto, Canada": "Toronto",
+    "Vancouver, Canada": "Vancouver",
+}
 BANNER = "https://nubanner.neu.edu/StudentRegistrationSsb/ssb"
 SEARCHNEU = "https://searchneu.com/catalog"
 DEFAULT_TERM = "2027301"
 BANNER_TERM_IDS = {"2027301": "202730"}
-DEFAULT_BANNER_SUBJECTS = ("INFO", "CSYE", "DAMG")
-DEFAULT_CATALOG_SUBJECTS = (*DEFAULT_BANNER_SUBJECTS, "ENCP", "TELE")
+DEFAULT_BANNER_SUBJECTS = ("INFO", "CSYE", "DAMG", "TELE", "MUST")
+DEFAULT_CATALOG_SUBJECTS = (*DEFAULT_BANNER_SUBJECTS, "ENCP")
 DEFAULT_COURSES = (
     "INFO 5100", "INFO 5101", "CSYE 6200", "CSYE 6225", "CSYE 7230", "INFO 6205",
 )
@@ -53,6 +74,7 @@ class Snapshot:
         *,
         opener: OpenerDirector | None = None,
         form: dict[str, str] | None = None,
+        validate: Callable[[bytes], None] | None = None,
     ) -> bytes:
         client = opener if opener is not None else self.opener
         request = Request(
@@ -66,6 +88,8 @@ class Snapshot:
             final_url = response.geturl()
             content_type = response.headers.get("Content-Type")
             status = response.status
+        if validate is not None:
+            validate(data)
         target = self.directory / filename
         target.parent.mkdir(exist_ok=True)
         target.write_bytes(data)
@@ -127,7 +151,7 @@ def fetch_banner_subject(snapshot: Snapshot, subject: str) -> None:
     offset = 0
     expected_total: int | None = None
     seen_crns: set[str] = set()
-    boston_crns: list[str] = []
+    local_crns: list[str] = []
     while expected_total is None or offset < expected_total:
         query = urlencode({
             "txt_subject": subject,
@@ -170,11 +194,11 @@ def fetch_banner_subject(snapshot: Snapshot, subject: str) -> None:
             ):
                 raise ValueError(f"Unexpected or repeated Banner section {crn}: {url}")
             seen_crns.add(crn)
-            if row.get("campusDescription") == "Boston":
-                boston_crns.append(crn)
+            if row.get("campusDescription") in BANNER_CAMPUSES:
+                local_crns.append(crn)
         offset += len(rows)
 
-    for crn in boston_crns:
+    for crn in local_crns:
         query = urlencode({"term": term, "courseReferenceNumber": crn})
         url = f"{BANNER}/searchResults/getFacultyMeetingTimes?{query}"
         try:
@@ -223,11 +247,11 @@ def main() -> int:
     )
     parser.add_argument(
         "--banner-subject", action="append", type=subject_code,
-        help="Override Banner subjects (default INFO CSYE DAMG), repeatable.",
+        help="Override Banner subjects (default INFO CSYE DAMG TELE MUST), repeatable.",
     )
     parser.add_argument(
         "--catalog-subject", action="append", type=subject_code,
-        help="Override Catalog subjects (default INFO CSYE DAMG ENCP TELE), repeatable.",
+        help="Override Catalog subjects (default INFO CSYE DAMG TELE MUST ENCP), repeatable.",
     )
     parser.add_argument(
         "--searchneu-course", action="append", type=course_code,
@@ -249,7 +273,11 @@ def main() -> int:
                 slug = subject.lower()
                 url = f"{CATALOG}/course-descriptions/{slug}/"
                 fetch_html(snapshot, "catalog", f"catalog/{slug}.html", url)
-            fetch_html(snapshot, "catalog", "catalog/ms-ses-boston.html", PROGRAM)
+            for program_id, slug in PROGRAM_PAGES.items():
+                fetch_html(
+                    snapshot, "catalog", f"catalog/{program_id}.html",
+                    f"{PROGRAM_CATALOG}/{slug}/",
+                )
         if "banner" in sources:
             for subject in dict.fromkeys(args.banner_subject or DEFAULT_BANNER_SUBJECTS):
                 try:

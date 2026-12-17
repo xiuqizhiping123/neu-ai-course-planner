@@ -1,0 +1,621 @@
+Page | 1 
+ 
+  INFO 7385: Managerial Communication for Engineers 
+Spring 2027 
+ 
+Course Information  
+Course Title: Managerial Communication for Engineers 
+Course Number: INFO 7385  
+Term and Year: Spring 2027 
+Credit Hour: 4 SH 
+CRN: 35526 
+Course Format: VTL 
+ 
+Instructor Information  
+Full Name: Maricla Pirozzi 
+Email Address: m.pirozzi@northeastern.edu 
+ 
+Instructor Biography 
+Dr. Maricla Pirozzi is Senior Director of Programs for Software Engineering and Information Systems in 
+Northeastern University’s College of Engineering. She oversees graduate programs across the 
+university’s global network, with a focus on academic quality, curriculum innovation, student success, 
+and faculty engagement. As an adjunct faculty member, she teaches professional communication and 
+leadership for engineers. 
+ 
+Dr. Pirozzi is the inaugural Chair of the SEIS AI Research & Innovation Lab, where she leads work in AI 
+integration, applied research, industry collaboration, and faculty development. Her interests include 
+academic leadership, experiential learning, and inclusive education. 
+ 
+Teaching Assistant Information 
+Full Name: Xiaotong He 
+Email Address: he.xiaot@northeastern.edu 
+Office Hours: TBA 
+ 
+Course Description  
+This course develops communication skills for engineers at the interpersonal, team, and organizational 
+levels. Students practice oral, written, and nonverbal communication, active listening, feedback, conflict 
+resolution, documentation, and time management in diverse teams. 
+ 
+Course Learning Outcomes 
+By the end of the course, students will be able to: 
+• Adapt an oral or written technical message to its audience, purpose, and communication 
+channel.
+
+Page | 2 
+ 
+• Deliver a concise technical presentation supported by clear visuals and relevant evidence. 
+• Give actionable, constructive feedback and respond professionally to feedback. 
+• Analyze a communication breakdown in a diverse team and justify a strategy for resolving it. 
+• Document team decisions, responsibilities, and next steps so stakeholders can act on them. 
+These skills support engineering problem-solving and the application of design principles to meet end-
+user needs while considering public health, safety, welfare, and relevant global, cultural, social, 
+environmental, and economic factors. 
+ 
+Required Tools and Course Textbooks.  
+[Optional] David F. Beer and David A. McMurrey, A Guide to Writing as an Engineer, 2nd ed., Wiley, 
+ISBN 9780471430742. 
+ 
+Course Schedule/Topics Covered.  
+Wednesdays, 3:00–6:30 p.m. ET. See Canvas for exact submission times. 
+ 
+Week Date Class topic or activity Due 
+1 Jan. 20 Course introduction and syllabus overview  
+2 Jan. 27 Course instruction and Assignment 1 
+presentations 
+DISC assessment, Assignment 
+1 
+3 Feb. 3 Guest speaker and Assignment 2 
+presentations 
+Assignment 2 
+4 Feb. 10 Guest speaker and Assignment 3 
+presentations 
+Assignment 3 
+5 Feb. 17 Guest speaker, Assignment 4 presentations, 
+and midterm preparation 
+Assignment 4 
+6 Feb. 24 Individual midterm presentations Midterm presentation 
+7 Mar. 3 Guest speaker  
+8 Mar. 10 Spring break, no class  
+9 Mar. 17 Guest speaker and Assignment 6 
+presentations 
+Assignment 6 
+10 Mar. 24 Course instruction  
+11 Mar. 31 Course instruction and Assignment 7 
+presentations 
+Assignment 7 
+12 Apr. 7 Guest speaker and course instruction Final Project Part 1 
+13 Apr. 14 Guest speaker and course instruction Final Project Part 2
+
+Page | 3 
+ 
+Week Date Class topic or activity Due 
+14 Apr. 21 Final project presentations and Assignment 
+5 screening 
+Final project, Assignment 5 
+ 
+Final Project Milestones 
+Select an engineering or technology communication problem. Develop a recommendation for a defined 
+audience and support it with evidence. 
+• April 7, Part 1. Submit a one-page proposal stating the problem, audience, objective, and 
+evidence you plan to use. 
+• April 14, Part 2. Submit a draft slide deck or storyboard with your proposed recommendation, 
+supporting evidence, and the action you want your audience to take. 
+• April 21, final presentation. Submit the final slides in Canvas and present in class. Explain the 
+problem, your recommendation, and the next step for your audience. See Canvas for the 
+presentation time limit. 
+ 
+Course Grading 
+Grade component How it is scored Course weight 
+Midterm assessment Individual presentation scored using the presentation 
+rubric below. 
+20% 
+Participation Assignments 1–7, 5% each (35%). DISC assessment 
+completion (5%). In-class participation (10%). 
+50% 
+Final project Part 1 proposal (5%). Part 2 draft (5%). Final presentation 
+(20%). 
+30% 
+ 
+Each assignment score is converted to a percentage and multiplied by its course weight. In-class 
+participation is based on preparation, substantive contributions in discussion or group activities, and 
+constructive feedback to peers. 
+ 
+Presentation Rubric for Assignments 1–4 and the Midterm 
+Score each criterion from 1 to 5. Add the four scores for a total out of 20 and multiply by 5 to obtain the 
+percentage. See the Assignments for the Semester and Final Project Rubrics sections for the 
+Assignment 5–7 and final project criteria. 
+ 
+Criterion What to assess 
+Content and 
+organization 
+Completion of required elements, accuracy, evidence, and a clear 
+structure.
+
+Page | 4 
+ 
+Criterion What to assess 
+Delivery and 
+engagement 
+Clear speech, pace, tone, and audience engagement. For group work, 
+assess the contributions of team members under the assignment 
+instructions. 
+Visual aids Readable, professional visuals that help the audience understand the 
+material. 
+Time management Adherence to the time limit and smooth transitions. 
+ 
+Rating anchors 5 = excellent, 4 = good, 3 = fair, 2 = needs improvement, 1 = substantially incomplete. 
+ 
+Final Course Grading Scale 
+Round the final course percentage to one decimal place before applying the scale. 
+ 
+Percentage Grade GPA 
+equivalent 
+Percentage Grade GPA 
+equivalent 
+95.0–100.0% A 4.000 77.0–79.9% C+ 2.333 
+90.0–94.9% A− 3.667 74.0–76.9% C 2.000 
+87.0–89.9% B+ 3.333 70.0–73.9% C− 1.667 
+84.0–86.9% B 3.000 Below 70.0% F 0.000 
+80.0–83.9% B− 2.667    
+ 
+Incomplete Grades 
+An instructor may report an incomplete grade when a student has not completed a major course 
+requirement. The instructor decides whether to grant the request and may deny it. Students requesting 
+an incomplete must complete an Incomplete-Grade Contract with the instructor and obtain the required 
+signatures from the student, instructor, and academic advisor. 
+ 
+If the student misses the applicable deadline, the instructor grades the work completed and gives no 
+credit for the missing work. Consult Northeastern’s graduate policy for the 30-day limit, agreed due 
+dates, and extension procedures. 
+ 
+Graduate policy on requesting and clearing an incomplete grade 
+ 
+Assignments for the Semester 
+ 
+Assignment 1: Cross-Cultural Communication Exercise - Virtual Global Team Project
+
+Page | 5 
+ 
+• The purpose of this assignment is to develop your ability to communicate and collaborate 
+effectively with people from different cultural backgrounds. 
+This assignment is not simply a presentation about different cultures. Your team must 
+demonstrate how cultural differences can influence communication, teamwork, decision-making, 
+and conflict resolution—and how professionals can adapt their communication to work 
+effectively across cultures. 
+• Step 1: Meet Your Team 
+Meet virtually with your assigned team and learn about each team member. 
+Each member should briefly share: 
+o Name and current location 
+o Cultural background 
+o Personal interests 
+o Professional or academic background 
+o Preferred communication style 
+o Expectations for working in a team 
+• Step 2: Compare Communication Across Cultures 
+As a team, discuss and compare your cultural experiences in at least four of the following areas: 
+o Greeting and meeting etiquette 
+o Verbal communication: direct vs. indirect 
+o Non-verbal communication and body language 
+o Communication with managers or authority figures 
+o Individual vs. group decision-making 
+o Giving and receiving feedback 
+o Conflict and disagreement 
+o Time, deadlines, and punctuality 
+o Building trust and professional relationships 
+o Preferred communication methods (email, messaging, video meetings, etc.) 
+o Avoid stereotypes. Cultural frameworks may help explain patterns, but individuals within 
+the same culture may communicate differently. 
+• Step 3: The Real Communication Challenge 
+This is the most important part of the assignment. 
+Identify at least one actual communication difference or challenge your team experienced while 
+completing this assignment. 
+Explain: 
+o What happened? 
+o What communication or cultural difference contributed to the situation? 
+o How did the team recognize the difference? 
+o What did you change or adapt? 
+o Did the strategy work? Why or why not? 
+o What would you do differently next time?
+
+Page | 6 
+ 
+o A challenge does not need to be a major conflict. It could involve different expectations 
+regarding response time, leadership, scheduling, directness, decision-making, feedback, 
+participation, or communication tools. 
+• Step 4: Professional Application 
+Imagine that your team is now working together on an international engineering or technology 
+project. 
+Identify three communication practices your team would establish to work effectively. 
+Examples include: 
+o Response-time expectations 
+o Meeting etiquette 
+o Decision-making procedures 
+o Conflict-resolution expectations 
+o Communication channels 
+o Feedback practices 
+o Documentation expectations 
+o Methods for ensuring everyone has an opportunity to contribute 
+o Explain why your team selected each practice. 
+• Step 5: Team Reflection 
+Your presentation should answer: 
+o What did this experience teach us about communicating with people whose 
+communication norms differ from our own? 
+o Each team member must identify one personal lesson and one communication behavior 
+they would change or continue using in a future multicultural workplace. 
+• Presentation Requirements 
+o Maximum: 7 slides, including title and references 
+o Presentation time: 5 minutes 
+o Every team member must participate in both the preparation and presentation. 
+o Use specific examples rather than general statements about cultures. 
+o Cite sources used to support cultural observations. 
+o One team member should submit the final PowerPoint before the deadline. 
+Suggested Slide Structure 
+Slide 1: Team & Cultural Backgrounds 
+Slide 2: Key Communication Differences 
+Slide 3: Decision-Making, Feedback & Conflict 
+Slide 4: Our Actual Communication Challenge 
+Slide 5: How We Adapted & What Happened 
+Slide 6: Professional Team Communication Practices & Lessons Learned 
+Slide 7: References 
+ 
+Assignment 2: Teams Communication 
+• Students work as a team and create a short presentation, approximately 5 minutes. 
+• The core activity is:
+
+Page | 7 
+ 
+o Five things in common – identify five meaningful or interesting things that all team 
+members share. 
+o Common object – identify one physical object that every team member has in common 
+and explain its significance. 
+o Team identity – develop a team name/slogan reflecting the team's shared identity, 
+values, strengths, or goals. 
+o Flyer/poster – create a visual flyer or poster representing the team and its common 
+characteristics. 
+o Why your team stands out – explain what makes the team unique and how the members' 
+similarities and differences contribute to the team. 
+o Reflection/communication – connect the exercise to how communication, shared values, 
+individual differences, and culture affect teamwork and collaboration. 
+• Class observation sheet 
+o Team 1–6 | Name | Common Object | Flyer/Poster | Things in Common | One Thing You 
+Remember 
+ 
+Assignment 3: Constructive Criticism 
+• Teams explore constructive criticism using the WV DOT guide. 
+• Each group introduces assigned topics, explains lessons learned, and completes assigned case 
+studies/activities. 
+• Presentation time: 5 minutes. Each member must be present and engaged. 
+ 
+ 
+ 
+Midterm Assignment: Professional Brand & Leadership Narrative Assessment 
+• Individual presentation; maximum 3 slides; strict 5-minute time limit; professional slide design; 
+no reading from notes. 
+• Slide 1, professional brand. Explain the value you create, why it matters, and what 
+distinguishes you. 
+• Slide 2, leadership narrative. Use Save the Cat, The Quest, or Voyage & Return. 
+• Slide 3, technical experience. Use the STAR framework. Include a quantifiable result when 
+possible. 
+ 
+Assignment 4: Documentation 
+Create a PowerPoint showing why documentation matters in your assigned domain. Explain the types of 
+documents used in that domain and discuss leading organizations, their market share, and what makes 
+them leaders. 
+Present in five minutes. One team member submits the final PowerPoint in Canvas.
+
+Page | 8 
+ 
+Assignment 5: Silent Movie 
+In groups of four or five, plan and act out a silent skit. Record it before class and play it in class. The 
+recording should be 6–11 minutes and tell a story with a moral or cliffhanger. Keep the skit free of 
+subtitles and on-screen text. 
+Scoring (100 points) Story and resolution, 40. Clarity of nonverbal communication, 30. Coordination 
+visible in the recording, 20. Format and run time, 10. 
+ 
+Assignment 6: Marketing Plan for a Fictional Product 
+Develop a marketing plan for a smart water bottle that tracks hydration and syncs with a mobile app. 
+Explain how your virtual team handled or would handle overcommunication and miscommunication 
+while developing the plan. 
+• Identify the target customer and the hydration problem the product solves. 
+• Explain the product’s value proposition and how it differs from alternatives. 
+• Propose launch channels, a price or pricing approach, and one measure of success. 
+• Describe one specific example of overcommunication and one of miscommunication. For each, 
+explain the team’s response and a practice that would prevent it from recurring. 
+Submission One team member uploads the PowerPoint to Canvas. Use at most seven slides, including 
+the title and thank-you slides. Present in five minutes. 
+Scoring (100 points) Marketing plan and rationale, 45. Analysis of both communication problems and 
+the team’s responses, 25. Organization and visuals, 15. Delivery and timing, 15. 
+ 
+Assignment 7: Virtual Project Collaboration and Communication 
+Simulate a virtual project team with five roles: project manager, marketing specialist, data scientist, 
+UI/UX engineer, and content writer. Use professional email as the primary communication channel. 
+• Show how the team addressed a language barrier, an unforeseen project change, and 
+micromanagement. Describe what happened, how the team responded, and what the team 
+decided. 
+• Use email screenshots to show key exchanges and how they helped the team solve problems. 
+Make them readable and remove personal details that are unrelated to the exercise. 
+• One team member uploads the PowerPoint and the email evidence in Canvas. Include readable 
+screenshots in the slides or attach them as a single PDF with the deck. Present in five minutes. 
+Scoring (100 points) Role clarity and team coordination, 20. Response to the three challenges, 30. 
+Email evidence and professional etiquette, 30. Presentation clarity, delivery, and timing, 20. 
+ 
+Final Project Rubrics 
+Part 1 proposal (20 points) Problem and audience, 5. Communication objective, 5. Evidence plan, 5. 
+Clarity and feasibility, 5. 
+Part 2 draft (20 points) Proposed recommendation, 5. Supporting evidence, 5. Structure and audience 
+fit, 5. Requested audience action, 5.
+
+Page | 9 
+ 
+Final presentation criterion Points 
+Content 25 
+Organization 20 
+Delivery 20 
+Visuals 15 
+Engagement 10 
+Time management 5 
+Technical proficiency 5 
+Total 100 
+ 
+Attendance/Late Work Policy  
+Attendance Policy 
+In each term, students enrolled in on-ground sections are expected to be on campus and attending 
+class beginning with the first day of classes. Students in online sections are expected to log in and 
+participate in class beginning with the first day of classes. 
+Students who join a class after the first day of class during the university add period, or who are 
+approved for late registration by the instructor and the Graduate School of Engineering, are responsible 
+for all coursework missed prior to enrolling. In the interest of students’ success, the college does not 
+support the arrival of students to class after the university add deadline. Enrolled students who do not 
+attend class during the first week of a semester risk being dropped from the course. 
+In cases where an enrolled student cannot arrive to campus by the first day of class due to 
+circumstances beyond their control, it is the student’s responsibility to contact the instructor for 
+approval and notify the Graduate School of Engineering. 
+Students registered in SEIS courses (INFO, CSYE, and DAMG) are allowed a maximum of 2 absences 
+per course, with 3 or more absences resulting in an ‘F’ for that course. Course instructors are not 
+expected to make accommodations, and students are expected to inform their instructors of any 
+absences in advance of the class. Should a student anticipate being unable to attend 3 or more classes, 
+they should discuss their situation with their Academic Advisor to explore other types of leave and 
+accommodations in accordance with the University’s academic and global entry expectations. Students 
+may be asked to share communications about class absences with their Academic Advisor. If a student 
+is sick long-term or experiences a medical issue that prevents class attendance, it is strongly 
+encouraged that they speak with their Academic Advisor (coe-gradadvising@northeastern.edu) to learn 
+more about the Medical Leave of Absence. International students should review the Office of Global 
+Services webpage to understand their visa compliance requirements.
+
+Page | 10 
+ 
+Teaching Assistants (TAs) or Instructional Assistants (IAs) will be present at each class to collect 
+student attendance. 
+Late Work Policy 
+Students must submit assignments by the deadline in the time zone noted in the syllabus. Students 
+must communicate with the faculty prior to the deadline if they anticipate work will be submitted late. 
+Work submitted late without prior communication with faculty will not be graded.  
+Absence Because of Religious Beliefs 
+Any student who is unable, because of their religious beliefs, to attend classes or to participate in any 
+examination, study, or work requirement will be provided with an opportunity to make up such 
+examination, study, or work requirement that they may have missed because of such absence on any 
+particular day, provided that such makeup examination or work does not create an unreasonable 
+burden upon the university. Students should make appropriate arrangements with the instructor in 
+advance of the absence, preferably at least two weeks before the religious observance. The University 
+Policy on Instructional Accommodations for Student Religious Observance can be found at: 
+https://policies.northeastern.edu/policy201/ 
+A student seeking an accommodation under this policy must provide a written request to the student’s 
+faculty member: (i) within 14 calendar days from the first day of classes of the academic semester in 
+which the student is requesting accommodations and (ii) identifying the specific dates the student 
+requests accommodations. 
+If a student is requesting religious accommodations for multiple classes, the student must submit a 
+written request to each of their faculty members.  
+The faculty member will evaluate and respond to all requests to reasonably accommodate a student 
+and may require the student to provide additional information about the request. The faculty member 
+may consult with the Dean for Cultural and Spiritual Life or other appropriate University officials in 
+evaluating the student’s accommodation request. The faculty member may deny an accommodation 
+request if it results in the fundamental alteration of the nature or operation of the academic program or 
+course or creates an undue hardship. The faculty member will provide the student with a written 
+decision regarding the accommodation request.      
+Appeals procedures. A student may appeal a faculty member’s decision on a requested 
+accommodation in writing. Submit the appeal to the Office of the Dean of the school or college of the 
+class for which the accommodation is sought within five (5) calendar days of the decision. The decision 
+of the Dean or designee is final. 
+ 
+Course Evaluations 
+Student feedback on their learning experience is valuable and helps improve future courses. We 
+encourage all students to complete the course evaluation surveys when they become available.
+
+Page | 11 
+ 
+Surveys are distributed at both the midterm mark and the end of the term via email and are completely 
+anonymous and confidential. Any questions about the surveys can be directed to SEIS-
+programs@coe.northeastern.edu  
+ 
+SEIS Student Feedback 
+Students who would like to provide the SEIS unit with anonymous feedback on this particular course, 
+Teaching Assistants, Instructional Assistants, professors, or to provide general feedback regarding their 
+program, may do so using this survey: https://neu.co1.qualtrics.com/jfe/form/SV_cTIAbH7ZRaaw0Ki  
+ 
+Academic Integrity  
+A commitment to the principles of academic integrity is essential to the mission of Northeastern 
+University. The promotion of independent and original scholarship ensures that students derive the 
+most from their educational experience and their pursuit of knowledge. Academic dishonesty violates 
+the most fundamental values of an intellectual community and undermines the achievements of the 
+entire University. 
+ 
+As members of the academic community, students must become familiar with their rights and 
+responsibilities. In each course, they are responsible for knowing the requirements and restrictions 
+regarding research and writing, examinations of whatever kind, collaborative work, the use of study 
+aids, the appropriateness of assistance, and other issues. Students are responsible for learning 
+the conventions of documentation and acknowledgment of sources in their fields. Northeastern 
+University expects students to complete all examinations, tests, papers, creative projects, and 
+assignments of any kind according to the highest ethical standards, as set forth either explicitly or 
+implicitly in this Code or by the direction of instructors.  
+ 
+The following is a broad overview, but not an all-encompassing definition, of what constitutes a violation 
+of academic integrity: 
+ 
+Cheating: The University defines cheating as using or attempting to use unauthorized materials, 
+information, or study aids in any academic exercise. When completing any academic assignment, a 
+student shall rely on their own mastery of the subject. 
+ 
+Fabrication: The University defines fabrication as falsification, misrepresentation, or invention of any 
+information, data, or citation in an academic exercise. 
+ 
+Plagiarism: The University defines plagiarism as using as one’s own the words, ideas, data, code, or 
+other original academic material of another without providing proper citation or attribution. Plagiarism 
+can apply to any assignment, either final or drafted copies, and it can occur either accidentally or 
+deliberately. Claiming that one has “forgotten” to document ideas or material taken from another source 
+does not exempt one from plagiarizing.
+
+Page | 12 
+ 
+Unauthorized Collaboration: The University defines unauthorized collaboration as instances when 
+students submit individual academic works that are substantially similar to one another. While several 
+students may have the same source material, any analysis, interpretation, or reporting of data required 
+by an assignment must be each individual’s independent work unless the instructor has explicitly 
+granted permission for group work. 
+ 
+Participation in Academically Dishonest Activities: The University defines participation in academically 
+dishonest activities as any action taken by a student with the intention of gaining an unfair advantage 
+over other students. 
+ 
+Facilitating Academic Dishonesty: The University defines facilitating academic dishonesty as 
+intentionally or knowingly helping or contributing to the violation of any provision of this policy. 
+ 
+Please visit https://osccr.sites.northeastern.edu/academic-integrity-policy/ to access the full academic 
+integrity policy.
+
+Page | 13 
+ 
+Use of Generative Artificial Intelligence (AI) 
+The responsible use of generative AI is encouraged in INFO 7385 to support professional development, 
+communication effectiveness, and workplace productivity. However, AI must not replace students’ 
+independent thinking, creativity, analysis, or communication skills. 
+ 
+Permitted Use 
+• Brainstorming ideas and organizing content. 
+• Improving grammar, clarity, and professional tone. 
+• Practicing interview questions and presentations. 
+• Receiving feedback on student-generated content. 
+ 
+Restricted Use 
+• Developing written assignments, professional memos, reports, and presentations. 
+• Generating presentation slides or visual materials. 
+• Supporting research and case study analysis. 
+These activities are permitted only when authorized by the instructor. Students must disclose and 
+appropriately acknowledge AI use and verify the accuracy of AI-generated information. 
+ 
+Prohibited Use 
+• Submitting entirely AI-generated assignments as original work. 
+• Using AI to fabricate references, data, or personal reflections. 
+• Using AI during individual assessments unless explicitly authorized. 
+• Replacing individual contributions to group assignments or oral presentations with AI-generated 
+work. 
+ 
+Students are responsible for the accuracy, originality, and integrity of all submitted work. Unauthorized 
+or undisclosed use of generative AI may constitute a violation of Northeastern University’s Academic 
+Integrity Policy. 
+ 
+Assignment-specific AI instructions provided by the instructor take precedence over this general 
+guidance. 
+ 
+University Health and Counseling Services 
+As a student enrolled in this course, you are fully responsible for assignments, work, and course 
+materials as outlined in this syllabus and in the classroom. Over the course of the semester if you 
+experience any health issues, please contact UHCS.  
+ 
+For more information, visit https://www.northeastern.edu/uhcs.
+
+Page | 14 
+ 
+Student Accommodations/Disability Access Services (DAS) 
+Northeastern University and Disability Access Services (DAS) are committed to providing disability 
+services that enable students who qualify under Section 504 of the REHABILITATION ACT and THE 
+AMERICANS WITH DISABILITIES ACT AMENDMENTS ACT (ADAAA) to participate fully in the activities 
+of the university. To receive accommodations through DAS, students must provide documentation of a 
+disability that demonstrates a current substantial limitation. Accommodations are approved based on a 
+review of the information that is submitted and reviews are done on a case-by-case basis. 
+If the course is conducted in an on-ground (in-person) format, students are expected to attend class 
+physically as scheduled. Professors are not required to provide virtual attendance links unless a 
+student has documented accommodation approved by the Disability Access Services (DAS) office 
+and their Academic Advisor. If a student requires accommodation for remote participation, they must 
+submit a formal request through the Disability Office and coordinate with their Academic Advisor 
+prior to the course start date. 
+For more information, visit https://disabilityaccessservices.sites.northeastern.edu/  
+ 
+Office of Global Services 
+As an F-1, J-1, or Study Permit student, you must meet certain obligations in order to maintain lawful 
+nonimmigrant status. Maintaining status is necessary in order to retain eligibility for the benefits of F-1 
+or J-1 status, such as employment authorization and program extension, and can be crucial to a 
+successful application for a change or adjustment of nonimmigrant status in the future. Failure to 
+maintain your nonimmigrant status can result in serious problems with immigration and could lead to 
+deportation from the U.S. or Canada. 
+ 
+Students must maintain on-ground presence throughout the academic term. At Northeastern, there are 
+four different defined instructional methods: Traditional, Hybrid, Live Cast, and Online. Traditional, 
+Hybrid, and Live Cast courses meet the Visas’ on-ground presence requirements. Online courses do 
+not meet the Visas’ on-ground presence requirements. 
+ 
+Students enrolled in Summer courses should adhere to OGS guidelines on maintaining status during 
+the Summer term.  
+ 
+For more information please visit, https://international.northeastern.edu/ogs/current-
+students/understanding-visa-requirements/guidelines-on-maintaining-status/  
+ 
+Library Services  
+The Northeastern University Library is at the hub of campus intellectual life. Resources include over 
+900,000 print volumes, 206,500 e-books, and 70,225 electronic journals. 
+ 
+For more information and for education specific resources, visit https://library.northeastern.edu
+
+Page | 15 
+ 
+Network Campus Library Services: Northeastern University Library Global Campus Portals  
+ 
+24/7 Canvas Technical Help  
+For immediate technical support for Canvas, call 617-373-4357 or email help@northeastern.edu 
+Canvas Student Resources:  https://canvas.northeastern.edu/student-resources/  
+For assistance with my Northeastern e-mail, and basic technical support:  
+Visit ITS at https://its.northeastern.edu  
+Email: help@northeastern.edu  
+ITS Customer Service Desk: 617-373-4357 
+Outreach, Engagement, Belonging 
+Northeastern University is committed to fostering a community of belonging, which is essential to the 
+advancement of Northeastern University’s mission of teaching and research. Our university is stronger 
+as a result of the varied backgrounds, experiences, and perspectives that all members of our global 
+community bring to the pursuit of knowledge. Embracing this pluralism is not the work of one office, 
+department, or academic unit. It is a shared responsibility that spans disciplines and boundaries. By 
+harnessing the power of our differences, we will continue to light the path to bold new ideas and life-
+changing discoveries.  
+It is my intention that students from all backgrounds and perspectives will be well served by this course, 
+and that the diverse experiences that students bring to this class will be viewed as an asset. I welcome 
+individuals of all ages, backgrounds, beliefs, ethnicities, genders, gender identities, gender expressions, 
+national origins, religious affiliations, sexual orientations, socioeconomic background, family education 
+level, ability – and other visible and nonvisible differences. All members of this class are expected to 
+contribute to a respectful, welcoming and belonging environment for every other member of the class. 
+Your suggestions are encouraged and appreciated. 
+Please visit Belonging at Northeastern – Northeastern Provost for complete information. 
+ 
+Policy on Sexual and Gender-Based Harassment and Title IX  
+Northeastern University prohibits sex discrimination, sexual harassment, sexual assault, dating violence, 
+domestic violence, stalking, sexual exploitation, gender-based harassment, and retaliation. The Policy 
+on Sexual and Gender-Based Harassment and Title IX (https://policies.northeastern.edu/policy104/) 
+describes how the university responds to reports of this conduct and sets out the rights and 
+responsibilities of everyone involved. It applies to students, faculty, staff, volunteers, guests, alumni, and 
+third parties participating in university programs or activities, including admission and employment. The 
+university can also address conduct that occurs on co-op or in other external work settings when the 
+effects reach a student's education here.
+
+Page | 16 
+ 
+All university employees other than designated Confidential Employees, including faculty and teaching 
+assistants, must report information about possible violations to the Office for University Equity and 
+Compliance. Confidential resources are available to students who want to speak with someone who is 
+not required to report. These include University Health and Counseling Services, the Sexual Violence 
+Resource Center, and Confidential Resource Advising, reachable at 617-373-4459 through the Office of 
+Prevention and Education.  
+  
+Students who are pregnant or have a related condition may request reasonable modifications, including 
+schedule changes, extensions on coursework, and rescheduled exams, through the Title IX Coordinator 
+or Disability Access Services.  
+Reports may be made to OUEC at https://ouec.northeastern.edu, ouec@northeastern.edu, or 
+617.373.4644. A full list of reporting options and confidential resources appears at 
+https://ouec.northeastern.edu/resources/. For emergencies, contact NUPD at 617-373-3333.
+

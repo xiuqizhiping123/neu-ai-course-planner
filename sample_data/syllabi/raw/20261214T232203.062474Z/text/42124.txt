@@ -1,0 +1,458 @@
+INFO 7374 Trading System Engineering: Algorithms, Strategies & 
+Applications 
+Spring 2027 
+ 
+Course Information 
+Course Title: Trading System Engineering: Algorithms, Strategies & Applications 
+Course Number: INFO 7374  
+Term and Year: Spring 2027 
+Credit Hour: 4.000 
+CRN: 42124 
+Course Format: Traditional 
+• 42124 6:00pm - 9:30pm Wednesday TBD 
+ 
+Instructor Information  
+Full Name: Yizhen Zhao 
+Email Address: yizhenzhao@northeastern.edu 
+Office Hours: One Hour Before or After Each Lecture Weekly & By Appointment 
+ 
+Instructor Biography 
+Dr. Yizhen Zhao received her PhD from Johns Hopkins University. Before she joined Northeastern University, she had been 
+working as a quant specialized in machine learning, algorithm trading and financial risk modeling for years. Dr. Yizhen 
+Zhao’s research and work experience cover both the buy-side and the sell-side finance, which allows her to incorporate 
+Wall Street practice into the classroom for students. Her teaching philosophy emphasizes project-based learning. In her 
+classes, students work on real-world problems to advance their knowledge in data science, fin-tech and software 
+engineering. 
+ 
+Teaching Assistant Information 
+Full Name: TBA 
+Email Address: TBA 
+Office Hours: TBA 
+ 
+Course Prerequisites:  
+The prerequisite for the course follows the program’s requirements or suggestions. Students are expected to be comfortable 
+with statistics, matrix analysis and at least one type of programming language (e.g. Python, Java or C++). Much of the course 
+addresses machine learning and deep learning algorithms, and students who are deficient in statistics may find it difficult to keep 
+up. I will do my best to teach the course at a level appropriate for someone who has not had any instruction in finance. Some 
+background material may be taught using matrix analysis, statistics, and stochastic calculus; this material will only be used for 
+the demonstration of concepts, and you will not be tested on it. I will make myself available before and after classes if you would 
+like to meet to further discuss class material or related topics. 
+ 
+Course Corequisites:  
+Modern financial markets are increasingly driven by complex, software-intensive trading systems that operate across multiple 
+asset classes, regulatory regimes, and technological infrastructures. As a result, trading system engineering has emerged as a 
+critical subfield of computer systems engineering, with sustained and growing demand from both traditional financial institutions 
+and rapidly expanding fintech firms.
+
+In the investment banking and hedge-fund sectors, trading systems are essential for automating core processes such as pricing, 
+hedging, order execution, risk management, compliance enforcement, and post-trade settlement. These firms need engineers 
+who can design low-latency, reliable, and scalable systems that encode sophisticated financial logic while meeting strict 
+regulatory and operational constraints. For newly launched fintech companies and traditional commercial banks, they need 
+platforms to support loan products, credit assessment, dynamic pricing, risk identification, and product syndication strategies. 
+These platforms must integrate financial modeling, data-driven intelligence, and robust software architecture. 
+However, training in finance alone or training in software engineering alone is no longer sufficient to meet the fast-evolving 
+demands of the Wall Street industry. Finance-focused graduates often lack the software engineering expertise required to build 
+production-grade trading platforms, while software-focused graduates frequently lack a deep understanding of financial 
+instruments, market microstructure, and risk management principles. Finance industry increasingly needs professionals who can 
+bridge financial products, data science models, and high-performance software systems - engineers who understand both the 
+business logic of trading and the technical realities of building and operating such systems at scale. 
+This course directly addresses this gap by integrating finance, data science, and software engineering into a unified framework 
+for trading system design. Students will learn how modern trading systems are structured across asset classes - including equities, 
+fixed income, foreign exchange, cryptocurrencies, and derivatives - as well as how data science models are used to support 
+prediction, pricing, hedging, risk management and compliance. Equally important, students will gain hands-on experience in 
+building trading system components using industry-relevant programming languages and architectures, emphasizing 
+performance, reliability, and extensibility. 
+From an institutional perspective, only top-ranking graduate programs currently offer comprehensive training in trading system 
+engineering. Launching a curriculum in this field signals the educational quality, technical depth, and industry relevance of our 
+college. It positions our program at the intersection of computer systems engineering, data science, and finance  - an area of 
+exceptional strategic importance. Moreover, it significantly expands career pathways for students, preparing them for roles in 
+quantitative trading, fintech platform engineering, risk management, and corporate finance across banking, asset management, 
+and technology-driven fintech firms. 
+In summary, this course responds to a clear and persistent industry need, equips students with a rare and valuable 
+interdisciplinary skill set, and strengthens the college’s standing as a leader in advanced, industry-aligned engineering education. 
+Course Description:  
+Trading system engineering is a critical and rapidly growing area within computer systems engineering, driven by strong demand 
+from Wall Street and the broader fintech ecosystem. Modern trading systems span multiple asset classes - including equities, 
+fixed income, foreign exchange, cryptocurrencies, and derivatives such as options and futures. These software systems serve as 
+the technological backbone for pricing, execution, risk management, compliance, and process automation across hedge funds, 
+investment banks, commercial banks, and fintech firms. 
+This course presents trading system engineering as an interdisciplinary field that integrates financial product knowledge, data 
+science, and high-performance software engineering. It provides a hands-on, engineering-focused introduction to trading system 
+design, emphasizing both conceptual understanding and practical system implementation. Students will study the architecture 
+and design of trading systems across major asset classes, along with the design of fintech platforms supporting loan and credit 
+products. The course also introduces regulatory and compliance requirements and examines how compliance platforms are 
+engineered and integrated into production trading systems.  
+The data science component introduces key models and algorithms from supervised machine learning (e.g., linear regression, 
+ridge regression, elastic net, LASSO, LARS, decision trees, random forests, and XGBoost, etc.), deep learning (e.g., RNN, LSTM, 
+Graph Neural Networks, etc.), unsupervised learning (e.g., kernel density estimation, mixture modeling, k-mean clustering, 
+isolation forests, etc.), and reinforcement learning. Students will learn how these methods are applied within real trading 
+systems to support prediction, pricing, risk identification, and hedging strategies across different financial products. 
+The software engineering component focuses on the design and implementation of low-latency, reliable, and scalable trading 
+systems, requiring in-depth knowledge of data structures, algorithms, and system-level programming using Python, Java, and 
+C++. Students will apply industry-standard engineering practices and are encouraged to use any programming language in which
+
+they have expertise, as well as state-of-the-art front-end UI tools, to design and implement a complete, end-to-end trading or 
+financial platform. 
+A central feature of the course is a capstone project in which students design, build, and demonstrate a working trading system 
+or fintech platform for a financial product of their choice. The project integrates financial product design, data science modeling, 
+system architecture, and user-facing interfaces, closely mirroring real-world industry workflows. By the end of the course, 
+students will have produced several substantial, portfolio-ready trading/financing systems that showcase their ability to bridge 
+finance, data science, and software engineering. 
+ 
+Course Learning Outcomes 
+Upon successful completion of this course, students will be able to: 
+1. Design trading system architectures across multiple asset classes. Students build from scratch and design end-to-end trading 
+system architectures for equities, fixed income, foreign exchange, cryptocurrencies, and derivatives (options and futures), 
+accounting for product characteristics, market microstructure, latency requirements, data flows and compliance constraints. 
+2. Explain and apply financial product logic within production systems. Students translate the business logic of equities, FOREX, 
+cryptocurrencies, loans, and fin-tech credit products into system-level designs, including pricing workflows, risk identification, 
+hedging mechanisms, and post-trade settlement. 
+3. Apply regulatory and compliance principles in system design. Students understand key regulatory and compliance 
+requirements relevant to trading and fintech platforms and build systems and platforms to support compliance regulatory, 
+monitoring, and audit practice. Students learn to design system-level controls, monitoring mechanisms, and audit trails that 
+ensure regulatory adherence and operational integrity. 
+4. Select and implement data science models for trading applications. Students learn, implement, and develop supervised, 
+unsupervised, deep learning, and reinforcement learning methods. Students also integrate data-driven models into real-time 
+and batch trading workflows. Students learn to embed machine learning and statistical models into real-time and batch trading 
+system pipelines by balancing model performance, interpretability, latency, computational efficiency, and system reliability. 
+5. Develop low-latency, high-performance system components. Students build from scratch core trading system components 
+using appropriate data structures, algorithms, and programming languages (Python, Java, C++ or equivalent), with attention to 
+performance, scalability, fault-tolerance, and maintainability. Students understand how to critically assess design trade-offs 
+involving latency, throughput, accuracy, risk, compliance, and system complexity, and how to justify engineering choices using 
+quantitative and qualitative evidence.  
+6. Produce a portfolio-ready capstone job market project. Students design and build at-least one complete, functioning trading 
+system or fintech platform - including backend services, data pipelines, and user-facing interfaces, leveraging state-of-the-art 
+software engineering tools and front-end technologies. Students will deliver a substantial, industry-aligned capstone project that 
+demonstrates the ability to integrate finance, data science, software engineering and compliance regulations into a working 
+trading system or financial platform.  
+7. Communicate technical designs and results effectively. Students could obtain the capability to present system architectures, 
+data science modeling approaches, and implementation results clearly through technical documentation, system diagrams, and 
+live demonstrations suitable for both technical and non-technical stakeholders. 
+ 
+Required Textbook(s) 
+Python 
+ 
+Course Schedule / Topics Covered 
+Schedule Content 
+Chapter 1 Lecture 1 Introduction to Trading System Engineering 
+Module 1: Introduction to trading system engineering 
+Module 2: Introduction to supervised machine learning, 
+unsupervised machine learning, deep learning and reinforcement 
+learning
+
+Chapter 2 Lecture 2 Equity Trading Engineering 
+Module 3: Equity investments system design: reading 10Q and 
+10K reports, building firm fundamental data pipelines 
+Module 4: Build equity investment platform: feature engineering 
+and k-mean clustering algorithm  
+Chapter 3 Lecture 3 Derivative Trading Engineering 
+Module 5: Futures and index trading system design: reading 
+market sentiment  
+Module 6: Options trading system design: pricing, hedging and 
+Greek letters 
+Module 7: kernel density estimation, Monte-Carlo simulation and 
+mixture-modeling 
+Chapter 4 Lecture 4 Loans and Fintech Products Engineering 
+Module 8: feature engineering for loans, credit products  and 
+state-of-the-art fintech products 
+Module 9: regression-based algorithms: linear regression, ridge 
+regression, elastic net, LASSO, LARS, principal component analysis 
+and state-of-the-art model selection methods 
+Module 10: decision-tree-based algorithms: decision tree, 
+bootstrap method, random forest and XGBoost 
+Chapter 5 Lecture 5 Forex and Cryptocurrencies Trading Engineering 
+Module 11: Forex and cryptocurrencies trading system design 
+Module 12: Build trading systems for forex and cryptocurrencies 
+using RNN and LSTM 
+Chapter 6 Lecture 6 Compliance Platform Engineering 
+Module 13: Feature engineering using blockchain data 
+Module 14: Federal Security Regulations, KYC and AML 
+Compliance Platform Design + Build compliance platform using 
+graph data structure and Graph Neural Networks 
+Final Exam Module 15: Review Session 
+Final Exam 
+ 
+ Weekly Schedule 
+Schedule Content 
+Chapter 1 
+ 
+Lecture 1 Introduction to Trading System Engineering 
+Week 1 
+• Lecturer introduction + Students self-introduction + Ice-breaking 
+session + Roadmap of the class 
+Week 2 
+• Introduction to trading system engineering 
+Chapter 2 
+ 
+Lecture 2 Equity Trading Engineering 
+Week 3 
+• Equity investments system design 
+Week 4 
+• Build equity investment platform using unsupervised machine 
+learning algorithms 
+Chapter 3 
+ 
+Lecture 3 Derivative Trading Engineering 
+Week 5 
+• Futures and index trading system design 
+Week 6 
+• Options trading system design: pricing, hedging and Greek 
+letters 
+Week 7 
+• Build derivative trading platform using unsupervised machine 
+learning algorithms: kernel density estimation, Monte-Carlo
+
+simulation and mixture-modeling 
+Chapter 4 
+ 
+Lecture 4 Loans and Fintech Products Engineering 
+Week 8 
+• Loans and credit products platform design 
+• State-of-the-art fintech products platform design 
+• Feature engineering for loans, credit products and state-of-
+the-art fintech products 
+Week 9 
+• Build systems for loans and fintech products using supervised 
+machine learning algorithms 
+• Regression-based algorithms: linear regression, ridge 
+regression, elastic net, LASSO, LARS, principal component 
+analysis and state-of-the-art model selection methods 
+Week 10  
+• Decision-tree-based algorithms: decision tree, bootstrap 
+method, random forest and XGBoost 
+Chapter 5 
+ 
+Lecture 5 Forex and Cryptocurrencies Trading Engineering 
+Week 11 
+• Forex and cryptocurrencies trading system design 
+Week 12 
+• Build trading systems for forex and cryptocurrencies using deep 
+learning algorithms 
+Chapter 6 
+ 
+Lecture 6 Compliance Platform Engineering 
+Week 13 
+• Feature engineering using blockchain data 
+• Federal Security Regulations, KYC and AML Compliance Platform 
+Design 
+Week 14  
+• Build compliance platforms using graph data structure and Graph 
+Neural Networks (GNN) 
+Final Exam Week 15  
+• Final Project Due: Build your first 
+investment/trading/fintech/compliance platform. 
+• Review Session 
+• Final Exam 
+ 
+Course Activities 
+1. Activity #1 In-Class Coding Competition 
+This course features engaging in-class coding competitions where students work in teams to solve programming 
+challenges. These competitions are designed to reinforce key concepts from the lectures while encouraging 
+collaboration, problem-solving, and efficient coding practices. Teams compete to develop the most effective and 
+optimized solutions within a limited time, creating a dynamic learning environment that simulates real-world technical 
+teamwork and fast-paced development scenarios. 
+2. Activity #2 Quizzes 
+The course includes three quizzes (in addition to the Final Exam) that assess students’ understanding of core lecture 
+materials. In addition to covering the theoretical and practical topics discussed in class, quiz questions are regularly 
+updated to reflect the latest programming and algorithm questions commonly asked in Silicon Valley and Wall Street 
+technical interviews. This approach helps students strengthen both their conceptual knowledge and their readiness for 
+industry-style technical assessments. 
+3. Activity #3 Final Project and Guided Assignments 
+Students will complete a comprehensive Final Project that integrates the technical skills and concepts learned 
+throughout the course. To support successful completion, the course provides step-by-step guidance through three 
+structured assignments leading up to the final project completion. These assignments involve intensive coding, 
+teamwork, and presentation, allowing students to progressively develop their project while gaining experience in 
+collaborative software development and effectively communicating their technical work on the job market.
+
+Assignment Grading: 
+Three Quizzes 
+Final Exam 
+Projects and Assignments Presentation 
+Coding Competition (Class Participation) 
+Attendance 
+Extra Credit  
+15% 
+35% 
+30%  
+10% 
+10%  
+5% 
+ 
+Graduate Grading Scale:  
+Percentage Range Letter Grade Grade Point Equivalent 
+95.0–100.0% A 4.000 
+90.0–94.9% A- 3.667 
+87.0–89.9% B+ 3.333 
+84.0–86.9% B 3.000 
+80.0–83.9% B- 2.667 
+77.0–79.9% C+ 2.333 
+74.0–76.9% C 2.000 
+70.0–73.9% C- 1.667 
+69.9% and Below F 0.000 
+ 
+ 
+Incomplete Grades 
+An incomplete grade may be reported by the instructor when a student has failed to complete a major component of a 
+required course, such as homework, a quiz or final examination, a term paper, or a laboratory project. Students may 
+make up an incomplete grade by satisfying the requirements of the instructor. Be aware that instructors’ policies on the 
+granting of incomplete grades may vary and that the final decision on an incomplete grade is up to the instructor. 
+Instructors may deny requests for an incomplete grade.  If the missing assignment(s) have not been submitted to the 
+instructor within 30 days from the end of the term in which the course was offered, or the agreed upon due date, the 
+grade entered will reflect the student’s grade in the course for the work completed and the missing assignments 
+receiving no credit toward the final grade. 
+ 
+Generative AI Policy 
+Students are permitted and encouraged to use generative AI tools to support their understanding of course materials and to 
+assist with their final projects. AI tools may be used to clarify concepts, explore ideas, obtain explanations, and support project 
+development. However, students remain responsible for understanding the material, critically evaluating AI-generated 
+outputs, and ensuring the accuracy and quality of their work. AI-generated content should not replace students’ own learning, 
+critical thinking, or independent contributions. Students should also be transparent about their use of generative AI when it 
+has made a substantive contribution to their final projects. 
+ 
+Attendance/Late Work Policy  
+Attendance Policy 
+In each term, students enrolled in on-ground sections are expected to be on campus and attending class beginning with 
+the first day of classes. Students in online sections are expected to log in and participate in class beginning with the first 
+day of classes. 
+ 
+Students who join a class after the first day of class during the university add period, or who are approved for late 
+registration by the instructor and the Graduate School of Engineering, are responsible for all coursework missed prior to 
+enrolling. In the interest of students’ success, the college does not support the arrival of students to class after the
+
+university add deadline. Enrolled students who do not attend class during the first week of a semester risk being dropped 
+from the course. 
+ 
+In cases where an enrolled student cannot arrive to campus by the first day of class due to circumstances beyond their 
+control, it is the student’s responsibility to contact the instructor for approval and notify the Graduate School of 
+Engineering. 
+Students registered in MGEN courses (INFO, CSYE, and DAMG) are allowed a maximum of 2 absences per course, with 3 
+or more absences resulting in an ‘F’ for that course. Course instructors are not expected to make accommodations and 
+students are expected to inform their instructors of any absences in advance of the class. Should a student anticipate 
+being unable to attend 3 or more classes, they should discuss their situation with their Academic Advisor to explore 
+other types of leave and accommodations in accordance with the University’s academic and global entry expectations. 
+Students may be asked to share communications about class absences with their Academic Advisor. If a student is sick 
+long-term or experiences a medical issue that prevents class attendance, it is strongly encouraged that they speak with 
+their Academic Advisor (coe-gradadvising@northeastern.edu) to learn more about the Medical Leave of Absence. 
+International students should review the Office of Global Services webpage to understand their visa compliance 
+requirements. 
+ 
+Teaching Assistants (TAs) or Instructional Assistants (IAs) will be present at each class to collect student attendance. 
+ 
+Absence Because of Religious Beliefs: Any student who is unable, because of their religious beliefs, to attend classes 
+or to participate in any examination, study, or work requirement will be provided with an opportunity to make up such 
+examination, study, or work requirement that they may have missed because of such absence on any particular day, 
+provided that such makeup examination or work does not create an unreasonable burden upon the university. Students 
+should make appropriate arrangements with the instructor in advance of the absence, preferably at least two weeks 
+before the religious observance. The University Policy on Instructional Accommodations for Student Religious 
+Observance can be found at: https://policies.northeastern.edu/policy201/ 
+ 
+Late Work Policy 
+Students must submit assignments by the deadline in the time zone noted in the syllabus. Students must communicate 
+with the faculty prior to the deadline if they anticipate work will be submitted late. Work submitted late without prior 
+communication with faculty will not be graded. 
+ 
+Course Evaluations 
+Student feedback on their learning experience is valuable and helps improve future courses. We encourage all students 
+to complete the course evaluation surveys when they become available.  
+Surveys are distributed at both the midterm mark and the end of the term via email and are completely anonymous and 
+confidential. Any questions about the surveys can be directed to mgen-programs@coe.northeastern.edu  
+ 
+SEIS Student Feedback 
+Students who would like to provide the MGEN unit with anonymous feedback on this particular course, Teaching 
+Assistants, Instructional Assistants, professors, or to provide general feedback regarding their program, may do so using 
+this survey: https://neu.co1.qualtrics.com/jfe/form/SV_cTIAbH7ZRaaw0Ki 
+ 
+Academic Integrity  
+A commitment to the principles of academic integrity is essential to the mission of Northeastern University. The 
+promotion of independent and original scholarship ensures that students derive the most from their educational 
+experience and their pursuit of knowledge. Academic dishonesty violates the most fundamental values of an intellectual 
+community and undermines the achievements of the entire University.
+
+As members of the academic community, students must become familiar with their rights and responsibilities. In each 
+course, they are responsible for knowing the requirements and restrictions regarding research and writing, examinations 
+of whatever kind, collaborative work, the use of study aids, the appropriateness of assistance, and other issues. 
+Students are responsible for learning the conventions of documentation and acknowledgment of sources in their 
+fields. Northeastern University expects students to complete all examinations, tests, papers, creative projects, and 
+assignments of any kind according to the highest ethical standards, as set forth either explicitly or implicitly in this Code 
+or by the direction of instructors.  
+The following is a broad overview, but not an all-encompassing definition, of what constitutes a violation of academic 
+integrity: 
+Cheating: The University defines cheating as using or attempting to use unauthorized materials, information, or study 
+aids in any academic exercise. When completing any academic assignment, a student shall rely on their own mastery of 
+the subject. 
+Fabrication: The University defines fabrication as falsification, misrepresentation, or invention of any information, data, 
+or citation in an academic exercise. 
+Plagiarism: The University defines plagiarism as using as one’s own the words, ideas, data, code, or other original 
+academic material of another without providing proper citation or attribution. Plagiarism can apply to any assignment, 
+either final or drafted copies, and it can occur either accidentally or deliberately. Claiming that one has “forgotten” to 
+document ideas or material taken from another source does not exempt one from plagiarizing. 
+Unauthorized Collaboration: The University defines unauthorized collaboration as instances when students submit 
+individual academic works that are substantially similar to one another. While several students may have the same 
+source material, any analysis, interpretation, or reporting of data required by an assignment must be each individual’s 
+independent work unless the instructor has explicitly granted permission for group work. 
+Participation in Academically Dishonest Activities: The University defines participation in academically dishonest 
+activities as any action taken by a student with the intention of gaining an unfair advantage over other students. 
+Facilitating Academic Dishonesty: The University defines facilitating academic dishonesty as intentionally or knowingly 
+helping or contributing to the violation of any provision of this policy. 
+Please visit https://osccr.sites.northeastern.edu/academic-integrity-policy/ to access the full academic integrity policy. 
+University Health and Counseling Services 
+As a student enrolled in this course, you are fully responsible for assignments, work, and course materials as outlined in 
+this syllabus and in the classroom. Over the course of the semester if you experience any health issues, please contact 
+UHCS.  
+For more information, visit https://www.northeastern.edu/uhcs.  
+Student Accommodations/Disability Access Services (DAS) 
+Northeastern University and the Disability Access Services (DAS) are committed to providing disability services that 
+enable students who qualify under Section 504 of the Rehabilitation Act and the Americans with Disabilities Act 
+Amendments Act (ADAAA) to participate fully in the activities of the university. To receive accommodations, students 
+must provide appropriate documentation as provided by the DAS office.
+
+If the course is conducted in an on-ground (in-person) format, students are expected to attend class physically as 
+scheduled. Professors are not required to provide virtual attendance links unless a student has documented 
+accommodation approved by the Disability Access Services (DAS) office and their Academic Advisor. If a student 
+requires accommodation for remote participation, they must submit a formal request through the Disability Office and 
+coordinate with their Academic Advisor prior to the course start date. 
+For more information, visit https://disabilityaccessservices.sites.northeastern.edu/  
+Office of Global Services 
+As an F-1, J-1, or Study Permit student, you must meet certain obligations in order to maintain lawful nonimmigrant 
+status. Maintaining status is necessary in order to retain eligibility for the benefits of F-1 or J-1 status, such as 
+employment authorization and program extension, and can be crucial to a successful application for a change or 
+adjustment of nonimmigrant status in the future. Failure to maintain your nonimmigrant status can result in serious 
+problems with immigration and could lead to deportation from the U.S. or Canada. 
+ 
+Students must maintain on-ground presence throughout the academic term. At Northeastern, there are four different 
+defined instructional methods: Traditional, Hybrid, Live Cast, and Online. Traditional, Hybrid, and Live Cast courses 
+meet the Visas’ on-ground presence requirements. Online courses do not meet the Visas’ on-ground presence 
+requirements. 
+Students enrolled in Summer courses should adhere to OGS guidelines on maintaining status during the Summer term.  
+For more information please visit, https://international.northeastern.edu/ogs/current-students/understanding-visa-
+requirements/guidelines-on-maintaining-status/  
+Library Services  
+The Northeastern University Library is at the hub of campus intellectual life. Resources include over 900,000 print 
+volumes, 206,500 e-books, and 70,225 electronic journals. 
+For more information and for education specific resources, visit https://library.northeastern.edu Network Campus 
+Library Services: Northeastern University Library Global Campus Portals  
+24/7 Canvas Technical Help  
+For immediate technical support for Canvas, call 617-373-4357 or email help@northeastern.edu 
+Canvas Student Resources:  https://canvas.northeastern.edu/student-resources/  
+ 
+For assistance with my Northeastern e-mail, and basic technical support:  
+Visit ITS at https://its.northeastern.edu  
+Email: help@northeastern.edu  
+ITS Customer Service Desk: 617-373-4357 
+Belonging at Northeastern 
+Fostering a community of belonging is essential to the advancement of Northeastern University’s mission of teaching 
+and research. Our university is stronger as a result of the varied backgrounds, experiences, and perspectives that all 
+members of our global community bring to the pursuit of knowledge. Embracing this pluralism is not the work of one 
+office, department, or academic unit. It is a shared responsibility that spans disciplines and boundaries. By harnessing 
+the power of our differences, we will continue to light the path to bold new ideas and life-changing discoveries. For more 
+information, please visit https://belonging.northeastern.edu/
+
+Title IX  
+Northeastern University complies with federal, state, and provincial civil rights laws and prohibits discrimination within 
+any of its programs, activities, and services in accordance with Title VI of the Civil Rights Act of 1964, Section 504 of the 
+Rehabilitation Act of 1973, Title IX of the Education Amendments Act of 1972, Age Discrimination Act of 1975, U.S. 
+Department of Homeland Security Regulation 6 C.F.F. Part 19, and other applicable civil rights laws and regulations. 
+In case of an emergency, please call 911. 
+Please visit https://ouec.northeastern.edu/services/ for a complete list of reporting options and resources both on- 
+and off-campus.
+

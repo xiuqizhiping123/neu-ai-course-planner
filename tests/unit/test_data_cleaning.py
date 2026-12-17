@@ -2,7 +2,7 @@ import hashlib
 import json
 from pathlib import Path
 
-from scripts.data_cleaning import clean_snapshot, parse_rule
+from scripts.data_cleaning import CatalogHTML, clean_snapshot, extract_program, parse_rule
 
 
 def test_flat_rule_preserves_grade_and_concurrent_enrollment():
@@ -33,6 +33,50 @@ def test_ambiguous_rule_preserves_text_for_review():
         "expression": None,
     }
     assert parse_rule([])["status"] == "none"
+
+
+def test_canadian_options_preserve_required_courses_and_listed_electives():
+    page = CatalogHTML("""
+        2026-2027 Edition
+        <div id="programrequirementstextcontainer">
+            <h2>Core Requirements</h2>
+            <p>INFO 5100 and INFO 5101 | Application Engineering and Lab | 4</p>
+            <h3>Project Option</h3>
+            <p>INFO 7945 | Master's Project | 4</p>
+            <p>Complete 12 semester hours of INFO courses from the electives course list below. | 12</p>
+            <p>Complete 12 semester hours from the electives course list below. | 12</p>
+            <h3>Thesis Option</h3>
+            <p>INFO 7945 | Master's Project | 4</p>
+            <p>INFO 7990 | Thesis | 4</p>
+            <p>Complete 8 semester hours of INFO courses from the electives course list below. | 8</p>
+            <p>Complete 12 semester hours from the electives course list below. | 12</p>
+            <h2>Electives</h2>
+            <p>INFO 6250 and INFO 6251 | Web Development Tools and Lab</p>
+            <p>TELE 6300 | Communication and Network Security</p>
+            <h2>Program Credit/GPA Requirements</h2><p>32 total semester hours required</p>
+        </div>
+    """)
+    courses = {
+        code: {"course_code": code, "credits_min": hours, "credits_max": hours}
+        for code, hours in (("INFO 5100", 4), ("INFO 5101", 0))
+    }
+    (project, thesis), _ = extract_program(
+        page, {"path": "catalog/ms-is-toronto.html", "url": "https://example.invalid"},
+        courses,
+    )
+    assert project["program_id"] == "ms-is-toronto-project"
+    assert project["electives"]["minimum_credits_by_subject"] == {"INFO": 12}
+    assert thesis["program_id"] == "ms-is-toronto-thesis"
+    assert thesis["required_courses"][-2:] == [
+        {"course_code": "INFO 7945", "credits": 4}, {"course_code": "INFO 7990", "credits": 4},
+    ]
+    assert thesis["electives"] == {
+        "minimum_credits": 20,
+        "minimum_credits_by_subject": {"INFO": 8},
+        "subjects": [],
+        "excluded_courses": [],
+        "included_courses": ["INFO 6250", "INFO 6251", "TELE 6300"],
+    }
 
 
 def test_clean_snapshot_joins_banner_faculty_by_term_and_crn(tmp_path: Path):

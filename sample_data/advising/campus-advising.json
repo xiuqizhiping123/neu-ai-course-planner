@@ -1,0 +1,98 @@
+{
+  "entry_terms": {
+    "202730": {
+      "ms-ses-boston": {
+        "required_courses": ["CSYE 6200"],
+        "recommended_electives": ["CSYE 7280", "DAMG 6210", "INFO 6105", "INFO 6150"],
+        "recommended_after_first_term": ["CSYE 7230", "INFO 6205"],
+        "registration_note": "If a schedule works only with an Online section, treat it as provisional pending campus advising confirmation.",
+        "source_pdf": "docs/ses-welcome.pdf",
+        "source_url": "https://coe.northeastern.edu/wp-content/uploads/pdfs/coe/gse/registration/ses-welcome.pdf"
+      },
+      "ms-ses-arlington": {
+        "required_courses": ["CSYE 6200"],
+        "recommended_electives": ["INFO 6150", "INFO 6215", "INFO 6255", "DAMG 6210"],
+        "recommended_after_first_term": ["CSYE 7230", "INFO 6205"],
+        "recommended_section_methods": {
+          "DAMG 6210": "Synchronous Online"
+        },
+        "source_pdf": "docs/ses-welcome-arlington.pdf",
+        "source_url": "https://coe.northeastern.edu/wp-content/uploads/pdfs/coe/gse/registration/ses-welcome-arlington.pdf"
+      },
+      "ms-ses-toronto": {
+        "required_courses": ["CSYE 6200"],
+        "recommended_electives": ["DAMG 6210", "INFO 6150", "INFO 6255"],
+        "recommended_after_first_term": ["CSYE 7230", "INFO 6205"],
+        "recommended_section_methods": {
+          "INFO 6255": "Synchronous Online"
+        },
+        "source_pdf": "docs/ses-welcome-toronto.pdf",
+        "source_url": "https://coe.northeastern.edu/wp-content/uploads/pdfs/coe/gse/registration/ses-welcome-toronto.pdf"
+      },
+      "ms-is-boston": {
+        "required_courses": ["INFO 5100", "INFO 5101"],
+        "recommended_electives": ["INFO 6105", "INFO 6150", "INFO 6245", "INFO 6255", "DAMG 6210", "CSYE 7280"],
+        "source_pdf": "docs/info-welcome.pdf",
+        "source_url": "https://coe.northeastern.edu/wp-content/uploads/pdfs/coe/gse/registration/info-welcome.pdf"
+      },
+      "ms-is-miami": {
+        "required_courses": ["INFO 5100", "INFO 5101"],
+        "recommended_electives": ["CSYE 7230"],
+        "recommended_section_methods": {
+          "CSYE 7230": "Synchronous Online"
+        },
+        "source_pdf": "docs/info-welcome-miami.pdf",
+        "source_url": "https://coe.northeastern.edu/wp-content/uploads/pdfs/coe/gse/registration/info-welcome-miami.pdf"
+      },
+      "ms-is-portland": {
+        "required_courses": ["INFO 5100", "INFO 5101"],
+        "recommended_electives": ["INFO 6215", "INFO 6255", "INFO 7375", "DAMG 6210"],
+        "recommended_section_methods": {
+          "INFO 6255": "Synchronous Online",
+          "INFO 7375": "Livecast",
+          "DAMG 6210": "Synchronous Online"
+        },
+        "recommended_section_topics": {
+          "INFO 7375": "Architecting Enterprise AI Systems"
+        },
+        "source_pdf": "docs/info-welcome-portland.pdf",
+        "source_url": "https://coe.northeastern.edu/wp-content/uploads/pdfs/coe/gse/registration/info-welcome-portland.pdf"
+      },
+      "ms-is-seattle": {
+        "required_courses": ["INFO 5100", "INFO 5101"],
+        "recommended_electives": ["INFO 6105", "INFO 6150", "INFO 6215", "INFO 6255", "DAMG 6210"],
+        "recommended_section_methods": {
+          "INFO 6255": "Synchronous Online",
+          "DAMG 6210": "Synchronous Online"
+        },
+        "source_pdf": "docs/info-welcome-seattle.pdf",
+        "source_url": "https://coe.northeastern.edu/wp-content/uploads/pdfs/coe/gse/registration/info-welcome-seattle.pdf"
+      },
+      "ms-is-silicon-valley": {
+        "required_courses": ["INFO 5100", "INFO 5101"],
+        "recommended_electives": ["INFO 6105", "INFO 6215", "INFO 6255", "DAMG 6210"],
+        "recommended_section_methods": {
+          "INFO 6255": "Synchronous Online",
+          "DAMG 6210": "Synchronous Online"
+        },
+        "source_pdf": "docs/info-welcome-silicon.pdf",
+        "source_url": "https://coe.northeastern.edu/wp-content/uploads/pdfs/coe/gse/registration/info-welcome-silicon.pdf"
+      },
+      "ms-is-toronto": {
+        "required_courses": ["INFO 5100", "INFO 5101"],
+        "recommended_electives": ["INFO 6150", "INFO 6215", "INFO 6255", "DAMG 6210"],
+        "recommended_section_methods": {
+          "INFO 6255": "Synchronous Online"
+        },
+        "source_pdf": "docs/info-welcome-toronto.pdf",
+        "source_url": "https://coe.northeastern.edu/wp-content/uploads/pdfs/coe/gse/registration/info-welcome-toronto.pdf"
+      },
+      "ms-is-vancouver": {
+        "required_courses": ["INFO 5100", "INFO 5101"],
+        "recommended_electives": ["INFO 6105", "INFO 6150", "INFO 6215"],
+        "source_pdf": "docs/info-welcome-vancouver.pdf",
+        "source_url": "https://coe.northeastern.edu/wp-content/uploads/pdfs/coe/gse/registration/info-welcome-vancouver.pdf"
+      }
+    }
+  }
+}

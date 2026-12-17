@@ -1,0 +1,598 @@
+Page | 1 
+ 
+  CSYE 7374: Cryptography and Cybersecurity 
+Spring 2027 
+ 
+Course Information  
+Course Title: Cryptography and Cybersecurity 
+Course Number: CSYE 7374  
+Term and Year: Spring 2027 
+Credit Hour: 4 SH 
+CRN: 42112 
+Course Format: Classroom 
+ 
+Instructor Information  
+Full Name: Robin Hillyard 
+Email Address: r.hillyard@northeastern.edu 
+Office Hours: TBD 
+ 
+Instructor Biography 
+Associate Teaching Professor Robin Hillyard has been teaching in the College of Engineering at Northeastern 
+University since 2015. Before that, he enjoyed a long and successful career in software development and 
+consulting. He has served in every capacity from Chairman/President on down—in startups and more 
+established companies—and in many industries: financial, healthcare, eCommerce, and computer-aided design. 
+Throughout this time, he was an innovator, especially in the areas of unit testing and agile development. He 
+wrote his first program in 1968, and it worked first time (an accomplishment in those days!). His undergraduate 
+degree was in Engineering Science at the University of Oxford (1st class honours) with a specialty in control 
+engineering. Switching to the “other” place, he received his Ph.D. in Computer Science in 1978 from the 
+University of Cambridge, with a dissertation on dimensions and tolerances in computer-aided design. Always 
+fascinated by the expressiveness of computer languages for solving problems, Dr. Hillyard has become proficient 
+in a wide range of languages, from assembly language, BCPL, Algol68, Fortran, C, Perl, Java, to Scala, and many 
+others. Having developed perhaps the world’s first object-relational database, he has previously taught 
+relational databases at the Khoury College of Computer Sciences. He has a patent concerning the use of reactive 
+programming for healthcare information systems. Most recently, he has been involved with “big data” using 
+Spark and Scala for the recognition of gaps in (health) care. Other classes taught: CSYE 7200 (Big Data System 
+Engineering with Scala), INFO 6205 (Program Structure and Algorithms). Dr. Hillyard is the author of a textbook 
+designed specifically for INFO 6205: Data Structures, Algorithms, and Invariants: A Practical Guide (First Edition). 
+This comes with an online repository (Java and Python) to provide examples and exercises. 
+Teaching Assistant Information 
+Full Name: TBD 
+Email Address: TBD 
+Office Hours: TBD
+
+Page | 2 
+ 
+Course Prerequisites  
+None 
+Course Description  
+Cryptography is the mathematical core of cybersecurity, but most real-world breaches happen around the cryptography 
+rather than through it: in access control, configuration, dependencies, and the people who use systems. This course covers 
+both. We begin with the foundations: what we are protecting, from whom, and the number theory that makes modern 
+cryptography possible. We then study the primitives (hash functions, symmetric and asymmetric encryption, key exchange, 
+and digital signatures), implementing many of them ourselves so that we understand not just how they work but how they 
+fail. 
+From there we move to the protocols and practices that put cryptography to work: certificates and TLS, authentication and 
+identity, application security, the software supply chain, security testing, and privacy regulation such as HIPAA and GDPR. 
+Along the way, and as time permits, we look at the frontier: post-quantum cryptography, zero-knowledge proofs, 
+cryptographic voting, computing on encrypted data, and blockchain. 
+The course is hands-on, with frequent in-class exercises, a series of assignments, and a team project that occupies the final 
+four weeks. Examples and the course repository use Scala (no prior experience with Scala is required), but students may use 
+the language of their choice for assignments. 
+Course Learning Outcomes 
+By the end of the course, students will be able to: 
+• Explain the core cryptographic primitives (hash functions, MACs, symmetric and asymmetric encryption, key 
+exchange, and digital signatures) and choose the right one for a given security goal. 
+• Implement classic algorithms such as Vigenère, Diffie–Hellman–Merkle, RSA, and Merkle–Damgård hashing, and 
+demonstrate how and why insecure variants fail. 
+• Use standard cryptographic libraries (JCA, BouncyCastle) correctly, and recognize the common mistakes catalogued 
+by OWASP. 
+• Analyze a system’s security: identify assets and threats, assess risk, and evaluate applications and their 
+dependencies against current vulnerability classes. 
+• Understand the limits of current techniques, including the threat posed by quantum computing, and the capabilities 
+of advanced techniques such as zero-knowledge proofs and homomorphic encryption. 
+• Design, build, and test a security-focused system as part of a team. 
+Required Tools and Course Textbooks.  
+Strongly Recommended 
+• David Wong, Real-World Cryptography (Manning, 2021). 
+Recommended 
+• Jean-Philippe Aumasson, Serious Cryptography, 2nd edition (No Starch Press, 2024). 
+• Ross Anderson, Security Engineering, 3rd edition (Wiley, 2020). 
+• OWASP Top 10:2025, https://owasp.org/Top10/2025/ 
+Suggested Software 
+• A current JDK, Scala 3, and sbt or Scala CLI; IntelliJ IDEA is recommended. 
+• Course repository: https://github.com/rchillyard/CSYE7374. Students should clone it and run the smoke test 
+described in its README before the first class.
+
+Page | 3 
+ 
+What Is This Class All About? 
+It’s about one of the most important, but fun, aspects of information technology. 
+We will take a practical approach; that’s to say, we will treat the subject matter with an “engineering” mindset. We will 
+get a little mathematical where it’s appropriate, because the foundation of everything we cover is, essentially, 
+mathematics. And we will spend as much time asking how things break as how they work: you cannot defend a system if 
+you don’t understand how it can be attacked. 
+“Knowledge is power,” but secret knowledge is much more powerful than general knowledge. 
+Background 
+Privacy and cybersecurity remain among the pressing issues of the day. Data breaches and ransomware attacks regularly 
+disrupt hospitals, utilities, businesses, and governments, and attacks on critical infrastructure such as power grids are no 
+longer hypothetical. Elections, too, have become a focus of concern about hacking and tampering, which is one reason this 
+course looks at how cryptography can make voting verifiable. 
+At the same time, the threat is changing shape. The most common weaknesses in today’s applications are not broken 
+ciphers but broken access control, misconfiguration, and vulnerable dependencies; a single flaw in a widely used library 
+such as Log4j can expose thousands of systems at once. Looking further ahead, large-scale quantum computers would break 
+much of today’s public-key cryptography, and standards bodies have already published post-quantum replacements that 
+organizations are beginning to adopt. 
+People expect their personal information to be protected, and laws such as HIPAA in the U.S. and GDPR in the E.U. require 
+it. Yet the weak link in nearly every attack is a human. There is general agreement in the IT industry that the best defense 
+is to engineer systems that protect themselves, so that the actions of careless or malicious people cannot easily 
+compromise them. Whether your focus is data, application development, or QA testing, this class will help you build that 
+kind of system: securing applications and data at rest and in transit, choosing and using cryptography correctly, and testing 
+that what you have built actually meets its security requirements. 
+Course Structure 
+The course is organized into six modules, lettered A to F, plus a team project (P). Lessons are numbered within their 
+module (A1, A2, …). The schedule below gives the planned teaching order. Classes 1–18 cover the core lessons; classes 19–
+26 are reserved for the team project, the first two of which may be used for optional lessons. 
+Key: ○ optional lesson, taught as time permits; † lesson that may be shortened or omitted where the topic is covered by 
+another course in the program. 
+Class Lesson Topics Work 
+1 A1 Security foundations and 
+threat modeling † 
+Confidentiality, integrity, availability; assets, 
+vulnerabilities, impact, controls; attacker 
+models; STRIDE 
+ 
+2 A2 History and classical 
+ciphers 
+Caesar, Vigenère, Enigma; Kerckhoffs’s 
+principle; one-time pad; perfect secrecy 
+Assignment 1
+
+Page | 4 
+ 
+Class Lesson Topics Work 
+3 A3 Number theory and hard 
+problems 
+Modular arithmetic, primes, Euler’s theorem, 
+primitive roots; factoring and discrete 
+logarithms; one-way and trapdoor functions 
+Assignment 2 
+4 B1 Hash functions and MACs Merkle–Damgård, Davies–Meyer, length 
+extension; SHA-2 and SHA-3; password 
+hashing; HMAC 
+Assignment 3 
+5 B2 AES and authenticated 
+encryption 
+Block ciphers, modes (ECB, CBC, CTR, GCM); 
+ChaCha20-Poly1305; nonce misuse 
+ 
+6 B3 Randomness Entropy, CSPRNGs, operating-system sources; 
+famous failures 
+Assignment 4 
+7 C1 Key exchange and public-
+key encryption 
+Diffie–Hellman–Merkle; elliptic curves and 
+ECDH; RSA and OAEP; hybrid encryption and 
+ECIES 
+Assignment 5; 
+RSA quiz 
+8 C2 Digital signatures RSA-PSS, ECDSA, EdDSA; nonce-reuse failures Assignment 6 
+9 C3 Post-quantum 
+cryptography 
+Shor’s and Grover’s algorithms; lattices and 
+LWE; ML-KEM and ML-DSA; migration 
+ 
+10 D1 PKI and TLS 1.3 † X.509 certificates, certificate authorities, 
+Certificate Transparency; the TLS 1.3 
+handshake 
+ 
+11 D2 Authentication and 
+identity † 
+Passwords, MFA, passkeys/WebAuthn; OAuth 
+2.0 and OpenID Connect; Kerberos 
+ 
+12 E1 Web application security 
+† / P1 Project kickoff 
+OWASP Top 10:2025; access control, 
+misconfiguration, injection; teams and 
+project proposals 
+Assignment 7 
+13 E2 Software supply chain Dependencies and SBOMs; signed artifacts; 
+Log4Shell and the xz backdoor 
+Assignment 8 
+14 E3 Security testing and 
+ethics † 
+SAST and DAST, fuzzing, code review; 
+penetration-testing scope, authorization, 
+responsible disclosure 
+ 
+15 E4 Crypto in code and key 
+management 
+JCA and BouncyCastle; common crypto 
+failures; key storage, rotation, and secrets 
+management
+
+Page | 5 
+ 
+Class Lesson Topics Work 
+16 E5 Privacy engineering and 
+regulation † 
+HIPAA and GDPR; anonymization and re-
+identification; k-anonymity; differential 
+privacy 
+ 
+17 F1 Zero-knowledge proofs 
+and voting 
+Interactive proofs, Schnorr, Fiat–Shamir; 
+homomorphic tallying, mix-nets, end-to-end 
+verifiable voting 
+ 
+18 F2 Computing on encrypted 
+data 
+Partially and fully homomorphic encryption; 
+pseudo-homomorphic encryption; secure 
+multi-party computation and garbled circuits 
+ 
+19–20 Up to two of: F3 Blockchain 
+○ †; D3 Secure messaging ○; 
+E6 AI security ○ 
+Merkle trees and consensus; Signal’s X3DH 
+and double ratchet; OWASP’s LLM risks and 
+prompt injection 
+Assignment 9 
+(with F3) 
+21–24 P2 Design review (around 
+class 22); project work 
+  
+25–26 P3 Final presentations   
+Modules 
+Module A: Foundations 
+What security means, how cryptography began, and the mathematics that modern cryptography rests on. 
+By the end of this module, you will be able to: 
+• Describe a system’s security goals and threats using a simple threat model. 
+• Break a Vigenère cipher, and explain why classical ciphers fail and what perfect secrecy requires. 
+• Use modular arithmetic, and explain why factoring and discrete logarithms are believed hard while their inverses are 
+easy. 
+Module B: Symmetric cryptography 
+The workhorses of practical cryptography: hashing, message authentication, and symmetric encryption, along with the 
+randomness they depend on. 
+By the end of this module, you will be able to: 
+• Explain how hash functions are constructed, and demonstrate a length-extension attack. 
+• Choose an appropriate cipher mode, and explain why authenticated encryption is the default. 
+• Obtain cryptographically secure random data, and show why ordinary random-number generators are unsafe for keys. 
+Module C: Asymmetric cryptography 
+Public-key cryptography, from key exchange to signatures, and the coming transition to quantum-resistant algorithms.
+
+Page | 6 
+ 
+By the end of this module, you will be able to: 
+• Implement Diffie–Hellman–Merkle and RSA, and explain the role of parameter choice. 
+• Use hybrid encryption and digital signatures correctly with standard libraries. 
+• Explain the threat quantum computing poses, and the post-quantum standards designed to meet it. 
+Module D: Protocols and identity 
+How cryptographic primitives are combined into the protocols that secure the internet and establish who is who. 
+By the end of this module, you will be able to: 
+• Explain how certificates and certificate authorities establish trust, and how TLS 1.3 protects connections. 
+• Compare authentication methods, from passwords to passkeys, and explain how OAuth 2.0 and OpenID Connect 
+delegate identity. 
+• Create a key pair, obtain a certificate for it, and find the public keys of others. 
+Module E: Security engineering 
+Building and testing secure applications in practice, and the legal and ethical context in which that happens. 
+By the end of this module, you will be able to: 
+• Identify and exploit common vulnerabilities in a deliberately vulnerable application, and explain how to prevent 
+them. 
+• Audit a project’s dependencies, and explain the risks of the software supply chain. 
+• Plan security testing, including fuzzing and static and dynamic analysis, within legal and ethical limits. 
+• Design a system that handles sensitive data in compliance with regulations such as HIPAA. 
+Module F: Advanced topics 
+Techniques at the frontier, several of which are moving rapidly into practice. 
+By the end of this module, you will be able to: 
+• Explain how a zero-knowledge proof convinces a verifier without revealing a secret. 
+• Describe how cryptography can make elections verifiable while keeping ballots secret. 
+• Explain what homomorphic encryption makes possible, and its current limitations. 
+Module P: Team project 
+Teams of two or three students design, build, and test a system that protects information, applying the techniques of the 
+course. 
+By the end of this module, you will be able to: 
+• Produce a threat model and security design for a real system. 
+• Implement and test the system as a team, and present the results. 
+Assignments 
+Assignments are hands-on and typically involve completing and testing code in the course repository. Further exercises for 
+lessons without an assignment below are to be developed.
+
+Page | 7 
+ 
+Assignment Lesson Description 
+1 A2 Decrypt a Vigenère ciphertext using the clues provided. 
+2 A3 Benchmark primality testing (sieve, Miller–Rabin, BigInteger) and the cost of 
+computing versus verifying a discrete logarithm, across increasing bit 
+lengths. 
+3 B1 Recover a message through an invertible compression function; implement 
+Davies–Meyer; forge a MAC with a length-extension attack. 
+4 B3 Read n bits of randomness from the operating system; recover the state of 
+java.util.Random and predict its output. 
+5 C1 Implement Diffie–Hellman–Merkle; explore primitive roots and small 
+subgroups. 
+RSA quiz C1 In class (about 30 minutes): complete the RSA implementation, then choose 
+and justify your own parameters. 
+6 C2 Sign a document and verify the signature; encrypt a document that only the 
+instructor can decrypt, using hybrid encryption and the instructor’s 
+certificate. 
+7 E1 Find and report vulnerabilities in OWASP Juice Shop, running locally, using 
+OWASP ZAP. 
+8 E2 Audit the dependencies of a real project, and recommend remediations. 
+9 ○ F3 Mine a block by finding a nonce for a given difficulty; measure how the work 
+grows with difficulty. 
+Team Project 
+In teams of two or three, students design and build an information-protection system of their choice, such as a secure 
+platform for delivering sensitive data to devices that cannot be trusted over public networks. Teams form and propose 
+projects at the kickoff (class 12), so they can choose topics while later lessons are still in progress. The final four weeks are 
+devoted to the project. 
+Deliverables: a project proposal with a threat model; a design review (around class 22); the code, with tests; a short 
+security-testing report; and a final presentation (classes 25–26).
+
+Page | 8 
+ 
+Assessment 
+[Weights to be confirmed.] 
+Component Weight 
+Assignments [40%] 
+Quizzes [15%] 
+Team project [40%] 
+Participation [5%] 
+Course Policies 
+Use of generative AI 
+You are strongly encouraged to use AI tools to help you learn, for example, to explain a concept or help debug code. Any 
+use of AI in assignments must be disclosed in a short note with your submission. Be aware that AI tools frequently produce 
+cryptographic code with subtle flaws; learning to spot them is part of this course. Exams will not allow the use of AI in 
+written or MCQ questions. Coding questions will allow AI. 
+Ethical conduct 
+Security testing may only be carried out against systems you own or are explicitly authorized to test, such as the 
+deliberately vulnerable applications used in this course. Probing any other system, even out of curiosity, may be illegal and 
+will be treated as a serious breach of conduct. 
+Assignment Grading 
+• Attendance – 4% 
+• Participation – 4% 
+• Assignments – 20% 
+• Quizzes – 10% 
+• Midterm Exam – 17% 
+• Final Exam – 23%  
+• Team Project – 22% 
+ 
+ 
+Grading Scale 
+ 
+Percentage Range Letter Grade Grade Point Equivalent 
+95.0–100.0% A 4.000 
+90.0–94.9% A- 3.667
+
+Page | 9 
+ 
+87.0–89.9% B+ 3.333 
+84.0–86.9% B 3.000 
+80.0–83.9% B- 2.667 
+77.0–79.9% C+ 2.333 
+74.0–76.9% C 2.000 
+70.0–73.9% C- 1.667 
+69.9% and Below F 0.000 
+ 
+Incomplete Grades 
+ 
+An incomplete grade may be reported by the instructor when a student has failed to complete a major 
+component of a required course, such as homework, a quiz or final examination, a term paper, or a 
+laboratory project. Students may make up an incomplete grade by satisfying the requirements of the 
+instructor. Be aware that instructors’ policies on the granting of incomplete grades may vary and that 
+the final decision on an incomplete grade is up to the instructor. Instructors may deny requests for an 
+incomplete grade.  If the missing assignment(s) have not been submitted to the instructor within 30 
+days from the end of the term in which the course was offered, or the agreed upon due date, the grade 
+entered will reflect the student’s grade in the course for the work completed and the missing 
+assignments receiving no credit toward the final grade. 
+ 
+Attendance/Late Work Policy  
+Attendance Policy 
+In each term, students enrolled in on-ground sections are expected to be on campus and attending 
+class beginning with the first day of classes. Students in online sections are expected to log in and 
+participate in class beginning with the first day of classes. 
+Students who join a class after the first day of class during the university add period, or who are 
+approved for late registration by the instructor and the Graduate School of Engineering, are responsible 
+for all coursework missed prior to enrolling. In the interest of students’ success, the college does not 
+support the arrival of students to class after the university add deadline. Enrolled students who do not 
+attend class during the first week of a semester risk being dropped from the course. 
+In cases where an enrolled student cannot arrive to campus by the first day of class due to 
+circumstances beyond their control, it is the student’s responsibility to contact the instructor for 
+approval and notify the Graduate School of Engineering.
+
+Page | 10 
+ 
+Students registered in SEIS courses (INFO, CSYE, and DAMG) are allowed a maximum of 2 absences 
+per course, with 3 or more absences resulting in an ‘F’ for that course. Course instructors are not 
+expected to make accommodations, and students are expected to inform their instructors of any 
+absences in advance of the class. Should a student anticipate being unable to attend 3 or more classes, 
+they should discuss their situation with their Academic Advisor to explore other types of leave and 
+accommodations in accordance with the University’s academic and global entry expectations. Students 
+may be asked to share communications about class absences with their Academic Advisor. If a student 
+is sick long-term or experiences a medical issue that prevents class attendance, it is strongly 
+encouraged that they speak with their Academic Advisor (coe-gradadvising@northeastern.edu) to learn 
+more about the Medical Leave of Absence. International students should review the Office of Global 
+Services webpage to understand their visa compliance requirements. 
+Teaching Assistants (TAs) or Instructional Assistants (IAs) will be present at each class to collect 
+student attendance. 
+Late Work Policy 
+Students must submit assignments by the deadline in the time zone noted in the syllabus. Students 
+must communicate with the faculty prior to the deadline if they anticipate work will be submitted late. 
+Work submitted late without prior communication with faculty will not be graded.  
+Absence Because of Religious Beliefs 
+Any student who is unable, because of their religious beliefs, to attend classes or to participate in any 
+examination, study, or work requirement will be provided with an opportunity to make up such 
+examination, study, or work requirement that they may have missed because of such absence on any 
+particular day, provided that such makeup examination or work does not create an unreasonable 
+burden upon the university. Students should make appropriate arrangements with the instructor in 
+advance of the absence, preferably at least two weeks before the religious observance. The University 
+Policy on Instructional Accommodations for Student Religious Observance can be found at: 
+https://policies.northeastern.edu/policy201/ 
+A student seeking an accommodation under this policy must provide a written request to the student’s 
+faculty member: (i) within 14 calendar days from the first day of classes of the academic semester in 
+which the student is requesting accommodations and (ii) identifying the specific dates the student 
+requests accommodations. 
+If a student is requesting religious accommodations for multiple classes, the student must submit a 
+written request to each of their faculty members.  
+The faculty member will evaluate and respond to all requests to reasonably accommodate a student 
+and may require the student to provide additional information about the request. The faculty member 
+may consult with the Dean for Cultural and Spiritual Life or other appropriate University officials in 
+evaluating the student’s accommodation request. The faculty member may deny an accommodation 
+request if it results in the fundamental alteration of the nature or operation of the academic program or
+
+Page | 11 
+ 
+course or creates an undue hardship. The faculty member will provide the student with a written 
+decision regarding the accommodation request.      
+Appeals Procedures: A student may appeal a decision made by the faculty member under this policy by 
+submitting the appeal in writing to the Office of the Dean of the respective school or college of the class 
+the student is seeking accommodations no later than five (5) calendars after the faculty member’s 
+decision on the requested accommodation.  The decision of the Dean or designee will be final. 
+ 
+Course Evaluations 
+Student feedback on their learning experience is valuable and helps improve future courses. We 
+encourage all students to complete the course evaluation surveys when they become available.  
+ 
+Surveys are distributed at both the midterm mark and the end of the term via email and are completely 
+anonymous and confidential. Any questions about the surveys can be directed to SEIS-
+programs@coe.northeastern.edu  
+ 
+SEIS Student Feedback 
+Students who would like to provide the SEIS unit with anonymous feedback on this particular course, 
+Teaching Assistants, Instructional Assistants, professors, or to provide general feedback regarding their 
+program, may do so using this survey: https://neu.co1.qualtrics.com/jfe/form/SV_cTIAbH7ZRaaw0Ki  
+ 
+Academic Integrity  
+A commitment to the principles of academic integrity is essential to the mission of Northeastern 
+University. The promotion of independent and original scholarship ensures that students derive the 
+most from their educational experience and their pursuit of knowledge. Academic dishonesty violates 
+the most fundamental values of an intellectual community and undermines the achievements of the 
+entire University. 
+ 
+As members of the academic community, students must become familiar with their rights and 
+responsibilities. In each course, they are responsible for knowing the requirements and restrictions 
+regarding research and writing, examinations of whatever kind, collaborative work, the use of study 
+aids, the appropriateness of assistance, and other issues. Students are responsible for learning 
+the conventions of documentation and acknowledgment of sources in their fields. Northeastern 
+University expects students to complete all examinations, tests, papers, creative projects, and 
+assignments of any kind according to the highest ethical standards, as set forth either explicitly or 
+implicitly in this Code or by the direction of instructors.  
+ 
+The following is a broad overview, but not an all-encompassing definition, of what constitutes a violation 
+of academic integrity:
+
+Page | 12 
+ 
+Cheating: The University defines cheating as using or attempting to use unauthorized materials, 
+information, or study aids in any academic exercise. When completing any academic assignment, a 
+student shall rely on their own mastery of the subject. 
+ 
+Fabrication: The University defines fabrication as falsification, misrepresentation, or invention of any 
+information, data, or citation in an academic exercise. 
+ 
+Plagiarism: The University defines plagiarism as using as one’s own the words, ideas, data, code, or 
+other original academic material of another without providing proper citation or attribution. Plagiarism 
+can apply to any assignment, either final or drafted copies, and it can occur either accidentally or 
+deliberately. Claiming that one has “forgotten” to document ideas or material taken from another source 
+does not exempt one from plagiarizing. 
+ 
+Unauthorized Collaboration: The University defines unauthorized collaboration as instances when 
+students submit individual academic works that are substantially similar to one another. While several 
+students may have the same source material, any analysis, interpretation, or reporting of data required 
+by an assignment must be each individual’s independent work unless the instructor has explicitly 
+granted permission for group work. 
+ 
+Participation in Academically Dishonest Activities: The University defines participation in academically 
+dishonest activities as any action taken by a student with the intention of gaining an unfair advantage 
+over other students. 
+ 
+Facilitating Academic Dishonesty: The University defines facilitating academic dishonesty as 
+intentionally or knowingly helping or contributing to the violation of any provision of this policy. 
+ 
+Please visit https://osccr.sites.northeastern.edu/academic-integrity-policy/ to access the full academic 
+integrity policy. 
+ 
+University Health and Counseling Services 
+As a student enrolled in this course, you are fully responsible for assignments, work, and course 
+materials as outlined in this syllabus and in the classroom. Over the course of the semester if you 
+experience any health issues, please contact UHCS.  
+ 
+For more information, visit https://www.northeastern.edu/uhcs.  
+ 
+Student Accommodations/Disability Access Services (DAS) 
+Northeastern University and Disability Access Services (DAS) are committed to providing disability 
+services that enable students who qualify under Section 504 of the REHABILITATION ACT and THE 
+AMERICANS WITH DISABILITIES ACT AMENDMENTS ACT (ADAAA) to participate fully in the activities 
+of the university. To receive accommodations through DAS, students must provide documentation of a
+
+Page | 13 
+ 
+disability that demonstrates a current substantial limitation. Accommodations are approved based on a 
+review of the information that is submitted and reviews are done on a case-by-case basis. 
+If the course is conducted in an on-ground (in-person) format, students are expected to attend class 
+physically as scheduled. Professors are not required to provide virtual attendance links unless a 
+student has documented accommodation approved by the Disability Access Services (DAS) office 
+and their Academic Advisor. If a student requires accommodation for remote participation, they must 
+submit a formal request through the Disability Office and coordinate with their Academic Advisor 
+prior to the course start date. 
+For more information, visit https://disabilityaccessservices.sites.northeastern.edu/  
+ 
+Office of Global Services 
+As an F-1, J-1, or Study Permit student, you must meet certain obligations in order to maintain lawful 
+nonimmigrant status. Maintaining status is necessary in order to retain eligibility for the benefits of F-1 
+or J-1 status, such as employment authorization and program extension, and can be crucial to a 
+successful application for a change or adjustment of nonimmigrant status in the future. Failure to 
+maintain your nonimmigrant status can result in serious problems with immigration and could lead to 
+deportation from the U.S. or Canada. 
+ 
+Students must maintain on-ground presence throughout the academic term. At Northeastern, there are 
+four different defined instructional methods: Traditional, Hybrid, Live Cast, and Online. Traditional, 
+Hybrid, and Live Cast courses meet the Visas’ on-ground presence requirements. Online courses do 
+not meet the Visas’ on-ground presence requirements. 
+ 
+Students enrolled in Summer courses should adhere to OGS guidelines on maintaining status during 
+the Summer term.  
+ 
+For more information please visit, https://international.northeastern.edu/ogs/current-
+students/understanding-visa-requirements/guidelines-on-maintaining-status/  
+ 
+Library Services  
+The Northeastern University Library is at the hub of campus intellectual life. Resources include over 
+900,000 print volumes, 206,500 e-books, and 70,225 electronic journals. 
+ 
+For more information and for education specific resources, visit https://library.northeastern.edu 
+Network Campus Library Services: Northeastern University Library Global Campus Portals  
+ 
+24/7 Canvas Technical Help  
+For immediate technical support for Canvas, call 617-373-4357 or email help@northeastern.edu 
+Canvas Student Resources:  https://canvas.northeastern.edu/student-resources/
+
+Page | 14 
+ 
+For assistance with my Northeastern e-mail, and basic technical support:  
+Visit ITS at https://its.northeastern.edu  
+Email: help@northeastern.edu  
+ITS Customer Service Desk: 617-373-4357 
+Outreach, Engagement, Belonging 
+Northeastern University is committed to fostering a community of belonging, which is essential to the 
+advancement of Northeastern University’s mission of teaching and research. Our university is stronger 
+as a result of the varied backgrounds, experiences, and perspectives that all members of our global 
+community bring to the pursuit of knowledge. Embracing this pluralism is not the work of one office, 
+department, or academic unit. It is a shared responsibility that spans disciplines and boundaries. By 
+harnessing the power of our differences, we will continue to light the path to bold new ideas and life-
+changing discoveries.  
+It is my intention that students from all backgrounds and perspectives will be well served by this course, 
+and that the diverse experiences that students bring to this class will be viewed as an asset. I welcome 
+individuals of all ages, backgrounds, beliefs, ethnicities, genders, gender identities, gender expressions, 
+national origins, religious affiliations, sexual orientations, socioeconomic background, family education 
+level, ability – and other visible and nonvisible differences. All members of this class are expected to 
+contribute to a respectful, welcoming and belonging environment for every other member of the class. 
+Your suggestions are encouraged and appreciated. 
+Please visit Belonging at Northeastern – Northeastern Provost for complete information. 
+ 
+Policy on Sexual and Gender-Based Harassment and Title IX  
+Northeastern University prohibits sex discrimination, sexual harassment, sexual assault, dating violence, 
+domestic violence, stalking, sexual exploitation, gender-based harassment, and retaliation. The Policy 
+on Sexual and Gender-Based Harassment and Title IX (https://policies.northeastern.edu/policy104/) 
+describes how the university responds to reports of this conduct and sets out the rights and 
+responsibilities of everyone involved. It applies to students, faculty, staff, volunteers, guests, alumni, and 
+third parties participating in university programs or activities, including admission and employment. The 
+university can also address conduct that occurs on co-op or in other external work settings when the 
+effects reach a student's education here.  
+All university employees other than designated Confidential Employees, including faculty and teaching 
+assistants, must report information about possible violations to the Office for University Equity and 
+Compliance. Confidential resources are available to students who want to speak with someone who is 
+not required to report. These include University Health and Counseling Services, the Sexual Violence 
+Resource Center, and Confidential Resource Advising, reachable at 617-373-4459 through the Office of 
+Prevention and Education.
+
+Page | 15 
+ 
+Students who are pregnant or have a related condition may request reasonable modifications, including 
+schedule changes, extensions on coursework, and rescheduled exams, through the Title IX Coordinator 
+or Disability Access Services.  
+Reports may be made to OUEC at https://ouec.northeastern.edu, ouec@northeastern.edu, or 
+617.373.4644. A full list of reporting options and confidential resources appears at 
+https://ouec.northeastern.edu/resources/. For emergencies, contact NUPD at 617-373-3333.
+

@@ -1,0 +1,1856 @@
+[
+  {
+    "program_id": "ms-is-arlington",
+    "campus": "Arlington",
+    "catalog_year": "2026-2027",
+    "option": "coursework",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-arlington.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis-arl/",
+      "fetched_at": "2026-12-14T23:42:23.308484+00:00",
+      "sha256": "89163a10554616ac50a567e1f5e348d2cac5fe9859533348be22c348fab65f8b",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "CSYE 6220"
+      ],
+      "minimum_credits": 28,
+      "minimum_credits_by_subject": {
+        "INFO": 16
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-arlington-project",
+    "campus": "Arlington",
+    "catalog_year": "2026-2027",
+    "option": "project",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      },
+      {
+        "course_code": "INFO 7945",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-arlington.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis-arl/",
+      "fetched_at": "2026-12-14T23:42:23.308484+00:00",
+      "sha256": "89163a10554616ac50a567e1f5e348d2cac5fe9859533348be22c348fab65f8b",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "CSYE 6220"
+      ],
+      "minimum_credits": 24,
+      "minimum_credits_by_subject": {
+        "INFO": 12
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-arlington-thesis",
+    "campus": "Arlington",
+    "catalog_year": "2026-2027",
+    "option": "thesis",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      },
+      {
+        "course_code": "INFO 7945",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 7990",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-arlington.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis-arl/",
+      "fetched_at": "2026-12-14T23:42:23.308484+00:00",
+      "sha256": "89163a10554616ac50a567e1f5e348d2cac5fe9859533348be22c348fab65f8b",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "CSYE 6220"
+      ],
+      "minimum_credits": 20,
+      "minimum_credits_by_subject": {
+        "INFO": 8
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-boston",
+    "campus": "Boston",
+    "catalog_year": "2026-2027",
+    "option": "coursework",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-boston.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis/",
+      "fetched_at": "2026-12-14T23:42:23.072621+00:00",
+      "sha256": "6f8649d9f39ec088d6aa1d8c28cdb37eb24d381ed5a1f8550c959fab52700007",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "CSYE 6220",
+        "INFO 5200"
+      ],
+      "included_courses": [
+        "MUST 5510",
+        "MUST 5520",
+        "MUST 6603"
+      ],
+      "minimum_credits": 28,
+      "minimum_credits_by_subject": {
+        "INFO": 16
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-boston-project",
+    "campus": "Boston",
+    "catalog_year": "2026-2027",
+    "option": "project",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      },
+      {
+        "course_code": "INFO 7945",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-boston.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis/",
+      "fetched_at": "2026-12-14T23:42:23.072621+00:00",
+      "sha256": "6f8649d9f39ec088d6aa1d8c28cdb37eb24d381ed5a1f8550c959fab52700007",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "CSYE 6220",
+        "INFO 5200"
+      ],
+      "included_courses": [
+        "MUST 5510",
+        "MUST 5520",
+        "MUST 6603"
+      ],
+      "minimum_credits": 24,
+      "minimum_credits_by_subject": {
+        "INFO": 12
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-boston-thesis",
+    "campus": "Boston",
+    "catalog_year": "2026-2027",
+    "option": "thesis",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      },
+      {
+        "course_code": "INFO 7945",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 7990",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-boston.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis/",
+      "fetched_at": "2026-12-14T23:42:23.072621+00:00",
+      "sha256": "6f8649d9f39ec088d6aa1d8c28cdb37eb24d381ed5a1f8550c959fab52700007",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "CSYE 6220",
+        "INFO 5200"
+      ],
+      "included_courses": [
+        "MUST 5510",
+        "MUST 5520",
+        "MUST 6603"
+      ],
+      "minimum_credits": 20,
+      "minimum_credits_by_subject": {
+        "INFO": 8
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-miami",
+    "campus": "Miami",
+    "catalog_year": "2026-2027",
+    "option": "coursework",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-miami.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis-mia/",
+      "fetched_at": "2026-12-14T23:42:23.544887+00:00",
+      "sha256": "7dbeffe96babcaf75ffa5bcfefac7c5b0b276534dd9e8aa7b68ccbedbac5caef",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [],
+      "excluded_courses": [],
+      "included_courses": [
+        "CSYE 6200",
+        "CSYE 6205",
+        "CSYE 6225",
+        "CSYE 6230",
+        "CSYE 6305",
+        "CSYE 6700",
+        "CSYE 7105",
+        "CSYE 7125",
+        "CSYE 7220",
+        "CSYE 7230",
+        "CSYE 7280",
+        "CSYE 7374",
+        "CSYE 7380",
+        "DAMG 6105",
+        "DAMG 6210",
+        "DAMG 7245",
+        "DAMG 7250",
+        "DAMG 7275",
+        "DAMG 7325",
+        "DAMG 7350",
+        "DAMG 7370",
+        "DAMG 7374",
+        "INFO 6105",
+        "INFO 6106",
+        "INFO 6150",
+        "INFO 6205",
+        "INFO 6215",
+        "INFO 6245",
+        "INFO 6250",
+        "INFO 6251",
+        "INFO 6255",
+        "INFO 6350",
+        "INFO 6500",
+        "INFO 7225",
+        "INFO 7245",
+        "INFO 7250",
+        "INFO 7255",
+        "INFO 7260",
+        "INFO 7285",
+        "INFO 7330",
+        "INFO 7374",
+        "INFO 7375",
+        "INFO 7380",
+        "INFO 7385",
+        "INFO 7390",
+        "INFO 7405",
+        "INFO 7410",
+        "INFO 7500",
+        "INFO 7610",
+        "INFO 7976",
+        "INFO 7986",
+        "INFO 7996"
+      ],
+      "minimum_credits": 28,
+      "minimum_credits_by_subject": {
+        "INFO": 16
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-miami-project",
+    "campus": "Miami",
+    "catalog_year": "2026-2027",
+    "option": "project",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      },
+      {
+        "course_code": "INFO 7945",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-miami.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis-mia/",
+      "fetched_at": "2026-12-14T23:42:23.544887+00:00",
+      "sha256": "7dbeffe96babcaf75ffa5bcfefac7c5b0b276534dd9e8aa7b68ccbedbac5caef",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [],
+      "excluded_courses": [],
+      "included_courses": [
+        "CSYE 6200",
+        "CSYE 6205",
+        "CSYE 6225",
+        "CSYE 6230",
+        "CSYE 6305",
+        "CSYE 6700",
+        "CSYE 7105",
+        "CSYE 7125",
+        "CSYE 7220",
+        "CSYE 7230",
+        "CSYE 7280",
+        "CSYE 7374",
+        "CSYE 7380",
+        "DAMG 6105",
+        "DAMG 6210",
+        "DAMG 7245",
+        "DAMG 7250",
+        "DAMG 7275",
+        "DAMG 7325",
+        "DAMG 7350",
+        "DAMG 7370",
+        "DAMG 7374",
+        "INFO 6105",
+        "INFO 6106",
+        "INFO 6150",
+        "INFO 6205",
+        "INFO 6215",
+        "INFO 6245",
+        "INFO 6250",
+        "INFO 6251",
+        "INFO 6255",
+        "INFO 6350",
+        "INFO 6500",
+        "INFO 7225",
+        "INFO 7245",
+        "INFO 7250",
+        "INFO 7255",
+        "INFO 7260",
+        "INFO 7285",
+        "INFO 7330",
+        "INFO 7374",
+        "INFO 7375",
+        "INFO 7380",
+        "INFO 7385",
+        "INFO 7390",
+        "INFO 7405",
+        "INFO 7410",
+        "INFO 7500",
+        "INFO 7610",
+        "INFO 7976",
+        "INFO 7986",
+        "INFO 7996"
+      ],
+      "minimum_credits": 24,
+      "minimum_credits_by_subject": {
+        "INFO": 12
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-miami-thesis",
+    "campus": "Miami",
+    "catalog_year": "2026-2027",
+    "option": "thesis",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      },
+      {
+        "course_code": "INFO 7945",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 7990",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-miami.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis-mia/",
+      "fetched_at": "2026-12-14T23:42:23.544887+00:00",
+      "sha256": "7dbeffe96babcaf75ffa5bcfefac7c5b0b276534dd9e8aa7b68ccbedbac5caef",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [],
+      "excluded_courses": [],
+      "included_courses": [
+        "CSYE 6200",
+        "CSYE 6205",
+        "CSYE 6225",
+        "CSYE 6230",
+        "CSYE 6305",
+        "CSYE 6700",
+        "CSYE 7105",
+        "CSYE 7125",
+        "CSYE 7220",
+        "CSYE 7230",
+        "CSYE 7280",
+        "CSYE 7374",
+        "CSYE 7380",
+        "DAMG 6105",
+        "DAMG 6210",
+        "DAMG 7245",
+        "DAMG 7250",
+        "DAMG 7275",
+        "DAMG 7325",
+        "DAMG 7350",
+        "DAMG 7370",
+        "DAMG 7374",
+        "INFO 6105",
+        "INFO 6106",
+        "INFO 6150",
+        "INFO 6205",
+        "INFO 6215",
+        "INFO 6245",
+        "INFO 6250",
+        "INFO 6251",
+        "INFO 6255",
+        "INFO 6350",
+        "INFO 6500",
+        "INFO 7225",
+        "INFO 7245",
+        "INFO 7250",
+        "INFO 7255",
+        "INFO 7260",
+        "INFO 7285",
+        "INFO 7330",
+        "INFO 7374",
+        "INFO 7375",
+        "INFO 7380",
+        "INFO 7385",
+        "INFO 7390",
+        "INFO 7405",
+        "INFO 7410",
+        "INFO 7500",
+        "INFO 7610",
+        "INFO 7976",
+        "INFO 7986",
+        "INFO 7996"
+      ],
+      "minimum_credits": 20,
+      "minimum_credits_by_subject": {
+        "INFO": 8
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-portland",
+    "campus": "Portland",
+    "catalog_year": "2026-2027",
+    "option": "coursework",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-portland.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis-ptl/",
+      "fetched_at": "2026-12-14T23:42:23.785612+00:00",
+      "sha256": "2bf69e6478fc664af32294811d2ace026b69e30217d63c249e220abc4e090c17",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "CSYE 6220"
+      ],
+      "minimum_credits": 28,
+      "minimum_credits_by_subject": {
+        "INFO": 16
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-portland-project",
+    "campus": "Portland",
+    "catalog_year": "2026-2027",
+    "option": "project",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      },
+      {
+        "course_code": "INFO 7945",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-portland.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis-ptl/",
+      "fetched_at": "2026-12-14T23:42:23.785612+00:00",
+      "sha256": "2bf69e6478fc664af32294811d2ace026b69e30217d63c249e220abc4e090c17",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "CSYE 6220"
+      ],
+      "minimum_credits": 24,
+      "minimum_credits_by_subject": {
+        "INFO": 12
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-portland-thesis",
+    "campus": "Portland",
+    "catalog_year": "2026-2027",
+    "option": "thesis",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      },
+      {
+        "course_code": "INFO 7945",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 7990",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-portland.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis-ptl/",
+      "fetched_at": "2026-12-14T23:42:23.785612+00:00",
+      "sha256": "2bf69e6478fc664af32294811d2ace026b69e30217d63c249e220abc4e090c17",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "CSYE 6220"
+      ],
+      "minimum_credits": 20,
+      "minimum_credits_by_subject": {
+        "INFO": 8
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-seattle",
+    "campus": "Seattle",
+    "catalog_year": "2026-2027",
+    "option": "coursework",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-seattle.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis-sea/",
+      "fetched_at": "2026-12-14T23:42:24.022735+00:00",
+      "sha256": "781222c1d811a889f0236706c13ce49cc71bf154600fca67ab8ee4467cffca52",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "CSYE 6220"
+      ],
+      "minimum_credits": 28,
+      "minimum_credits_by_subject": {
+        "INFO": 16
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-seattle-project",
+    "campus": "Seattle",
+    "catalog_year": "2026-2027",
+    "option": "project",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      },
+      {
+        "course_code": "INFO 7945",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-seattle.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis-sea/",
+      "fetched_at": "2026-12-14T23:42:24.022735+00:00",
+      "sha256": "781222c1d811a889f0236706c13ce49cc71bf154600fca67ab8ee4467cffca52",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "CSYE 6220"
+      ],
+      "minimum_credits": 24,
+      "minimum_credits_by_subject": {
+        "INFO": 12
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-seattle-thesis",
+    "campus": "Seattle",
+    "catalog_year": "2026-2027",
+    "option": "thesis",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      },
+      {
+        "course_code": "INFO 7945",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 7990",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-seattle.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis-sea/",
+      "fetched_at": "2026-12-14T23:42:24.022735+00:00",
+      "sha256": "781222c1d811a889f0236706c13ce49cc71bf154600fca67ab8ee4467cffca52",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "CSYE 6220"
+      ],
+      "minimum_credits": 20,
+      "minimum_credits_by_subject": {
+        "INFO": 8
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-silicon-valley",
+    "campus": "Silicon Valley",
+    "catalog_year": "2026-2027",
+    "option": "coursework",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-silicon-valley.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis-sjo/",
+      "fetched_at": "2026-12-14T23:42:24.213702+00:00",
+      "sha256": "a80005e7de2ef106f8ae86efc7b17ed42571bbfb89970eab6f2fa2605e220e90",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "CSYE 6220"
+      ],
+      "minimum_credits": 28,
+      "minimum_credits_by_subject": {
+        "INFO": 16
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-silicon-valley-project",
+    "campus": "Silicon Valley",
+    "catalog_year": "2026-2027",
+    "option": "project",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      },
+      {
+        "course_code": "INFO 7945",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-silicon-valley.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis-sjo/",
+      "fetched_at": "2026-12-14T23:42:24.213702+00:00",
+      "sha256": "a80005e7de2ef106f8ae86efc7b17ed42571bbfb89970eab6f2fa2605e220e90",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "CSYE 6220"
+      ],
+      "minimum_credits": 24,
+      "minimum_credits_by_subject": {
+        "INFO": 12
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-silicon-valley-thesis",
+    "campus": "Silicon Valley",
+    "catalog_year": "2026-2027",
+    "option": "thesis",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      },
+      {
+        "course_code": "INFO 7945",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 7990",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-silicon-valley.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis-sjo/",
+      "fetched_at": "2026-12-14T23:42:24.213702+00:00",
+      "sha256": "a80005e7de2ef106f8ae86efc7b17ed42571bbfb89970eab6f2fa2605e220e90",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "CSYE 6220"
+      ],
+      "minimum_credits": 20,
+      "minimum_credits_by_subject": {
+        "INFO": 8
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-toronto-project",
+    "campus": "Toronto",
+    "catalog_year": "2026-2027",
+    "option": "project",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      },
+      {
+        "course_code": "INFO 7945",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-toronto.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis-tor/",
+      "fetched_at": "2026-12-14T23:42:24.465633+00:00",
+      "sha256": "cac2de1d42adb443120f9da069409aec79da561d3f49f681240de0682c6caaa4",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [],
+      "excluded_courses": [],
+      "included_courses": [
+        "CSYE 6200",
+        "CSYE 6205",
+        "CSYE 6225",
+        "CSYE 6230",
+        "CSYE 6305",
+        "CSYE 7125",
+        "CSYE 7220",
+        "CSYE 7230",
+        "CSYE 7280",
+        "CSYE 7374",
+        "CSYE 7380",
+        "DAMG 6105",
+        "DAMG 6210",
+        "DAMG 7245",
+        "DAMG 7250",
+        "DAMG 7275",
+        "DAMG 7350",
+        "DAMG 7370",
+        "DAMG 7374",
+        "INFO 6105",
+        "INFO 6106",
+        "INFO 6150",
+        "INFO 6205",
+        "INFO 6215",
+        "INFO 6245",
+        "INFO 6250",
+        "INFO 6251",
+        "INFO 6255",
+        "INFO 6350",
+        "INFO 7225",
+        "INFO 7245",
+        "INFO 7250",
+        "INFO 7255",
+        "INFO 7260",
+        "INFO 7285",
+        "INFO 7374",
+        "INFO 7375",
+        "INFO 7380",
+        "INFO 7385",
+        "INFO 7390",
+        "INFO 7405",
+        "INFO 7410",
+        "INFO 7500",
+        "INFO 7610",
+        "INFO 7976",
+        "TELE 5330",
+        "TELE 5331",
+        "TELE 5350",
+        "TELE 5360",
+        "TELE 5600",
+        "TELE 6300",
+        "TELE 6400",
+        "TELE 6420",
+        "TELE 6500",
+        "TELE 6510",
+        "TELE 6530",
+        "TELE 6550",
+        "TELE 7374"
+      ],
+      "minimum_credits": 24,
+      "minimum_credits_by_subject": {
+        "INFO": 12
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-toronto-thesis",
+    "campus": "Toronto",
+    "catalog_year": "2026-2027",
+    "option": "thesis",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      },
+      {
+        "course_code": "INFO 7945",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 7990",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-toronto.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis-tor/",
+      "fetched_at": "2026-12-14T23:42:24.465633+00:00",
+      "sha256": "cac2de1d42adb443120f9da069409aec79da561d3f49f681240de0682c6caaa4",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [],
+      "excluded_courses": [],
+      "included_courses": [
+        "CSYE 6200",
+        "CSYE 6205",
+        "CSYE 6225",
+        "CSYE 6230",
+        "CSYE 6305",
+        "CSYE 7125",
+        "CSYE 7220",
+        "CSYE 7230",
+        "CSYE 7280",
+        "CSYE 7374",
+        "CSYE 7380",
+        "DAMG 6105",
+        "DAMG 6210",
+        "DAMG 7245",
+        "DAMG 7250",
+        "DAMG 7275",
+        "DAMG 7350",
+        "DAMG 7370",
+        "DAMG 7374",
+        "INFO 6105",
+        "INFO 6106",
+        "INFO 6150",
+        "INFO 6205",
+        "INFO 6215",
+        "INFO 6245",
+        "INFO 6250",
+        "INFO 6251",
+        "INFO 6255",
+        "INFO 6350",
+        "INFO 7225",
+        "INFO 7245",
+        "INFO 7250",
+        "INFO 7255",
+        "INFO 7260",
+        "INFO 7285",
+        "INFO 7374",
+        "INFO 7375",
+        "INFO 7380",
+        "INFO 7385",
+        "INFO 7390",
+        "INFO 7405",
+        "INFO 7410",
+        "INFO 7500",
+        "INFO 7610",
+        "INFO 7976",
+        "TELE 5330",
+        "TELE 5331",
+        "TELE 5350",
+        "TELE 5360",
+        "TELE 5600",
+        "TELE 6300",
+        "TELE 6400",
+        "TELE 6420",
+        "TELE 6500",
+        "TELE 6510",
+        "TELE 6530",
+        "TELE 6550",
+        "TELE 7374"
+      ],
+      "minimum_credits": 20,
+      "minimum_credits_by_subject": {
+        "INFO": 8
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-vancouver-project",
+    "campus": "Vancouver",
+    "catalog_year": "2026-2027",
+    "option": "project",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      },
+      {
+        "course_code": "INFO 7945",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-vancouver.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis-van/",
+      "fetched_at": "2026-12-14T23:42:24.753784+00:00",
+      "sha256": "89f2440b28dab9ca969cbadec8f074ea92c8181add7f83824cfee3dcc47596a4",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [],
+      "excluded_courses": [],
+      "included_courses": [
+        "CSYE 6200",
+        "CSYE 6205",
+        "CSYE 6225",
+        "CSYE 6230",
+        "CSYE 6305",
+        "CSYE 6700",
+        "CSYE 7125",
+        "CSYE 7220",
+        "CSYE 7230",
+        "CSYE 7280",
+        "CSYE 7374",
+        "CSYE 7380",
+        "DAMG 6105",
+        "DAMG 6210",
+        "DAMG 7245",
+        "DAMG 7250",
+        "DAMG 7275",
+        "DAMG 7350",
+        "DAMG 7370",
+        "DAMG 7374",
+        "INFO 6105",
+        "INFO 6106",
+        "INFO 6150",
+        "INFO 6205",
+        "INFO 6215",
+        "INFO 6245",
+        "INFO 6250",
+        "INFO 6251",
+        "INFO 6255",
+        "INFO 6350",
+        "INFO 7225",
+        "INFO 7245",
+        "INFO 7250",
+        "INFO 7255",
+        "INFO 7260",
+        "INFO 7285",
+        "INFO 7374",
+        "INFO 7375",
+        "INFO 7380",
+        "INFO 7385",
+        "INFO 7390",
+        "INFO 7410",
+        "INFO 7500",
+        "INFO 7610",
+        "INFO 7976"
+      ],
+      "minimum_credits": 24,
+      "minimum_credits_by_subject": {
+        "INFO": 12
+      }
+    }
+  },
+  {
+    "program_id": "ms-is-vancouver-thesis",
+    "campus": "Vancouver",
+    "catalog_year": "2026-2027",
+    "option": "thesis",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "INFO 5100",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 5101",
+        "credits": 0.0
+      },
+      {
+        "course_code": "INFO 7945",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 7990",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-is-vancouver.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/information-systems-msis-van/",
+      "fetched_at": "2026-12-14T23:42:24.753784+00:00",
+      "sha256": "89f2440b28dab9ca969cbadec8f074ea92c8181add7f83824cfee3dcc47596a4",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [],
+      "excluded_courses": [],
+      "included_courses": [
+        "CSYE 6200",
+        "CSYE 6205",
+        "CSYE 6225",
+        "CSYE 6230",
+        "CSYE 6305",
+        "CSYE 6700",
+        "CSYE 7125",
+        "CSYE 7220",
+        "CSYE 7230",
+        "CSYE 7280",
+        "CSYE 7374",
+        "CSYE 7380",
+        "DAMG 6105",
+        "DAMG 6210",
+        "DAMG 7245",
+        "DAMG 7250",
+        "DAMG 7275",
+        "DAMG 7350",
+        "DAMG 7370",
+        "DAMG 7374",
+        "INFO 6105",
+        "INFO 6106",
+        "INFO 6150",
+        "INFO 6205",
+        "INFO 6215",
+        "INFO 6245",
+        "INFO 6250",
+        "INFO 6251",
+        "INFO 6255",
+        "INFO 6350",
+        "INFO 7225",
+        "INFO 7245",
+        "INFO 7250",
+        "INFO 7255",
+        "INFO 7260",
+        "INFO 7285",
+        "INFO 7374",
+        "INFO 7375",
+        "INFO 7380",
+        "INFO 7385",
+        "INFO 7390",
+        "INFO 7410",
+        "INFO 7500",
+        "INFO 7610",
+        "INFO 7976"
+      ],
+      "minimum_credits": 20,
+      "minimum_credits_by_subject": {
+        "INFO": 8
+      }
+    }
+  },
+  {
+    "program_id": "ms-ses-arlington",
+    "campus": "Arlington",
+    "catalog_year": "2026-2027",
+    "option": "coursework",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "CSYE 6200",
+        "credits": 4.0
+      },
+      {
+        "course_code": "CSYE 7230",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 6205",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-ses-arlington.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/software-engineering-systems-ms-arl/",
+      "fetched_at": "2026-12-14T23:42:22.587962+00:00",
+      "sha256": "8f663a69258141f93349093f06c0653cbd007c3f00f07fb5f34fe84391c9c788",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "INFO 6250"
+      ],
+      "minimum_credits": 20,
+      "minimum_credits_by_subject": {
+        "CSYE": 8
+      }
+    }
+  },
+  {
+    "program_id": "ms-ses-arlington-project",
+    "campus": "Arlington",
+    "catalog_year": "2026-2027",
+    "option": "project",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "CSYE 6200",
+        "credits": 4.0
+      },
+      {
+        "course_code": "CSYE 7230",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 6205",
+        "credits": 4.0
+      },
+      {
+        "course_code": "CSYE 7945",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-ses-arlington.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/software-engineering-systems-ms-arl/",
+      "fetched_at": "2026-12-14T23:42:22.587962+00:00",
+      "sha256": "8f663a69258141f93349093f06c0653cbd007c3f00f07fb5f34fe84391c9c788",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "INFO 6250"
+      ],
+      "minimum_credits": 16,
+      "minimum_credits_by_subject": {
+        "CSYE": 4
+      }
+    }
+  },
+  {
+    "program_id": "ms-ses-arlington-thesis",
+    "campus": "Arlington",
+    "catalog_year": "2026-2027",
+    "option": "thesis",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "CSYE 6200",
+        "credits": 4.0
+      },
+      {
+        "course_code": "CSYE 7230",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 6205",
+        "credits": 4.0
+      },
+      {
+        "course_code": "CSYE 7945",
+        "credits": 4.0
+      },
+      {
+        "course_code": "CSYE 7990",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-ses-arlington.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/software-engineering-systems-ms-arl/",
+      "fetched_at": "2026-12-14T23:42:22.587962+00:00",
+      "sha256": "8f663a69258141f93349093f06c0653cbd007c3f00f07fb5f34fe84391c9c788",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "INFO 6250"
+      ],
+      "minimum_credits": 12,
+      "minimum_credits_by_subject": {}
+    }
+  },
+  {
+    "program_id": "ms-ses-boston",
+    "campus": "Boston",
+    "catalog_year": "2026-2027",
+    "option": "coursework",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "CSYE 6200",
+        "credits": 4.0
+      },
+      {
+        "course_code": "CSYE 7230",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 6205",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-ses-boston.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/software-engineering-systems-ms/",
+      "fetched_at": "2026-12-14T23:42:22.343905+00:00",
+      "sha256": "865222ae97b5c2261ad46d4fc27fead380b8289772bc0113761f321045618acc",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "INFO 6250"
+      ],
+      "minimum_credits": 20,
+      "minimum_credits_by_subject": {
+        "CSYE": 8
+      }
+    }
+  },
+  {
+    "program_id": "ms-ses-boston-project",
+    "campus": "Boston",
+    "catalog_year": "2026-2027",
+    "option": "project",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "CSYE 6200",
+        "credits": 4.0
+      },
+      {
+        "course_code": "CSYE 7230",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 6205",
+        "credits": 4.0
+      },
+      {
+        "course_code": "CSYE 7945",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-ses-boston.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/software-engineering-systems-ms/",
+      "fetched_at": "2026-12-14T23:42:22.343905+00:00",
+      "sha256": "865222ae97b5c2261ad46d4fc27fead380b8289772bc0113761f321045618acc",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "INFO 6250"
+      ],
+      "minimum_credits": 16,
+      "minimum_credits_by_subject": {
+        "CSYE": 4
+      }
+    }
+  },
+  {
+    "program_id": "ms-ses-boston-thesis",
+    "campus": "Boston",
+    "catalog_year": "2026-2027",
+    "option": "thesis",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "CSYE 6200",
+        "credits": 4.0
+      },
+      {
+        "course_code": "CSYE 7230",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 6205",
+        "credits": 4.0
+      },
+      {
+        "course_code": "CSYE 7945",
+        "credits": 4.0
+      },
+      {
+        "course_code": "CSYE 7990",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-ses-boston.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/software-engineering-systems-ms/",
+      "fetched_at": "2026-12-14T23:42:22.343905+00:00",
+      "sha256": "865222ae97b5c2261ad46d4fc27fead380b8289772bc0113761f321045618acc",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [
+        "CSYE",
+        "DAMG",
+        "INFO",
+        "TELE"
+      ],
+      "excluded_courses": [
+        "INFO 6250"
+      ],
+      "minimum_credits": 12,
+      "minimum_credits_by_subject": {}
+    }
+  },
+  {
+    "program_id": "ms-ses-toronto-project",
+    "campus": "Toronto",
+    "catalog_year": "2026-2027",
+    "option": "project",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "CSYE 6200",
+        "credits": 4.0
+      },
+      {
+        "course_code": "CSYE 7230",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 6205",
+        "credits": 4.0
+      },
+      {
+        "course_code": "CSYE 7945",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-ses-toronto.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/software-engineering-systems-ms-tor/",
+      "fetched_at": "2026-12-14T23:42:22.821561+00:00",
+      "sha256": "3c77277e9bb5626868e2ca8aabe40c5fd0755eabdeced210f70f7544ebb61d11",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [],
+      "excluded_courses": [],
+      "included_courses": [
+        "CSYE 5374",
+        "CSYE 6205",
+        "CSYE 6220",
+        "CSYE 6225",
+        "CSYE 6230",
+        "CSYE 6255",
+        "CSYE 6300",
+        "CSYE 6305",
+        "CSYE 7105",
+        "CSYE 7125",
+        "CSYE 7220",
+        "CSYE 7270",
+        "CSYE 7280",
+        "CSYE 7374",
+        "CSYE 7380",
+        "CSYE 7976",
+        "DAMG 6105",
+        "DAMG 6210",
+        "DAMG 7245",
+        "DAMG 7250",
+        "DAMG 7275",
+        "DAMG 7350",
+        "DAMG 7370",
+        "DAMG 7976",
+        "INFO 5100",
+        "INFO 5101",
+        "INFO 6105",
+        "INFO 6150",
+        "INFO 6215",
+        "INFO 6255",
+        "INFO 7225",
+        "INFO 7245",
+        "INFO 7250",
+        "INFO 7255",
+        "INFO 7260",
+        "INFO 7374",
+        "INFO 7375",
+        "INFO 7385",
+        "INFO 7390",
+        "INFO 7500"
+      ],
+      "restricted_electives": {
+        "minimum_credits": 4,
+        "courses": [
+          "CSYE 6205",
+          "CSYE 6220",
+          "CSYE 6225",
+          "CSYE 6230",
+          "CSYE 6255",
+          "CSYE 6300",
+          "CSYE 6305",
+          "CSYE 7105",
+          "CSYE 7125",
+          "CSYE 7200",
+          "CSYE 7215",
+          "CSYE 7220",
+          "CSYE 7270",
+          "CSYE 7280",
+          "CSYE 7370",
+          "CSYE 7380",
+          "CSYE 7470",
+          "CSYE 7976"
+        ]
+      },
+      "minimum_credits": 16,
+      "minimum_credits_by_subject": {}
+    }
+  },
+  {
+    "program_id": "ms-ses-toronto-thesis",
+    "campus": "Toronto",
+    "catalog_year": "2026-2027",
+    "option": "thesis",
+    "total_required_credits": 32,
+    "minimum_gpa": 3.0,
+    "minimum_core_grade": "C",
+    "required_courses": [
+      {
+        "course_code": "CSYE 6200",
+        "credits": 4.0
+      },
+      {
+        "course_code": "CSYE 7230",
+        "credits": 4.0
+      },
+      {
+        "course_code": "INFO 6205",
+        "credits": 4.0
+      },
+      {
+        "course_code": "CSYE 7945",
+        "credits": 4.0
+      },
+      {
+        "course_code": "CSYE 7990",
+        "credits": 4.0
+      }
+    ],
+    "document": "program_requirements.md",
+    "source": {
+      "path": "catalog/ms-ses-toronto.html",
+      "url": "https://catalog.northeastern.edu/graduate/engineering/multidisciplinary/software-engineering-systems-ms-tor/",
+      "fetched_at": "2026-12-14T23:42:22.821561+00:00",
+      "sha256": "3c77277e9bb5626868e2ca8aabe40c5fd0755eabdeced210f70f7544ebb61d11",
+      "record": "#programrequirementstextcontainer"
+    },
+    "electives": {
+      "subjects": [],
+      "excluded_courses": [],
+      "included_courses": [
+        "CSYE 5374",
+        "CSYE 6205",
+        "CSYE 6220",
+        "CSYE 6225",
+        "CSYE 6230",
+        "CSYE 6255",
+        "CSYE 6300",
+        "CSYE 6305",
+        "CSYE 7105",
+        "CSYE 7125",
+        "CSYE 7220",
+        "CSYE 7270",
+        "CSYE 7280",
+        "CSYE 7374",
+        "CSYE 7380",
+        "CSYE 7976",
+        "DAMG 6105",
+        "DAMG 6210",
+        "DAMG 7245",
+        "DAMG 7250",
+        "DAMG 7275",
+        "DAMG 7350",
+        "DAMG 7370",
+        "DAMG 7976",
+        "INFO 5100",
+        "INFO 5101",
+        "INFO 6105",
+        "INFO 6150",
+        "INFO 6215",
+        "INFO 6255",
+        "INFO 7225",
+        "INFO 7245",
+        "INFO 7250",
+        "INFO 7255",
+        "INFO 7260",
+        "INFO 7374",
+        "INFO 7375",
+        "INFO 7385",
+        "INFO 7390",
+        "INFO 7500"
+      ],
+      "minimum_credits": 12,
+      "minimum_credits_by_subject": {}
+    }
+  }
+]

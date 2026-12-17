@@ -1,0 +1,599 @@
+Course Syllabus 
+ 
+ 
+ 
+ 
+          
+ 
+Instructor Biography 
+I did PHD coursework at University of Texas and earned my MS in Computer Science from Texas A&M. I was 
+certified by Microsoft and Oracle. In my career, I have worked as a Data Engineer, Data Modeler, Software 
+Development Engineer, Database Designer, Cloud Engineer, Production DBA, Software Technical Architect, or IT 
+Director at Microsoft, Starbucks, AT&T Wireless, professional firms, and IBM. 
+ 
+I do data work in industry as a data and database professional specialized in both relational and NoSQL 
+technologies in addition to teaching data management, data architecture, and data engineering graduate courses. 
+ 
+Teaching Assistant Information 
+See Canvas 
+ 
+Course Prerequisites 
+See catalog 
+ 
+Course Description 
+The Designing Advanced Data Architectures for Business Intelligence course covers the data architecture and 
+management of data consumed by business intelligence technologies, especially those related to artificial 
+intelligence. It uses a data-centric approach to introduce the concepts, theories, development, and management of 
+data operations in the context of business intelligence. It also explores how artificial intelligence can facilitate data 
+operations. NoSQL databases, relational databases, and other data stores will be covered. System design and 
+integration required to enable business intelligence will be emphasized. This course presents valuable knowledge 
+and skills required for pursuing career opportunities. 
+ 
+Course Learning Outcomes 
+Upon successfully completing the course, students will obtain the following knowledge and skills. 
+• Understand and describe data architecture of business intelligence 
+• Design and implement business intelligence data systems based on business requirements 
+• Implement and manage Data Movement using Transaction, Replication, and Data Pipelines 
+• Explore Agentic Data Architecture 
+• Evaluate major Data High Availability and Data Locality approaches 
+Designing Advanced Data Architectures for Business Intelligence 
+Course Number: DAMG 7370  
+ 
+Simon Wuping Wang 
+425.829.2503 
+w.wang@nprtheastern.edu
+
+2 
+ 
+ 2 
+• Plan for Disaster Recovery and create a disaster recovery plan based on the business requirements 
+• Understand and implement Data Governance 
+• Explore and work with data of complex relationships 
+ 
+Course Content 
+Module 1 - Overview of Data Architecture and Management for Business Intelligence 
+Module 2 - Multi-Model Data System Design, Architecture, and Implementation 
+Module 3 - Data Architecture and Cloud Data Platforms; Agentic Data Architecture 
+Module 4 - Vector Database, Vector Search, and Generative Artificial Intelligence 
+Module 5 - Document Data Model and Document Databases  
+Module 6 - Property Graph vs Knowledge Graph vs Context Graph; design, architecture, and implementation 
+Module 7 - SQL Databases for Business Intelligence 
+Module 8 - Performance Tuning, High Data Availability, and Disaster Recovery 
+Module 9 - Columnar Data Model and Columnar Databases 
+ 
+Textbooks 
+Lena Weise 
+       Advanced Data Management: For SQL, NoSQL, Cloud and Distributed Databases 
+       De Gruyter, [ASIN: B019LFN2MM] 
+ 
+Ian Robinson, Jim Webber, and Emil Eifrem 
+       Graph Databases, 2nd Edition 
+       Published by O’Reilly Media, Inc. 
+ 
+Martin Kleppmann 
+         Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems  
+         1st Edition, Published by O’Reilly Media, Inc. 
+ 
+Connolly, T. M. & Begg, C. E. 
+Database Systems: A Practical Approach to Design, Implementation, and Management (6th 
+Edition) Addison-Wesley Publishing, [ISBN-10: 0-13-294326-3] 
+ 
+The 4th or 5th Edition is also acceptable.  
+ 
+Jeff Carpenter and Eben Hewitt 
+       Cassandra: The Definitive Guide, 3rd Edition 
+       Published by O’Reilly Media, Inc. 
+ 
+                                           
+ 
+ 
+Additional Course Materials - Simon's Videos 
+YouTube Channel for Data Architecture and Management 
+https://www.youtube.com/@dataarchitectureandmanagem2407/playlists 
+ 
+YouTube Channel for Database Design:
+
+3 
+ 
+ 3 
+https://www.youtube.com/@databasedesign8172/playlists 
+ 
+YouTube Channel for SQL Development:  
+https://www.youtube.com/@sqldevelopment7439/playlists 
+ 
+YouTube Channel for Data Mining and Database Management:  
+https://www.youtube.com/@datamininganddatabasemanag6009/playlists 
+ 
+ 
+Project Goals 
+1) An end-to-end solution for inclusion in your professional portfolio 
+2) Based on academics and industry best practices 
+3) Will work in a public cloud 
+ 
+Project Options 
+1) Multi-model SQL 
+2) Multi-model ArangoDB 
+3) Multi-model Cosmos DB in Azure 
+ 
+Project Assignments 
+P1: Project Plan (2 points) 
+ 
+P2: Design (8 points) 
+ 
+P3: Implement Infrastructure (10 points) 
+ 
+P4: Implement project functions (5 points) 
+ 
+P5: Presentation (5 points) 
+ 
+Additionally, there will be a project discussion every week. 
+ 
+ 
+Course Schedule/Topics Covered 
+ 
+Important Note: Changes may occur to the syllabus at the instructor's discretion. When changes are made, 
+students will be notified via Canvas and/or in-class announcement. 
+ 
+Week One: January 13 - 17 
+ 
+Class One:  
+Course Introduction 
+Review of Data Architecture for Business Intelligence 
+ 
+Reading 
+• chapter 1: “Background” (Advanced Data Management) 
+ 
+Assignment 
+Team Formation and Project Planning 
+ 
+Week Two: January 18 - 24 
+ 
+Class Two: 
+Multi-Model Database Management Systems 
+NoSQL Database Design
+
+4 
+ 
+ 4 
+Design Comparison between Relational and NoSQL Databases 
+Architecture Diagram 
+ 
+Reading 
+• chapter 2: “Data Models and Query Languages” (Designing Data-Intensive Applications) 
+ 
+Assignment 
+Lab 1 
+ 
+Week Three: January 25 - 31 
+ 
+Class Three:  
+Azure Data Platform 
+Azure Machine Learning 
+Gen AI and Data 
+Data Pipeline 
+Agentic Data Architecture 
+ 
+Reading 
+• chapter 2: “Relational Database Management Systems” (Advanced Data Management) 
+• chapter 3: “New Requirements, Not only SQL and the cloud” (Advanced Data Management) 
+ 
+Assignment 
+P1 Presentation/Workshop (in class) 
+P1 
+ 
+Week Four: February 1 - 7 
+ 
+Class Four: 
+Data Architecture on Azure 
+Gen AI Grounding 
+Vectors and Gen AI 
+Azure Vector Databases and Vector Search 
+Cosmos DB (Document Data Model) 
+Data Modeling for Cosmos DB (Document Data Model) 
+SQL and JSON 
+SQL for Cosmos DB 
+ 
+Reading 
+• chapter 6: “Key-valued Stores and Document Databases” (Advanced Data Management) 
+• chapter 10: “Distributed Database Systems” (Advanced Data Management) 
+• chapter 11: “Data Fragmentation” (Advanced Data Management) 
+ 
+Assignment 
+Lab 2 
+ 
+Week Five: February 8 - 14 
+ 
+Class Five:  
+Property Graphs vs Knowledge Graphs  
+ArangoDB (Graph/Document/Key-Value Models) 
+ArangoDB and Machine Learning 
+Graph-Powered Machine Learning 
+Data Modeling for ArangoDB Database
+
+5 
+ 
+ 5 
+AQL (ArangoDB Query Language) 
+ 
+Reading 
+• chapter 4: “Graph Databases” (Advanced Data Management) 
+• chapter 3: “Data Modeling with Graphs” (Graph Databases) 
+ 
+Assignment 
+P2 Presentation/Workshop (in class) 
+ 
+Week Six: February 15 - 21 
+ 
+Class Six: 
+Neo4j Knowledge Graph and Generative AI 
+Knowledge Graph and Gen AI Reference Architecture 
+SPARQL 
+GraphDB 
+ 
+Assignment 
+Lab 3 
+P2 
+ 
+Week Seven: February 22 - 28 
+ 
+Class Seven:  
+GraphRAG 
+Graph Traversal 
+How to Implement NoSQL Database Schema 
+Graph Analytics 
+ 
+Reading 
+• chapter 4: “Encoding and Evolution” (Designing Data-Intensive Applications) 
+ 
+Week Eight: March 1 - 7 
+ 
+Class Eight: 
+Quiz 1  
+ 
+Week Nine: March 8 - 14 
+ 
+Spring Break, no class 
+ 
+Week Ten: March 15 - 21 
+ 
+Class Nine: 
+SQL Databases for Business Intelligence 
+Graph processing with Azure SQL 
+SQL Node Table, Edge Table and MATCH() 
+XML Database and XML 
+ 
+Reading 
+• chapter 5: “XML Databases” (Advanced Data Management) 
+• chapter 24: “Distributed DBMSs – Concepts and Design” (Database Systems: A Practical Approach to 
+Design, Implementation, and Management)
+
+6 
+ 
+ 6 
+ 
+Assignment 
+Lab 4 
+ 
+Week Eleven: March 22 - 28 
+ 
+Class Ten: 
+Riak Database (Key-Value Data Model) 
+Redis Database (Key-Value Data Model) 
+Use Iterative Approach and CURSOR for processing graphs 
+Dynamic SQL 
+New Data Architecture Technologies 
+Data High Availability, Data Locality and Disaster Recovery 
+Performance Tuning 
+Scripting 
+ 
+Reading 
+• chapter 12: “Replication and Synchronization” (Advanced Data Management) 
+• chapter 14: “Further Database Technologies” (Advanced Data Management) 
+• chapter 15: “Concluding Remarks” (Advanced Data Management) 
+• chapter 25: “Distributed DBMSs – Advanced Concepts” (Database Systems: A Practical Approach to 
+Design, Implementation, and Management) 
+• chapter 12: “The Future of Data Systems” (Designing Data-Intensive Applications) 
+ 
+Week Twelve: March 29 - April 4 
+ 
+Class Eleven: 
+Datastax Knowledge Graph and Its Integration with LLM to Support Generative AI 
+Cassandra Database (Columnar Data Model) 
+Data Modeling for Cassandra Database 
+CQL (Cassandra Query Language) 
+ 
+Reading 
+• chapter 7: “Column Stores” (Advanced Data Management) 
+• chapter 4: “The Cassandra Query Language” (Cassandra: The Definitive Guide) 
+• chapter 5: “Data Modeling” (Cassandra: The Definitive Guide) 
+ 
+Assignment 
+P3/P4 Presentation/Workshop (in class) 
+Lab 5 
+ 
+Week Thirteen: April 5 - 11 
+ 
+Class Twelve: 
+Quiz 2 
+ 
+Assignment 
+P3 
+P4 
+ 
+Week Fourteen: April 12 - 18
+
+7 
+ 
+ 7 
+Class Thirteen: 
+Project Presentations  
+ 
+Assignment 
+P5 
+ 
+Week Fifteen: April 19 - 25 
+TBD 
+ 
+ 
+Evaluation 
+Course work balances between theory and practice. The grading components are listed below.   
+ Assessment        % Grade   
+2 Quizzes              30%     
+5 Labs               40% 
+Project               30%   
+ 
+Grading Scale  
+ 
+Work in this course will be graded to criteria. In other words, you won't be graded on a curve. Each assignment is 
+designed to test your achievement against one or more of the learning objectives. Different assignments 
+emphasize different learning objectives. The meanings of grades are described below: 
+ 
+Letter Percent 
+A 100-95 
+A- 94.99-90 
+B+ 89.99-87 
+B 86.99-84 
+B- 83.99-80 
+C+ 79.99-77 
+C 76.99-74 
+C- 73.99-70 
+ 
+Incomplete Grades 
+ 
+An incomplete grade may be reported by the instructor when a student has failed to complete a major component of 
+a required course, such as homework, a quiz or final examination, a term paper, or a laboratory project. Students 
+may make up an incomplete grade by satisfying the requirements of the instructor. Be aware that instructors’ 
+policies on the granting of incomplete grades may vary and that the final decision on an incomplete grade is up to 
+the instructor. Instructors may deny requests for an incomplete grade.  If the missing assignment(s) have not 
+been submitted to the instructor within 30 days from the end of the term in which the course was offered, or the 
+agreed upon due date, the grade entered will reflect the student’s grade in the course for the work completed and the 
+missing assignments receiving no credit toward the final grade. 
+ 
+Generative AI Policy 
+It is encouraged to use AI on your project but AI is not permitted for the labs and quizzes. 
+ 
+Attendance/Late Work Policy  
+Attendance Policy
+
+8 
+ 
+ 8 
+In each term, students enrolled in on-ground sections are expected to be on campus and attending class beginning 
+with the first day of classes. Students in online sections are expected to log in and participate in class beginning with 
+the first day of classes. 
+Students who join a class after the first day of class during the university add period, or who are approved for late 
+registration by the instructor and the Graduate School of Engineering, are responsible for all coursework missed 
+prior to enrolling. In the interest of students’ success, the college does not support the arrival of students to class 
+after the university add deadline. Enrolled students who do not attend class during the first week of a semester 
+risk being dropped from the course. 
+In cases where an enrolled student cannot arrive to campus by the first day of class due to circumstances beyond 
+their control, it is the student’s responsibility to contact the instructor for approval and notify the Graduate School of 
+Engineering. 
+Students registered in MGEN courses (INFO, CSYE, and DAMG) are allowed a maximum of 2 absences per 
+course, with 3 or more absences resulting in an ‘F’ for that course. Course instructors are not expected to make 
+accommodations and students are expected to inform their instructors of any absences in advance of the class. 
+Should a student anticipate being unable to attend 3 or more classes, they should discuss their situation with their 
+Academic Advisor to explore other types of leave and accommodations in accordance with the University’s 
+academic and global entry expectations. Students may be asked to share communications about class absences with 
+their Academic Advisor. If a student is sick long-term or experiences a medical issue that prevents class attendance, 
+it is strongly encouraged that they speak with their Academic Advisor (coe-gradadvising@northeastern.edu) to learn 
+more about the Medical Leave of Absence. International students should review the Office of Global Services 
+webpage to understand their visa compliance requirements. 
+ 
+Teaching Assistants (TAs) or Instructional Assistants (IAs) will be present at each class to collect student 
+attendance. 
+ 
+Late Work Policy 
+Students must submit assignments by the deadline in the time zone noted in the syllabus. Students must 
+communicate with the faculty prior to the deadline if they anticipate work will be submitted late. Work submitted 
+late without prior communication with faculty will not be graded.  
+ 
+Absence Because of Religious Beliefs 
+Any student who is unable, because of their religious beliefs, to attend classes or to participate in any examination, 
+study, or work requirement will be provided with an opportunity to make up such examination, study, or work 
+requirement that they may have missed because of such absence on any particular day, provided that such makeup 
+examination or work does not create an unreasonable burden upon the university. Students should make appropriate 
+arrangements with the instructor in advance of the absence, preferably at least two weeks before the religious 
+observance. The University Policy on Instructional Accommodations for Student Religious Observance can be 
+found at: https://policies.northeastern.edu/policy201/ 
+ 
+A student seeking an accommodation under this policy must provide a written request to the student’s faculty 
+member: (i) within 14 calendar days from the first day of classes of the academic semester in which the student is 
+requesting accommodations and (ii) identifying the specific dates the student requests accommodations. 
+If a student is requesting religious accommodations for multiple classes, the student must submit a written request to 
+each of their faculty members.  
+ 
+The faculty member will evaluate and respond to all requests to reasonably accommodate a student and may require 
+the student to provide additional information about the request. The faculty member may consult with the Dean for 
+Cultural and Spiritual Life or other appropriate University officials in evaluating the student’s accommodation
+
+9 
+ 
+ 9 
+request. The faculty member may deny an accommodation request if it results in the fundamental alteration of the 
+nature or operation of the academic program or course or creates an undue hardship. The faculty member will 
+provide the student with a written decision regarding the accommodation request.      
+ 
+Appeals Procedures: A student may appeal a decision made by the faculty member under this policy by submitting 
+the appeal in writing to the Office of the Dean of the respective school or college of the class the student is seeking 
+accommodations no later than five (5) calendars after the faculty member’s decision on the requested 
+accommodation.  The decision of the Dean or designee will be final. 
+ 
+Course Evaluations 
+Student feedback on their learning experience is valuable and helps improve future courses. We encourage all 
+students to complete the course evaluation surveys when they become available.  
+ 
+Surveys are distributed at both the midterm mark and the end of the term via email and are completely anonymous 
+and confidential. Any questions about the surveys can be directed to mgen-programs@coe.northeastern.edu  
+ 
+SEIS Student Feedback 
+Students who would like to provide the MGEN unit with anonymous feedback on this particular course, Teaching 
+Assistants, Instructional Assistants, professors, or to provide general feedback regarding their program, may do so 
+using this survey: https://neu.co1.qualtrics.com/jfe/form/SV_cTIAbH7ZRaaw0Ki  
+ 
+Academic Integrity  
+A commitment to the principles of academic integrity is essential to the mission of Northeastern University. The 
+promotion of independent and original scholarship ensures that students derive the most from their educational 
+experience and their pursuit of knowledge. Academic dishonesty violates the most fundamental values of an 
+intellectual community and undermines the achievements of the entire University. 
+ 
+As members of the academic community, students must become familiar with their rights and responsibilities. In 
+each course, they are responsible for knowing the requirements and restrictions regarding research and writing, 
+examinations of whatever kind, collaborative work, the use of study aids, the appropriateness of assistance, and 
+other issues. Students are responsible for learning the conventions of documentation and acknowledgment of sources 
+in their fields. Northeastern University expects students to complete all examinations, tests, papers, creative projects, 
+and assignments of any kind according to the highest ethical standards, as set forth either explicitly or implicitly in 
+this Code or by the direction of instructors.  
+ 
+The following is a broad overview, but not an all-encompassing definition, of what constitutes a violation of 
+academic integrity: 
+ 
+Cheating: The University defines cheating as using or attempting to use unauthorized materials, information, or 
+study aids in any academic exercise. When completing any academic assignment, a student shall rely on their own 
+mastery of the subject. 
+ 
+Fabrication: The University defines fabrication as falsification, misrepresentation, or invention of any information, 
+data, or citation in an academic exercise. 
+ 
+Plagiarism: The University defines plagiarism as using as one’s own the words, ideas, data, code, or other original 
+academic material of another without providing proper citation or attribution. Plagiarism can apply to any 
+assignment, either final or drafted copies, and it can occur either accidentally or deliberately. Claiming that one has 
+“forgotten” to document ideas or material taken from another source does not exempt one from plagiarizing.
+
+10 
+ 
+ 10 
+Unauthorized Collaboration: The University defines unauthorized collaboration as instances when students submit 
+individual academic works that are substantially similar to one another. While several students may have the same 
+source material, any analysis, interpretation, or reporting of data required by an assignment must be each 
+individual’s independent work unless the instructor has explicitly granted permission for group work. 
+ 
+Participation in Academically Dishonest Activities: The University defines participation in academically dishonest 
+activities as any action taken by a student with the intention of gaining an unfair advantage over other students. 
+ 
+Facilitating Academic Dishonesty: The University defines facilitating academic dishonesty as intentionally or 
+knowingly helping or contributing to the violation of any provision of this policy. 
+ 
+Please visit https://osccr.sites.northeastern.edu/academic-integrity-policy/ to access the full academic integrity 
+policy. 
+ 
+University Health and Counseling Services 
+As a student enrolled in this course, you are fully responsible for assignments, work, and course materials as 
+outlined in this syllabus and in the classroom. Over the course of the semester if you experience any health issues, 
+please contact UHCS.  
+ 
+For more information, visit https://www.northeastern.edu/uhcs.  
+ 
+Student Accommodations/Disability Access Services (DAS) 
+Northeastern University and Disability Access Services (DAS) are committed to providing disability services that 
+enable students who qualify under Section 504 of the REHABILITATION ACT and THE AMERICANS WITH 
+DISABILITIES ACT AMENDMENTS ACT (ADAAA) to participate fully in the activities of the university. To 
+receive accommodations through DAS, students must provide documentation of a disability that demonstrates a 
+current substantial limitation. Accommodations are approved based on a review of the information that is submitted 
+and reviews are done on a case-by-case basis. 
+If the course is conducted in an on-ground (in-person) format, students are expected to attend class physically as 
+scheduled. Professors are not required to provide virtual attendance links unless a student has documented 
+accommodation approved by the Disability Access Services (DAS) office and their Academic Advisor. If a student 
+requires accommodation for remote participation, they must submit a formal request through the Disability Office 
+and coordinate with their Academic Advisor prior to the course start date. 
+For more information, visit https://disabilityaccessservices.sites.northeastern.edu/  
+ 
+Office of Global Services 
+As an F-1, J-1, or Study Permit student, you must meet certain obligations in order to maintain lawful nonimmigrant 
+status. Maintaining status is necessary in order to retain eligibility for the benefits of F-1 or J-1 status, such as 
+employment authorization and program extension, and can be crucial to a successful application for a change or 
+adjustment of nonimmigrant status in the future. Failure to maintain your nonimmigrant status can result in serious 
+problems with immigration and could lead to deportation from the U.S. or Canada. 
+ 
+Students must maintain on-ground presence throughout the academic term. At Northeastern, there are four different 
+defined instructional methods: Traditional, Hybrid, Live Cast, and Online. Traditional, Hybrid, and Live Cast 
+courses meet the Visas’ on-ground presence requirements. Online courses do not meet the Visas’ on-ground 
+presence requirements.
+
+11 
+ 
+ 11 
+Students enrolled in Summer courses should adhere to OGS guidelines on maintaining status during the Summer 
+term.  
+ 
+For more information please visit, https://international.northeastern.edu/ogs/current-students/understanding-visa-
+requirements/guidelines-on-maintaining-status/  
+ 
+Library Services  
+The Northeastern University Library is at the hub of campus intellectual life. Resources include over 900,000 print 
+volumes, 206,500 e-books, and 70,225 electronic journals. 
+ 
+For more information and for education specific resources, visit https://library.northeastern.edu 
+Network Campus Library Services: Northeastern University Library Global Campus Portals  
+ 
+24/7 Canvas Technical Help  
+For immediate technical support for Canvas, call 617-373-4357 or email help@northeastern.edu 
+Canvas Student Resources:  https://canvas.northeastern.edu/student-resources/  
+For assistance with my Northeastern e-mail, and basic technical support:  
+Visit ITS at https://its.northeastern.edu  
+Email: help@northeastern.edu  
+ITS Customer Service Desk: 617-373-4357 
+ 
+Outreach, Engagement, Belonging 
+Northeastern University is committed to fostering a community of belonging, which is essential to the advancement 
+of Northeastern University’s mission of teaching and research. Our university is stronger as a result of the varied 
+backgrounds, experiences, and perspectives that all members of our global community bring to the pursuit of 
+knowledge. Embracing this pluralism is not the work of one office, department, or academic unit. It is a shared 
+responsibility that spans disciplines and boundaries. By harnessing the power of our differences, we will continue to 
+light the path to bold new ideas and life-changing discoveries.  
+ 
+It is my intention that students from all backgrounds and perspectives will be well served by this course, and that the 
+diverse experiences that students bring to this class will be viewed as an asset. I welcome individuals of all ages, 
+backgrounds, beliefs, ethnicities, genders, gender identities, gender expressions, national origins, religious 
+affiliations, sexual orientations, socioeconomic background, family education level, ability – and other visible and 
+nonvisible differences. All members of this class are expected to contribute to a respectful, welcoming and 
+belonging environment for every other member of the class. Your suggestions are encouraged and appreciated. 
+Please visit Belonging at Northeastern – Northeastern Provost for complete information. 
+ 
+Policy on Sexual and Gender-Based Harassment and Title IX 
+Northeastern University prohibits sex discrimination, sexual harassment, sexual assault, dating violence, domestic 
+violence, stalking, sexual exploitation, gender-based harassment, and retaliation. The Policy on Sexual and Gender-
+Based Harassment and Title IX (https://policies.northeastern.edu/policy104/) describes how the university responds 
+to reports of this conduct and sets out the rights and responsibilities of everyone involved. It applies to students, 
+faculty, staff, volunteers, guests, alumni, and third parties participating in university programs or activities, 
+including admission and employment. The university can also address conduct that occurs on co-op or in other 
+external work settings when the effects reach a student's education here.   
+ 
+All university employees other than designated Confidential Employees, including faculty and teaching assistants, 
+must report information about possible violations to the Office for University Equity and Compliance. Confidential 
+resources are available to students who want to speak with someone who is not required to report. These include 
+University Health and Counseling Services, the Sexual Violence Resource Center, and Confidential Resource
+
+12 
+ 
+ 12 
+Advising, reachable at 617-373-4459 through the Office of Prevention and Education.   
+ 
+Students who are pregnant or have a related condition may request reasonable modifications, including schedule 
+changes, extensions on coursework, and rescheduled exams, through the Title IX Coordinator or Disability Access 
+Services.   
+ 
+Reports may be made to OUEC at https://ouec.northeastern.edu, ouec@northeastern.edu, or 617.373.4644. A full 
+list of reporting options and confidential resources appears at https://ouec.northeastern.edu/resources/. For 
+emergencies, contact NUPD at 617-373-3333.
+

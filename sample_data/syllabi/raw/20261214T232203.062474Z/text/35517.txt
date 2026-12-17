@@ -1,0 +1,543 @@
+INFO 7375: Prompt Engineering and Agentic AI
+
+Spring 2027 | Northeastern University College of Engineering | SEIS
+
+Course Information
+Course Title: Prompt Engineering and Agentic AI
+Course Number: INFO 7375 | Section: 01 | CRN: 35517
+Term: Spring 2027, January 13–May 2
+Credit Hours: 4 SH (confirm in Banner)
+Course Format: Traditional, on-ground, Boston campus
+Meeting Pattern: Mondays and Wednesdays, 2:50–4:30 p.m., Boston local time
+Room: To Be Assigned; check Banner
+Course website and assignment dates: Canvas
+
+Instructor Information
+Professor Nik Bear Brown
+Email: ni.brown@neu.edu
+Office: 505A Dana Hall
+Office hours: Zoom by appointment (as in the supplied course syllabus; confirm whether Teams
+replaces Zoom)
+Use the faculty email above, not brown.ni@husky.neu.edu.
+
+Teaching Assistant Information
+Name, email and office hours: To Be Assigned. Direct programming questions to the TAs first;
+questions they cannot resolve will be forwarded to the professor.
+
+Course Prerequisites
+A strong programming background and a commitment to independent research are required.
+
+Course Description
+This course teaches the fundamentals of building agentic AI systems. Students implement the
+mechanisms that connect model calls to tools, state, memory, workflows and external services. The
+agentic loop is the organizing spine: observe the current state, select an action, execute within a
+defined boundary, inspect the result, update state, and decide whether to continue, revise, stop or
+escalate.
+Prompt engineering remains a foundation, but prompting alone is not the system. Students compare
+fixed workflows with adaptive agents, choose patterns for the problem, and build controllers whose
+actions and failures can be inspected. They extend one bounded project across the semester, moving
+from a small tool-using agent to an integrated system with persistent state, coordination, human
+controls and a reproducible handoff.
+
+The emphasis is construction: how the components work and how to make them work together. Checks
+and evidence are part of every build. The companion Computational Skepticism course examines more
+deeply what evidence justifies trusting a system’s behavior, claims and outcomes.
+Claude Code is the working environment for course exercises, with Python used to expose the
+underlying mechanisms. Students first build inspectable local mechanisms and fixtures, then use
+Claude and approved integrations to apply them. A fixture must be labeled as a fixture; a simulated tool
+result must not be presented as a live action. Access to Claude Code through Northeastern does not
+imply access to API credits or an API key.
+
+Project Tracks
+These tracks are overlapping project emphases, not separate curricula or ranked levels. All students
+complete the shared course core, assignments and research requirements under the same grading
+policy. The strong-programming prerequisite applies to every track. Every student builds a complete
+agentic loop with tool use, evidence checks and explicit stopping conditions; tracks differ in emphasis,
+not in whether students build the complete system.
+
+Track 1: Human-Facing Agent Experiences
+For students interested in the front end of agentic systems: interfaces through which people assign
+work, inspect progress and evidence, approve actions, correct an agent and take over when necessary.
+Projects emphasize making an agent’s work understandable and controllable.
+Example: a research assistant with an activity timeline, inspectable sources and approval controls
+before consequential actions.
+
+Track 2: Agent Workflows and Integration
+For students interested in connecting capabilities into working agentic workflows: APIs and MCP,
+retrieval, persistent state, routing and coordination across tasks and services. Projects emphasize how
+information and control move through a complete workflow.
+Example: an agent that researches a question, checks its sources and prepares a report for human
+review.
+
+Track 3: Agent Infrastructure and Engineering
+For students interested in the backend mechanisms that run agents: controllers, execution engines,
+queues, checkpoints, observability, permissions, failure recovery and multi-agent coordination. Projects
+emphasize durable execution and inspectable operation.
+Example: a durable agent runner that resumes from a checkpoint after an interruption without repeating
+an already completed action.
+Jobs related to Track 1 – Human-Facing Agent Experiences
+Principal Product Designer, Agentic Workflows; Agent Experience Designer; Senior Product Designer, Agent
+Experience; Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading); Conversational Design,
+Demo Engineer.
+Jobs related to Track 2 – Agent Workflows and Integration
+Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading); Conversational Design, Demo Engineer;
+Forward Deployed Engineer, Agentic Platform; Staff AI Agent Engineer – Moveworks | Implementations & Partner
+
+Success; Senior Software Engineer, Backend (AI Agent Integrations); Forward Deployed Engineering Intern (AI
+Agent); Senior Backend Engineer, Agent Infrastructure.
+Jobs related to Track 3 – Agent Infrastructure and Engineering
+Forward Deployed Engineer, Agentic Platform; Senior Software Engineer, Backend (AI Agent Integrations); Senior
+Backend Engineer, Agent Infrastructure; Software Engineer, Agent Infrastructure; Senior Software Engineer,
+Backend (AI Agent Runtime).
+These titles come from reviewed job postings and may overlap across tracks. Some roles require substantial
+experience; they illustrate career directions, not qualifications guaranteed by this course.
+
+Course Learning Outcomes
+    ●    Distinguish a prompt, a fixed workflow and an agentic system, and select an appropriate level of
+         autonomy.
+    ●    Design prompt contracts and structured outputs, and understand how probabilistic generation
+         affects downstream actions.
+    ●    Implement a feedback-driven agent loop with explicit state, validated tool calls, inspectable
+         traces and bounded stopping conditions.
+    ●    Build and compare chaining, routing, planning, reflection, evaluator–optimizer, search, parallel
+         and orchestrator–worker patterns.
+    ●    Integrate retrieval, context construction, memory and checkpointing without confusing stored
+         content with verified facts.
+    ●    Build a small MCP teaching server and connect an agent to external capabilities within a
+         defined data and authority boundary.
+    ●    Handle tool errors, partial completion, stale state, retries, duplicate actions and interrupted work.
+    ●    Implement human approval, pause, resume, cancellation and escalation controls at appropriate
+         points in a workflow.
+    ●    Deliver a reproducible agentic system, explain the pattern choices, demonstrate a failure and
+         recovery, and document human and AI contributions.
+
+Teaching Method
+The course uses a flipped format. Before class, students prepare through assigned readings and short
+instructor videos. In class, students follow Predict → Build It → Use It → Ship It → Verify. Most weeks
+extend a common project rather than introduce an unrelated toy system.
+For each central pattern, students explain the problem it solves and when not to use it; diagram state
+and control flow; implement the mechanism; run a normal and a deliberately failing case; inspect
+evidence at important transitions; and demonstrate stop, retry and escalation behavior.
+Tools such as Claude Code and Cowork are used across the builds rather than treated as isolated
+product-tour weeks. Training, fine-tuning and alignment remain supplemental conceptual material,
+distinguished from prompting, context and inference configuration; no assignment assumes access to
+Claude’s weights.
+
+Required Tools and Course Readings
+    ●    Claude Code through Northeastern: start at https://claude.northeastern.edu/. Direct API calls
+         are optional and must identify any cost and access requirement.
+    ●    Python and GitHub: reference mechanisms use Python’s standard library where practical.
+         Integration and MCP exercises may use explicitly identified dependencies. Students must
+         understand code they submit.
+
+    ●    Course repository:
+         https://github.com/nikbearbrown/info-7375-prompt-engineering-for-generative-ai. Existing
+         chapters provide source material, but their older numbering is not the new weekly sequence.
+         Use the assigned topic and Canvas reading links until chapter revisions are published.
+    ●    Agentic Best Practices: the pattern decks and companion examples support the weekly builds.
+         Five reasoning patterns, five workflow patterns, and ten checking-pattern families organize the
+         collection. The 85 loop recipes are a project library, not a list to memorize or a claim of
+         experimentally established performance.
+    ●    Nik Bear Brown, Prompt Engineering for Generative AI: selected introductory and supplemental
+         training readings. The supplied bibliography contains an unresolved ISBN; final citation to be
+         confirmed.
+    ●    Nik Bear Brown, Claude Agentic AI, Bear Brown LLC, 2026: selected instructor-provided
+         readings on tools, loops and supervision. Older chapter references must be checked against the
+         assigned edition.
+    ●    Selected Computational Skepticism chapters and instructor-provided pantry references support
+         agent anatomy, evidence, observability and operational safeguards. These are sources for
+         selected readings, not a requirement to obtain every pantry book.
+    ●    Instructor video channel: https://www.youtube.com/user/nikbearbrown. Assigned preparation
+         and exact reading links will be listed in Canvas.
+Brutalist Art is optional, not required: https://github.com/nikbearbrown/brutalist.art. Its free-default
+Kokoro, Manim and Remotion path can support recorded explanations. Higgsfield is optional;
+ElevenLabs is not required. Setup is self-serve through the repository’s HOW-TO.md. A video
+submission does not imply public uploading.
+
+Course Schedule/Topics Covered
+Week labels identify the Monday beginning each instructional week, not an additional meeting. Classes
+begin Wednesday, January 13. There are no classes Monday, January 18 (Martin Luther King Jr. Day),
+Monday, February 15 (Presidents Day), or Monday, April 19 (Patriots Day, Boston). Spring break is the
+week of March 8; classes resume March 15.
+The single course exam is Wednesday, April 21, 2027, during the scheduled class time. There is no
+final exam. No classes meet April 26–May 2; students use that period for independent final-project
+work. Final projects are due Sunday, May 2, 2027. Calendar:
+https://registrar.northeastern.edu/wp-content/uploads/sites/9/2026-2027-Academic-Calendar.pdf
+
+Week 1: From prompts to agents (week of January 11, 2027)
+Model calls, sampling, prompt contracts, structured outputs, state, tools and controllers; when a script is
+sufficient.
+Build: Implement one task as a prompt, a fixed workflow and a simple agent. Define the project’s
+intended result and boundaries.
+First meeting: Wednesday, January 13. Condenses essential material from current Chapters 1–3.
+
+Week 2: Tools and actions (week of January 18, 2027)
+Function calling, schemas, dispatch, validated inputs and outputs, least privilege and error responses.
+Build: Build a tool registry and dispatcher with bounded read/write tools and a trace of attempted and
+completed actions.
+
+Monday holiday; Wednesday class. Reuses tool-boundary and verification material.
+
+Week 3: Build the agentic loop (week of January 25, 2027)
+Observe → decide → act → inspect → update state → continue or stop. Feedback, controller state and
+budgets.
+Build: Build a controller that feeds tool observations into its next decision, with turn/cost limits and
+distinct success, failure, blocked and exhausted states.
+Extend the existing scripted-loop baseline into a feedback-driven mechanism.
+
+Week 4: Chaining and routing (week of February 1, 2027)
+Fixed sequences, typed handoffs, deterministic and model-selected branches, route validation.
+Build: Build a multistage workflow with a router; demonstrate a bad route and recovery.
+Patterns: prompt chaining and routing.
+
+Week 5: Planning and execution (week of February 8, 2027)
+ReAct, Plan-and-Execute and ReWOO; dependencies, tool evidence and replanning.
+Build: Run the same bounded task through contrasting controllers and explain where decisions and
+state reside.
+Compare explicit plans, actions and evidence, not private model reasoning.
+
+Week 6: Retrieval and context inside a loop (week of February 15, 2027)
+Source selection, retrieval, context construction, query refinement and evidence ledgers.
+Build: Build an agent that retrieves sources, identifies an evidence gap and retrieves again only when
+justified.
+Monday holiday; Wednesday class. Distinguish lexical retrieval from neural semantic search.
+
+Week 7: Memory and persistent state (week of February 22, 2027)
+Working context, durable memory, provenance, expiry, versioning and checkpoints.
+Build: Resume a task after interruption without treating stale notes as verified current facts.
+Memory and state management are developed before multi-agent coordination.
+
+Week 8: MCP and external capabilities (week of March 1, 2027)
+Client/server interaction, capability discovery, tool results and connection boundaries.
+Build: Build a small MCP teaching server and connect an agent. Demonstrate the integrated prototype.
+Week 8 Progress Reel retained from the supplied syllabus, pending the video-policy decision below.
+MCP is an interface, not the controller.
+
+Spring break: week of March 8
+No classes. Classes resume Monday, March 15.
+
+Week 9: Reflection and evaluator–optimizer loops (week of March 15, 2027)
+Draft, critique and revise; maker/checker separation; fixed criteria and limits.
+Build: Build a bounded improvement loop with a non-improvement stop and examples where the
+checker rejects the result.
+Combine reflection with explicit evidence and independent checks.
+
+Week 10: Search and parallel work (week of March 22, 2027)
+Alternative generation, Tree-of-Thoughts-style search, branch selection, parallelization and
+aggregation.
+Build: Build a search controller and parallel subtasks with explicit candidates, scores and reproducible
+aggregation.
+Inspect observable alternatives and decisions; do not require private chain-of-thought.
+
+Week 11: Multi-agent orchestration (week of March 29, 2027)
+Orchestrator–workers, delegation, handoffs, shared state and worker failure.
+Build: Build a coordinator that assigns work, reconciles results and handles a failed or stale worker.
+Make ownership and authority explicit rather than assuming agreement means correctness.
+
+Week 12: Practical work loops (week of April 5, 2027)
+Worklist burndown, measure/change/compare, change with proof and replay until clean.
+Build: Apply two loop-check patterns to the project, such as removing accessibility barriers or improving
+latency without regressions.
+End-to-end build milestone. Select examples from the 85-loop catalog.
+
+Week 13: Long-running and event-driven agents (week of April 12, 2027)
+Standing watch, schedules, queues, retries, idempotency, checkpoints and cancellation.
+Build: Build an agent that wakes for an event, performs bounded work and survives interruption without
+duplicating actions.
+Demonstrate a retry and safe restart rather than only the successful path.
+
+Week 14: Human oversight and release (week of April 19, 2027)
+Inspectable traces, approval interfaces, pause/resume/cancel, escalation, monitoring and deployment
+boundaries.
+Build: Integrate human controls and a tested recovery path; rehearse a controlled release.
+Monday, April 19: no class (Patriots Day, Boston). Wednesday, April 21: the single course exam during
+the scheduled class time. Complete the release-integration work through project work; safety and
+permissions have been present since Week 2.
+
+Week 15: Independent capstone completion and submission (week of April 26, 2027)
+System integration, pattern selection, failure recovery and reproducible handoff.
+
+Complete the capstone packet, including evidence of the complete system and a failed run followed by
+recovery. Final projects are due Sunday, May 2, 2027. The final Progress Reel remains subject to the
+video-policy clarification below.
+No class meetings or final exam April 26–May 2. This is independent final-project work, not an in-class
+presentation or reel-screening session.
+
+Learning Assessment and Final Deliverables
+Learning is assessed through quizzes, assignments, term projects and one course exam on
+Wednesday, April 21, 2027. The supplied syllabus also specifies Progress Reels in Weeks 8 and 15 as
+part of participation/assignments, subject to the video-policy clarification below. Final projects are due
+Sunday, May 2, 2027. Assessment point values must be published in Canvas; this revision does not
+establish or change grading weights.
+The final supervised agentic project retains the supplied ten-artifact packet:
+    ●    Project brief and intended result.
+    ●    Data boundary and source permissions.
+    ●    Action-surface map of tools and capabilities.
+    ●    Plan and rationale for chosen patterns.
+    ●    Approval gates and intervention points.
+    ●    Pre-mortem identifying plausible failure modes.
+    ●    Evidence from normal and deliberately failing runs.
+    ●    Runnable artifact with setup instructions.
+    ●    Audit note distinguishing attempted, completed and verified work.
+    ●    Transfer reflection and explicit human/AI contribution record.
+
+Grading Policies
+The following preserves the supplied syllabus’s grading approach. It is not replaced by the other
+courses’ scales.
+A point system is used for grading. Every assignment, project, and exam is assigned a point value,
+ranging from 1 to 1000 points. Exams cannot be made up unless prior arrangements have been made.
+
+AI-Based Grading Approach
+Students scoring 80% or higher on the absolute scale are graded relatively based on class
+performance:
+    ●    Top 25% (rounded to the nearest integer): A.
+    ●    Next 25%: A-.
+    ●    Next 25%: B+.
+    ●    Final 25%: B.
+Students below 80% use the supplied absolute scale: 78–79 = C+; 73–77 = C; 70–72 = C-; 60–69 = D;
+below 60 = F. The source also states that students below 80% cannot earn above B-. The instructor
+reserves the right to make minor adjustments for fairness.
+For assignments worth 100 points or more, the supplied AI policy also allocates 20% of total points to
+comparative quality: originality, understanding, customization and real-world applicability. The bottom
+quartile receives 5 points, the next 10, the next 15 and the top 20. Students remain responsible for
+demonstrating understanding of all submitted work.
+
+Submission, AI Use and Collaboration
+Submit through Canvas by 11:59 p.m. on the published due date. Use
+LastName_FirstName_INFO7375_Assignment_#.zip; multiple files must be zipped, not RAR, bz or 7z.
+Include the course and assignment number, collaborators, a license and the style guide used. Python
+work follows PEP 8 unless another guide is explicitly assigned.
+Identify the AI tools used, the portions assisted and how they were used. Provide the source-requested
+estimate of student versus external code, with concrete attribution rather than a percentage alone.
+Record important prompts, accepted and rejected proposals, changes and checks. Students must be
+able to explain all submitted code and content; AI assistance does not transfer responsibility.
+Generative AI may assist learning, implementation, editing and critique. Cite AI assistance and all
+external sources. Do not submit secrets, credentials or restricted personal data. Scope tool access to
+the course project and obtain the relevant authorization before consequential writes, sharing or
+deployment.
+Students may discuss readings and strategies, but submitted work must be in their own words and
+coding style, with all collaborators and copied material credited. Do not submit the same work to
+multiple courses without explicit permission. Each person must explain their contribution to
+group-produced work. The source policy assigns zero for collaboration-policy violations and refers
+repeated violations and plagiarism to OSCCR.
+
+Late Work and Exceptions
+Late work incurs a 10% penalty per day late. Students should communicate with the instructor before
+the deadline if they anticipate a late submission. Exceptions for illness or emergencies require
+instructor approval.
+
+Participation and Help
+Participation should support respectful questions, discussion and critique. Raise concerns with the
+instructor or the Dean’s office if needed. Seek help early through the TAs or ni.brown@neu.edu.
+
+University and College Policies
+
+Incomplete Grades
+An incomplete grade may be reported by the instructor when a student has failed to complete a major component
+of a required course, such as homework, a quiz or final examination, a term paper, or a laboratory project.
+Students may make up an incomplete grade by satisfying the requirements of the instructor. Be aware that
+instructors’ policies on the granting of incomplete grades may vary and that the final decision on an incomplete
+grade is up to the instructor. Instructors may deny requests for an incomplete grade. If the missing assignment(s)
+have not been submitted to the instructor within 30 days from the end of the term in which the course was offered,
+or the agreed upon due date, the grade entered will reflect the student’s grade in the course for the work
+completed and the missing assignments receiving no credit toward the final grade.
+
+Attendance/Late Work Policy
+
+Attendance Policy
+
+In each term, students enrolled in on-ground sections are expected to be on campus and attending class
+beginning with the first day of classes. Students in online sections are expected to log in and participate in class
+beginning with the first day of classes.
+
+Students who join a class after the first day of class during the university add period, or who are approved for late
+registration by the instructor and the Graduate School of Engineering, are responsible for all coursework missed
+prior to enrolling. In the interest of students’ success, the college does not support the arrival of students to class
+after the university add deadline. Enrolled students who do not attend class during the first week of a semester
+risk being dropped from the course.
+In cases where an enrolled student cannot arrive to campus by the first day of class due to circumstances beyond
+their control, it is the student’s responsibility to contact the instructor for approval and notify the Graduate School
+of Engineering.
+Students registered in SEIS courses (INFO, CSYE, and DAMG) are allowed a maximum of 2 absences per
+course, with 3 or more absences resulting in an ‘F’ for that course. Course instructors are not expected to make
+accommodations, and students are expected to inform their instructors of any absences in advance of the class.
+Should a student anticipate being unable to attend 3 or more classes, they should discuss their situation with their
+Academic Advisor to explore other types of leave and accommodations in accordance with the University’s
+academic and global entry expectations. Students may be asked to share communications about class absences
+with their Academic Advisor. If a student is sick long-term or experiences a medical issue that prevents class
+attendance, it is strongly encouraged that they speak with their Academic Advisor
+(coe-gradadvising@northeastern.edu) to learn more about the Medical Leave of Absence. International students
+should review the Office of Global Services webpage to understand their visa compliance requirements.
+Teaching Assistants (TAs) or Instructional Assistants (IAs) will be present at each class to collect student
+attendance.
+
+Late Work Policy
+Late work incurs a 10% penalty per day late. Students should communicate with the instructor before the deadline
+if they anticipate a late submission. Exceptions for illness or emergencies require instructor approval.
+
+Absence Because of Religious Beliefs
+
+Any student who is unable, because of their religious beliefs, to attend classes or to participate in any
+examination, study, or work requirement will be provided with an opportunity to make up such examination, study,
+or work requirement that they may have missed because of such absence on any particular day, provided that
+such makeup examination or work does not create an unreasonable burden upon the university. Students should
+make appropriate arrangements with the instructor in advance of the absence, preferably at least two weeks
+before the religious observance. The University Policy on Instructional Accommodations for Student Religious
+Observance can be found at: https://policies.northeastern.edu/policy201/
+A student seeking an accommodation under this policy must provide a written request to the student’s faculty
+member: (i) within 14 calendar days from the first day of classes of the academic semester in which the student is
+requesting accommodations and (ii) identifying the specific dates the student requests accommodations.
+If a student is requesting religious accommodations for multiple classes, the student must submit a written request
+to each of their faculty members.
+The faculty member will evaluate and respond to all requests to reasonably accommodate a student and may
+require the student to provide additional information about the request. The faculty member may consult with the
+Dean for Cultural and Spiritual Life or other appropriate University officials in evaluating the student’s
+accommodation request. The faculty member may deny an accommodation request if it results in the fundamental
+alteration of the nature or operation of the academic program or course or creates an undue hardship. The faculty
+member will provide the student with a written decision regarding the accommodation request.
+Appeals Procedures: A student may appeal a decision made by the faculty member under this policy by
+submitting the appeal in writing to the Office of the Dean of the respective school or college of the class the
+student is seeking accommodations no later than five (5) calendars after the faculty member’s decision on the
+requested accommodation. The decision of the Dean or designee will be final.
+
+Course Evaluations
+
+Student feedback on their learning experience is valuable and helps improve future courses. We encourage all
+students to complete the course evaluation surveys when they become available.
+Surveys are distributed at both the midterm mark and the end of the term via email and are completely
+anonymous and confidential. Any questions about the surveys can be directed to
+SEIS-programs@coe.northeastern.edu
+
+SEIS Student Feedback
+
+Students who would like to provide the SEIS unit with anonymous feedback on this particular course, Teaching
+Assistants, Instructional Assistants, professors, or to provide general feedback regarding their program, may do
+so using this survey: https://neu.co1.qualtrics.com/jfe/form/SV_cTIAbH7ZRaaw0Ki
+
+Academic Integrity
+
+A commitment to the principles of academic integrity is essential to the mission of Northeastern University. The
+promotion of independent and original scholarship ensures that students derive the most from their educational
+experience and their pursuit of knowledge. Academic dishonesty violates the most fundamental values of an
+intellectual community and undermines the achievements of the entire University.
+As members of the academic community, students must become familiar with their rights and responsibilities. In
+each course, they are responsible for knowing the requirements and restrictions regarding research and writing,
+examinations of whatever kind, collaborative work, the use of study aids, the appropriateness of assistance, and
+other issues. Students are responsible for learning the conventions of documentation and acknowledgment of
+sources in their fields. Northeastern University expects students to complete all examinations, tests, papers,
+creative projects, and assignments of any kind according to the highest ethical standards, as set forth either
+explicitly or implicitly in this Code or by the direction of instructors.
+The following is a broad overview, but not an all-encompassing definition, of what constitutes a violation of
+academic integrity:
+Cheating: The University defines cheating as using or attempting to use unauthorized materials, information, or
+study aids in any academic exercise. When completing any academic assignment, a student shall rely on their
+own mastery of the subject.
+Fabrication: The University defines fabrication as falsification, misrepresentation, or invention of any information,
+data, or citation in an academic exercise.
+Plagiarism: The University defines plagiarism as using as one’s own the words, ideas, data, code, or other original
+academic material of another without providing proper citation or attribution. Plagiarism can apply to any
+assignment, either final or drafted copies, and it can occur either accidentally or deliberately. Claiming that one
+has “forgotten” to document ideas or material taken from another source does not exempt one from plagiarizing.
+Unauthorized Collaboration: The University defines unauthorized collaboration as instances when students submit
+individual academic works that are substantially similar to one another. While several students may have the
+same source material, any analysis, interpretation, or reporting of data required by an assignment must be each
+individual’s independent work unless the instructor has explicitly granted permission for group work.
+Participation in Academically Dishonest Activities: The University defines participation in academically dishonest
+activities as any action taken by a student with the intention of gaining an unfair advantage over other students.
+Facilitating Academic Dishonesty: The University defines facilitating academic dishonesty as intentionally or
+knowingly helping or contributing to the violation of any provision of this policy.
+Please visit https://osccr.sites.northeastern.edu/academic-integrity-policy/ to access the full academic integrity
+policy.
+
+University Health and Counseling Services
+
+As a student enrolled in this course, you are fully responsible for assignments, work, and course materials as
+outlined in this syllabus and in the classroom. Over the course of the semester if you experience any health
+issues, please contact UHCS.
+For more information, visit https://www.northeastern.edu/uhcs.
+
+Student Accommodations/Disability Access Services (DAS)
+
+Northeastern University and Disability Access Services (DAS) are committed to providing disability services that
+enable students who qualify under Section 504 of the REHABILITATION ACT and THE AMERICANS WITH
+DISABILITIES ACT AMENDMENTS ACT (ADAAA) to participate fully in the activities of the university. To receive
+accommodations through DAS, students must provide documentation of a disability that demonstrates a current
+substantial limitation. Accommodations are approved based on a review of the information that is submitted and
+reviews are done on a case-by-case basis.
+If the course is conducted in an on-ground (in-person) format, students are expected to attend class physically as
+scheduled. Professors are not required to provide virtual attendance links unless a student has documented
+accommodation approved by the Disability Access Services (DAS) office and their Academic Advisor. If a student
+requires accommodation for remote participation, they must submit a formal request through the Disability Office
+and coordinate with their Academic Advisor prior to the course start date.
+For more information, visit https://disabilityaccessservices.sites.northeastern.edu/
+
+Office of Global Services
+
+As an F-1, J-1, or Study Permit student, you must meet certain obligations in order to maintain lawful
+nonimmigrant status. Maintaining status is necessary in order to retain eligibility for the benefits of F-1 or J-1
+status, such as employment authorization and program extension, and can be crucial to a successful application
+for a change or adjustment of nonimmigrant status in the future. Failure to maintain your nonimmigrant status can
+result in serious problems with immigration and could lead to deportation from the U.S. or Canada.
+Students must maintain on-ground presence throughout the academic term. At Northeastern, there are four
+different defined instructional methods: Traditional, Hybrid, Live Cast, and Online. Traditional, Hybrid, and Live
+Cast courses meet the Visas’ on-ground presence requirements. Online courses do not meet the Visas’
+on-ground presence requirements.
+Students enrolled in Summer courses should adhere to OGS guidelines on maintaining status during the Summer
+term.
+For more information please visit,
+https://international.northeastern.edu/ogs/current-students/understanding-visa-requirements/guidelines-on-maintai
+ning-status/
+
+Library Services
+
+The Northeastern University Library is at the hub of campus intellectual life. Resources include over 900,000 print
+volumes, 206,500 e-books, and 70,225 electronic journals.
+For more information and for education specific resources, visit https://library.northeastern.edu
+Network Campus Library Services: Northeastern University Library Global Campus Portals
+
+24/7 Canvas Technical Help
+For immediate technical support for Canvas, call 617-373-4357 or email help@northeastern.edu
+Canvas Student Resources: https://canvas.northeastern.edu/student-resources/
+
+For assistance with my Northeastern e-mail, and basic technical support:
+Visit ITS at https://its.northeastern.edu
+Email: help@northeastern.edu
+ITS Customer Service Desk: 617-373-4357
+
+Outreach, Engagement, Belonging
+
+Northeastern University is committed to fostering a community of belonging, which is essential to the
+advancement of Northeastern University’s mission of teaching and research. Our university is stronger as a result
+of the varied backgrounds, experiences, and perspectives that all members of our global community bring to the
+pursuit of knowledge. Embracing this pluralism is not the work of one office, department, or academic unit. It is a
+shared responsibility that spans disciplines and boundaries. By harnessing the power of our differences, we will
+continue to light the path to bold new ideas and life-changing discoveries.
+It is my intention that students from all backgrounds and perspectives will be well served by this course, and that
+the diverse experiences that students bring to this class will be viewed as an asset. I welcome individuals of all
+ages, backgrounds, beliefs, ethnicities, genders, gender identities, gender expressions, national origins, religious
+affiliations, sexual orientations, socioeconomic background, family education level, ability – and other visible and
+nonvisible differences. All members of this class are expected to contribute to a respectful, welcoming and
+belonging environment for every other member of the class. Your suggestions are encouraged and appreciated.
+Please visit Belonging at Northeastern – Northeastern Provost for complete information.
+
+Policy on Sexual and Gender-Based Harassment and Title IX
+
+Northeastern University prohibits sex discrimination, sexual harassment, sexual assault, dating violence, domestic
+violence, stalking, sexual exploitation, gender-based harassment, and retaliation. The Policy on Sexual and
+Gender-Based Harassment and Title IX (https://policies.northeastern.edu/policy104/) describes how the university
+responds to reports of this conduct and sets out the rights and responsibilities of everyone involved. It applies to
+students, faculty, staff, volunteers, guests, alumni, and third parties participating in university programs or
+activities, including admission and employment. The university can also address conduct that occurs on co-op or
+in other external work settings when the effects reach a student's education here.
+All university employees other than designated Confidential Employees, including faculty and teaching assistants,
+must report information about possible violations to the Office for University Equity and Compliance. Confidential
+resources are available to students who want to speak with someone who is not required to report. These include
+University Health and Counseling Services, the Sexual Violence Resource Center, and Confidential Resource
+Advising, reachable at 617-373-4459 through the Office of Prevention and Education.
+Students who are pregnant or have a related condition may request reasonable modifications, including schedule
+changes, extensions on coursework, and rescheduled exams, through the Title IX Coordinator or Disability
+Access Services.
+Reports may be made to OUEC at https://ouec.northeastern.edu, ouec@northeastern.edu, or 617.373.4644. A
+full list of reporting options and confidential resources appears at https://ouec.northeastern.edu/resources/. For
+emergencies, contact NUPD at 617-373-3333.
+

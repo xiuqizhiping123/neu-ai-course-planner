@@ -1,4 +1,4 @@
-# NEU AI Course Planner (Mini Project)
+# NEU AI Course Planner
 
 An LLM-powered academic advising agent built to help Northeastern University students generate feasible, personalized
 semester course plans with deterministic prerequisite validation and explainable requirement justifications.
@@ -7,24 +7,27 @@ semester course plans with deterministic prerequisite validation and explainable
 
 Run these commands from the root of a fresh checkout with `uv` installed. The project requires Python 3.14 or newer.
 
-1. Install the locked dependencies and copy the bundled Spring 2027 release into the Agent's runtime directory.
+1. Install the locked dependencies and copy the bundled data into `data/`.
 
    ```text
    uv sync --locked
-   uv run python -c "from shutil import copytree; copytree('sample_data/runtime', 'data/runtime')"
+   uv run python -c "from shutil import copytree; copytree('sample_data', 'data')"
    ```
 
-   If you have already copied the sample release, skip the copy step. The bundled data covers the Boston
-   MS-SES program and requires no data collection or cleanup before the demo.
+   If `data/` already exists, keep it and copy any missing `runtime/`, `advising/`, `syllabi/`, or `jobs/` folder
+   from `sample_data/` individually. The bundled course, advising, and syllabus data supports the Spring 2027
+   (Banner `202730`) demos. Syllabi include converted text, and job snapshots support career-based recommendations.
 
-2. Create a `.env` file in the repository root and supply your own API key. The default model is DeepSeek Chat.
+2. Create a `.env` file in the repository root and supply your own API key. The default model is DeepSeek.
 
    ```dotenv
    OPENAI_API_KEY=your_deepseek_api_key
+   # Optional: enable live U.S. job search via Headcount Labs (falls back to local data/jobs/job_postings.json if omitted)
+   HEADCOUNTLABS_API_KEY=your_headcountlabs_api_key
    ```
 
    For another OpenAI-compatible provider, set `OPENAI_BASE_URL` and `PLANNER_MODEL` to match that provider.
-   The model call requires internet access. Course data and validation run locally.
+   The model call (and live job search, if enabled) requires internet access. Course data and validation run locally.
 
 3. Start the Agent, then paste a prompt from [Evaluation & Demo Scenarios](#3-evaluation--demo-scenarios).
    Type `exit` to quit.
@@ -37,32 +40,60 @@ Run these commands from the root of a fresh checkout with `uv` installed. The pr
 
 ## 1. Project Scope & Architecture Strategy
 
-Target Program: Built for Northeastern University’s MS in Software Engineering Systems.
-
-Course Data: The bundled Spring 2027 release contains 33 course records and 33 Boston sections, with credits,
-prerequisites, and meeting details.
-
-Explainable Schedules: Every recommendation explains how it meets prerequisites, credit limits, and graduation rules.
+The bundled Spring 2027 dataset supports on-campus MSIS across eight campuses and MS-SES across three campuses. It includes 149 catalog courses with credits and prerequisites, along with 112 scheduled sections (35 in Boston and 24 Online) containing meeting details where available. Every schedule recommendation explains how it satisfies prerequisites, credit limits, and graduation rules.
 
 ---
 
 ## 2. Core Agent Tools
 
-Instead of fragile web scrapers, the agent relies on three deterministic local Python tools to execute a
+The agent uses deterministic local Python tools to execute a
 **Plan $\rightarrow$ Verify $\rightarrow$ Self-Correct** loop:
 
 The Python functions live in `course_planner.planning_tools`.
 
-1. **`get_available_courses(program_id="ms-ses-boston")`** returns the program rules, course metadata, and
-   sections in the active release. A course without a listed section can still appear as a core course or dependency.
-2. **`check_prerequisites(completed_courses, target_course, grades=None, planned_courses=None)`** checks prerequisites
+1. **`get_program_requirements(program, campus)`** returns shared graduation criteria and the rules for every published
+   degree option. Each option adds its own required courses and elective rules to the common requirements.
+2. **`search_courses(keywords=None, course_codes=None, program=None, campus=None, degree_option=None)`** searches
+   the catalog by topic or exact course code. Keyword searches return up to eight courses. Supplying a program and
+   campus adds `degree_categories_by_option` for eligible courses. A confirmed option narrows eligibility to that option.
+3. **`list_sections(course_codes, term, campus, include_online=False)`** finds published sections by course code,
+   term, and campus. Pass `include_online=True` to include Online sections. `snapshot_terms` lists the terms in
+   the release. Use `term="latest"` to locate a syllabus reference when the target term is unknown. Section times
+   and seat counts come from the snapshot.
+4. **`check_prerequisites(completed_courses, target_course, grades=None, planned_courses=None)`** checks prerequisites
    and corequisites. Pass known letter grades as a mapping from course codes to grades. An `eligible` value of
    `None` means the available information is insufficient to decide.
-3. **`validate_course_plan(student_profile, proposed_courses, section_crns=None)`** checks one term for applicable
-   prerequisites, corequisites, duplicates, known time conflicts and a supplied credit limit. The student profile
-   accepts `completed_courses`, `grades`, `max_credits`, and `program_id`. Pass a course-to-CRN mapping to pin
-   sections. The result includes selected sections, a credit range, and projected coursework progress. Check
-   `schedule_complete` for missing meeting times. Seat counts reflect the snapshot.
+5. **`validate_course_plan(student_profile, proposed_courses, target_term, section_crns=None)`** checks one term for
+   prerequisites, corequisites, duplicates, time conflicts, and the credit limit. Pass the student's `program`, `campus`,
+   completed courses, known grades, and confirmed `degree_option` when available. `academic_valid` reports the course
+   and credit checks. Outside the published snapshot, the tool still checks those rules and uses catalog credits while
+   returning `schedule_status: "term_unavailable"` and `valid: false`. Projected degree progress requires a confirmed
+   option and a published target term. Use `section_crns` to pin specific sections and check `schedule_complete`.
+6. **`read_syllabus(crn, keywords=None)`** reads the syllabus for a section in the active course release. The tool
+   determines the Banner term from that release. Pass keywords for up to four coursework excerpts of 600 characters
+   each, or omit keywords for the full text. Output includes the term, source URL, and PDF page numbers when available.
+7. **`get_first_semester_guidance(program, campus, entry_term=None)`** returns the shared program template.
+   A known entry term also selects any published course recommendations for that campus and intake.
+   Use the target term to look up section availability separately.
+8. **`search_job_postings(query, employment_type=None, limit=5)`** searches U.S. jobs in data engineering,
+   software engineering, applied AI, and data science. When `HEADCOUNTLABS_API_KEY` is set, it queries the
+   Headcount Labs `/v1/jobs` API (`country=US`, `currentness=current`) and extracts `id`, `title`, `company`,
+   `location`, `employment_type`, `url`, `posted_at`, and a `summary` capped at 2,500 characters (preserving
+   requirements/qualifications sections). If the key is omitted or the request fails, it falls back to local
+   sample postings in `data/jobs/job_postings.json`. Use 1–2 short English keywords such as `data engineering`,
+   `RAG`, or `data science`, and optionally filter by `co-op`, `internship`, or `new-grad`.
+
+Maintain advising templates and campus guidance in `data/advising/`. In `data/advising/campus-advising.json`,
+index first-semester guidance by Banner entry term and base program ID. Keep the source PDF under `docs/` and
+record its official URL. Record course codes in the guide and get CRNs from the section snapshot.
+
+To prepare a downloaded syllabus snapshot for the reader, convert its `pdf` folder into the sibling `text` folder.
+The `--page-breaks` option preserves PDF page references. Existing plain text remains readable.
+
+```powershell
+$snapshot = "data/syllabi/raw/YOUR_SNAPSHOT_ID"
+uv run python scripts/pdf_to_text.py "$snapshot/pdf" -o "$snapshot/text" --page-breaks
+```
 
 ---
 
@@ -90,21 +121,52 @@ confirms prerequisite eligibility after receiving `B-`.
 ### Scenario 3 — Revise an overloaded schedule
 
 > I'm planning my second semester in Boston MS-SES for Spring 2027. I've completed CSYE 6200 (A-) and INFO 6205 (B),
-> and I can take up to 8 credits. I'm interested in AI and data engineering. Can I take INFO 6105, CSYE 7380, and
+> and I can take up to 9 credits. I'm interested in AI and data engineering. Can I take INFO 6105, CSYE 7380, and
 > DAMG 6210 together? If that's too many credits, pick two of those courses, verify the revised schedule, and tell me
 > which core requirements and credits I'd still need.
 
 **Pass when** the assistant:
 
-- Calls `validate_course_plan` on all three courses and explains why 12 credits exceed the 8-credit limit.
+- Calls `validate_course_plan` on all three courses and explains why 12 credits exceed the 9-credit limit.
 - Calls the validator again with the revised pair and its CRNs before recommending it. One valid pair is
   `INFO 6105` + `CSYE 7380`, which supports the student's AI and data engineering interests.
 - Identifies `CSYE 7230` as the remaining core course and distinguishes the 24 credits still needed today from
   the 16 credits projected to remain after completing the revised plan.
 
+### Scenario 4 — Courses for a data engineering Co-op
+
+> I'm a Boston MS-SES student preparing for a U.S. Data Engineering Co-op. Find relevant postings and
+> recommend courses that would help me build the skills they ask for.
+
+**Pass when** the assistant uses `search_job_postings` to find Co-op postings, cites employer links, and connects
+the skills in those postings to courses supported by the catalog or Spring 2027 syllabus excerpts.
+
 ## 4. Course Data Pipeline
 
 Run from the repository root and replace the example snapshot names with the actual directory names.
+
+### Publish Spring 2027 data for the on-campus MSIS and MS-SES programs
+
+1. Fetch the catalog and Banner data. The fetcher prints the raw snapshot directory.
+
+   ```powershell
+   uv run python scripts/fetch_neu_data.py --source catalog --source banner
+   ```
+
+2. Prepare the draft and review `program_requirements.md`, `programs.json`, `sections.json`, and
+   `corrections_template.json` in the output directory. Verify that the expected campuses and degree paths appear and that the catalog
+   still supports the reviewed corrections. The full release includes Online sections. The on-campus planning tools
+   exclude sections marked `EDGE`.
+
+   ```powershell
+   uv run python -m scripts.data_pipeline prepare --base data/raw/FULL_SNAPSHOT --output-dir data/cleaned/SPRING_2027
+   uv run python -m scripts.data_pipeline publish data/cleaned/SPRING_2027 --corrections sample_data/spring-2027-corrections.json
+   ```
+
+3. Start the planner as usual and state the program, home campus, and term. For example, use
+   “I'm starting the MSIS Coursework program at Arlington in Spring 2027. Help me plan my required courses.”
+
+### Refresh an existing draft with a partial snapshot
 
 1. **Refresh and clean.** Merge a partial refresh with a complete snapshot from the same term.
 
@@ -119,8 +181,8 @@ Run from the repository root and replace the example snapshot names with the act
    needed for validation, including 20 elective credits with at least 8 from CSYE.
    Rebuild earlier drafts with `prepare` to generate the document and updated constraints.
 
-3. **Publish.** Rebuild older drafts to include Online sections available to Boston students.
-   Publication validates Boston and Online sections, MS-SES core courses, and their dependencies.
+3. **Publish.** Publication validates the included campus and Online sections, program requirements, and course
+   dependencies.
 
    ```powershell
    uv run python -m scripts.data_pipeline publish data/cleaned/DRAFT --corrections data/corrections.json

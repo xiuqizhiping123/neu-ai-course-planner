@@ -1,0 +1,399 @@
+Page | 1 
+ 
+Accounting and Budgetary Systems for Engineers 
+[Spring 2027] 
+ 
+Course Information  
+Course Title: Accounting and Budgetary Systems for Engineers 
+Course Number: INFO7225   
+Term and Year: Spring 2027 
+Credit Hour: 4 SH 
+CRN: 35503 
+Course Format: Remote/Online Lecture 
+ 
+Instructor Information  
+Full Name: Shiaoming Shi 
+Email Address: s.shi@northeastern.edu 
+Office Hours: TBD 
+ 
+Instructor Biography 
+Have been a full-time teaching faculty with the College since 2013. Graduated from Carnegie 
+Mellon University and University of Pittsburgh with MBA and PhD degrees, respectively.  
+ 
+Teaching Assistant Information 
+Full Name: TBA 
+Email Address: TBA 
+Office Hours: TBA 
+ 
+Course Prerequisites  
+None 
+ 
+Course Description  
+Covers the latest engineering principles necessary for building complex software systems that 
+comply with recognized standards in the financial industry. With automated business processes 
+today, risk and responsibility are shifting to information technology (IT) systems. Offers students 
+an opportunity to learn how to incorporate information-based controls related to the financial 
+industry that signal trouble, detect violations, and provide accountability, as well as a working 
+approval process. Emphasizes software design. Seeks to help engineers construct complex 
+software from a sophisticated engineering perspective. Examines how to put together cutting-
+edge organizational systems that people in the financial world can put to good use. Designed to 
+prepare students for jobs in the building, maintaining, and employment of such information 
+systems.
+
+Page | 2 
+ 
+Course Learning Outcomes 
+• Apply a working knowledge of the fundamentals of accounting, finance, tax, internal 
+controls, and budget development to specific fact patterns and problem sets. 
+• Develop and present financial statements for a software development or related entity. 
+• Become familiar with accounting information systems and various business processes. 
+• Communicate verbally and in writing about key terminology relating to Accounting, 
+Finance, Tax, Internal Controls, and Budget. 
+• Recognize the challenges and issues facing management with respect to Accounting, 
+Finance, Tax, Internal Controls, and budget development. 
+Required Tools and Course Textbooks.  
+A working personal computer. 
+1) Core Concepts of Accounting Information Systems 
+          14th Edition, MG. Simkin, JL. Worrell, AA. Savage; ISBN: 978-1-119-37354-4 
+          February 2018 (Rent or buy a copy from an online book vendor or the publisherLinks to 
+an external site.) 
+      2) Principles of Accounting, Volume 1, Financial Accounting (free online textbook on 
+openstax) 
+      3) Principles of Accounting, Volume 2, Managerial Accounting (free online textbook on 
+openstax) 
+      4) Reading Materials 
+ 
+Course Schedule/Topics Covered.  
+ 
+• Evening online classes (Zoom meetings) from 6 to 9 pm ET on Mondays, 1/25, 2/1, 
+2/8, 2/22, 3/1, 3/15, 3/22, 3/29, 4/5, 4/12 
+• Holidays, no class: Monday, Jan 18 (MLK Jr Day); Mon Feb 15 (Presidents Day); Mon 
+3/8 (Spring Break); Mon Apr 19 (Patriots Day) 
+ 
+• Weekly HW assignments will be posted on the course Canvas “Assignments” page. 
+• AIS quiz 1 covers AIS textbook (Core Concepts of Accounting Information Systems), 
+chapters 1, 2, 3, 4, 5, 6, and 7. 
+• AIS quiz 2 covers AIS textbook, chapters 8, 9, 10, and 11. 
+• Quiz dates: quiz 1 – Monday, March 1; quiz 2 – Monday, March 29 
+• Final exam topics: financial accounting and managerial accounting 
+• Final exam date and time: Monday, April 26, 6:00 pm to 8:00 pm ET 
+• Faculty grade deadline: May 4, Tuesday, 2 pm 
+ 
+Topic 
+ 
+1. Accounting information systems (AIS) and the accountant 
+2. Accounting on the internet
+
+Page | 3 
+ 
+3. Information technology and AIS 
+4. Accounting and data analytics 
+5. Integrated accounting and enterprise software 
+6. Internal control systems and risk management 
+7. Computer controls for organizations and AIS 
+ 
+8.  AIS and business processes: business process fundamentals 
+Textbook 2, Financial Accounting: 
+  8.1 Components of accounting information system (AIS) 
+  8.2 Accounting records & accounting information flow 
+  8.3 Analyzing and recording business transactions 
+  8.4 Cash basis vs. accrual basis accounting 
+  8.5 Preparation of financial statements 
+  8.6 Special topic 1: merchandising transactions 
+  8.7 Special topic 2: long-term assets accounting 
+  8.8 Completing the accounting cycle 
+ 
+9.  The production process and accounting subsystems 
+Textbook 3, Managerial Accounting: 
+  9.1 Introduction to managerial accounting 
+  9.2 Building blocks of managerial accounting 
+  9.3 Cost-volume-profit analysis 
+  9.4 Job order costing 
+  9.5 Process costing 
+  9.6 Activity-based costing 
+  9.7 Budgeting process 
+  9.8 Standard costs and variances 
+ 
+10. Cybercrime, fraud, and ethics 
+11. Information technology auditing 
+12. Impact of GenAI on accounting 
+ 
+Assignment Grading 
+ 
+Participation & attendance 6% 
+Homework assignments 8% 
+AI applications for accounting & finance 6% 
+AIS (accounting information systems) quiz 1 15% 
+AIS quiz 2 15% 
+Final exam 50% 
+Total 100%
+
+Page | 4 
+ 
+Grading Scale 
+ 
+Percentage Range Letter Grade Grade Point Equivalent 
+90.0–100.0% A 4.000 
+85.0–89.9% A- 3.667 
+80.0–84.9% B+ 3.333 
+70.0–79.9% B 3.000 
+65.0–69.9% B- 2.667 
+60.0–64.9% C+ 2.333 
+55.0–59.9% C 2.000 
+50.0–54.9% C- 1.667 
+49.9% and Below F 0.000 
+ 
+Incomplete Grades 
+ 
+An incomplete grade may be reported by the instructor when a student has failed to complete a 
+major component of a required course, such as homework, a quiz or final examination, a term 
+paper, or a laboratory project. Students may make up an incomplete grade by satisfying the 
+requirements of the instructor. Be aware that instructors’ policies on the granting of incomplete 
+grades may vary and that the final decision on an incomplete grade is up to the instructor. 
+Instructors may deny requests for an incomplete grade.  If the missing assignment(s) have 
+not been submitted to the instructor within 30 days from the end of the term in which the course 
+was offered, or the agreed upon due date, the grade entered will reflect the student’s grade in 
+the course for the work completed and the missing assignments receiving no credit toward the 
+final grade. 
+ 
+Generative AI Policy 
+AI assistance in completion of all homework assignments, quizzes, and exams are NOT 
+ALLOWED. 
+ 
+Attendance/Late Work Policy  
+Attendance Policy 
+In each term, students enrolled in on-ground sections are expected to be on campus and 
+attending class beginning with the first day of classes. Students in online sections are expected 
+to log in and participate in class beginning with the first day of classes.
+
+Page | 5 
+ 
+Students who join a class after the first day of class during the university add period, or who are 
+approved for late registration by the instructor and the Graduate School of Engineering, are 
+responsible for all coursework missed prior to enrolling. In the interest of students’ success, the 
+college does not support the arrival of students to class after the university add deadline. 
+Enrolled students who do not attend class during the first week of a semester risk being 
+dropped from the course. 
+In cases where an enrolled student cannot arrive to campus by the first day of class due to 
+circumstances beyond their control, it is the student’s responsibility to contact the instructor for 
+approval and notify the Graduate School of Engineering. 
+Students registered in SEIS courses (INFO, CSYE, and DAMG) are allowed a maximum of 2 
+absences per course, with 3 or more absences resulting in an ‘F’ for that course. Course 
+instructors are not expected to make accommodations, and students are expected to inform 
+their instructors of any absences in advance of the class. Should a student anticipate being 
+unable to attend 3 or more classes, they should discuss their situation with their Academic 
+Advisor to explore other types of leave and accommodations in accordance with the University’s 
+academic and global entry expectations. Students may be asked to share communications 
+about class absences with their Academic Advisor. If a student is sick long-term or experiences 
+a medical issue that prevents class attendance, it is strongly encouraged that they speak with 
+their Academic Advisor (coe-gradadvising@northeastern.edu) to learn more about the Medical 
+Leave of Absence. International students should review the Office of Global Services webpage 
+to understand their visa compliance requirements. 
+Teaching Assistants (TAs) or Instructional Assistants (IAs) will be present at each class to collect 
+student attendance. 
+Late Work Policy 
+Students must submit assignments by the deadline in the time zone noted in the syllabus. 
+Students must communicate with the faculty prior to the deadline if they anticipate work will be 
+submitted late. Work submitted late without prior communication with faculty will not be graded.  
+Absence Because of Religious Beliefs 
+Any student who is unable, because of their religious beliefs, to attend classes or to participate 
+in any examination, study, or work requirement will be provided with an opportunity to make up 
+such examination, study, or work requirement that they may have missed because of such 
+absence on any particular day, provided that such makeup examination or work does not create 
+an unreasonable burden upon the university. Students should make appropriate arrangements 
+with the instructor in advance of the absence, preferably at least two weeks before the religious 
+observance. The University Policy on Instructional Accommodations for Student Religious 
+Observance can be found at: https://policies.northeastern.edu/policy201/
+
+Page | 6 
+ 
+A student seeking an accommodation under this policy must provide a written request to the 
+student’s faculty member: (i) within 14 calendar days from the first day of classes of the 
+academic semester in which the student is requesting accommodations and (ii) identifying the 
+specific dates the student requests accommodations. 
+If a student is requesting religious accommodations for multiple classes, the student must 
+submit a written request to each of their faculty members.  
+The faculty member will evaluate and respond to all requests to reasonably accommodate a 
+student and may require the student to provide additional information about the request. The 
+faculty member may consult with the Dean for Cultural and Spiritual Life or other appropriate 
+University officials in evaluating the student’s accommodation request. The faculty member may 
+deny an accommodation request if it results in the fundamental alteration of the nature or 
+operation of the academic program or course or creates an undue hardship. The faculty 
+member will provide the student with a written decision regarding the accommodation 
+request.      
+Appeals Procedures: A student may appeal a decision made by the faculty member under this 
+policy by submitting the appeal in writing to the Office of the Dean of the respective school or 
+college of the class the student is seeking accommodations no later than five (5) calendars after 
+the faculty member’s decision on the requested accommodation.  The decision of the Dean or 
+designee will be final. 
+ 
+Course Evaluations 
+Student feedback on their learning experience is valuable and helps improve future courses. We 
+encourage all students to complete the course evaluation surveys when they become available.  
+ 
+Surveys are distributed at both the midterm mark and the end of the term via email and are 
+completely anonymous and confidential. Any questions about the surveys can be directed to 
+SEIS-programs@coe.northeastern.edu  
+ 
+SEIS Student Feedback 
+Students who would like to provide the SEIS unit with anonymous feedback on this particular 
+course, Teaching Assistants, Instructional Assistants, professors, or to provide general feedback 
+regarding their program, may do so using this survey: 
+https://neu.co1.qualtrics.com/jfe/form/SV_cTIAbH7ZRaaw0Ki  
+ 
+Academic Integrity  
+A commitment to the principles of academic integrity is essential to the mission of Northeastern 
+University. The promotion of independent and original scholarship ensures that students derive 
+the most from their educational experience and their pursuit of knowledge. Academic 
+dishonesty violates the most fundamental values of an intellectual community and undermines 
+the achievements of the entire University.
+
+Page | 7 
+ 
+ 
+As members of the academic community, students must become familiar with their rights and 
+responsibilities. In each course, they are responsible for knowing the requirements and 
+restrictions regarding research and writing, examinations of whatever kind, collaborative work, 
+the use of study aids, the appropriateness of assistance, and other issues. Students are 
+responsible for learning the conventions of documentation and acknowledgment of sources in 
+their fields. Northeastern University expects students to complete all examinations, tests, papers, 
+creative projects, and assignments of any kind according to the highest ethical standards, as set 
+forth either explicitly or implicitly in this Code or by the direction of instructors.  
+ 
+The following is a broad overview, but not an all-encompassing definition, of what constitutes a 
+violation of academic integrity: 
+ 
+Cheating: The University defines cheating as using or attempting to use unauthorized materials, 
+information, or study aids in any academic exercise. When completing any academic 
+assignment, a student shall rely on their own mastery of the subject. 
+ 
+Fabrication: The University defines fabrication as falsification, misrepresentation, or invention of 
+any information, data, or citation in an academic exercise. 
+ 
+Plagiarism: The University defines plagiarism as using as one’s own the words, ideas, data, 
+code, or other original academic material of another without providing proper citation or 
+attribution. Plagiarism can apply to any assignment, either final or drafted copies, and it can 
+occur either accidentally or deliberately. Claiming that one has “forgotten” to document ideas or 
+material taken from another source does not exempt one from plagiarizing. 
+ 
+Unauthorized Collaboration: The University defines unauthorized collaboration as instances 
+when students submit individual academic works that are substantially similar to one another. 
+While several students may have the same source material, any analysis, interpretation, or 
+reporting of data required by an assignment must be each individual’s independent work unless 
+the instructor has explicitly granted permission for group work. 
+ 
+Participation in Academically Dishonest Activities: The University defines participation in 
+academically dishonest activities as any action taken by a student with the intention of gaining 
+an unfair advantage over other students. 
+ 
+Facilitating Academic Dishonesty: The University defines facilitating academic dishonesty as 
+intentionally or knowingly helping or contributing to the violation of any provision of this policy. 
+ 
+Please visit https://osccr.sites.northeastern.edu/academic-integrity-policy/ to access the full 
+academic integrity policy.
+
+Page | 8 
+ 
+University Health and Counseling Services 
+As a student enrolled in this course, you are fully responsible for assignments, work, and course 
+materials as outlined in this syllabus and in the classroom. Over the course of the semester if 
+you experience any health issues, please contact UHCS.  
+ 
+For more information, visit https://www.northeastern.edu/uhcs.  
+ 
+Student Accommodations/Disability Access Services (DAS) 
+Northeastern University and Disability Access Services (DAS) are committed to providing 
+disability services that enable students who qualify under Section 504 of the REHABILITATION 
+ACT and THE AMERICANS WITH DISABILITIES ACT AMENDMENTS ACT (ADAAA) to 
+participate fully in the activities of the university. To receive accommodations through DAS, 
+students must provide documentation of a disability that demonstrates a current substantial 
+limitation. Accommodations are approved based on a review of the information that is submitted 
+and reviews are done on a case-by-case basis. 
+If the course is conducted in an on-ground (in-person) format, students are expected to attend 
+class physically as scheduled. Professors are not required to provide virtual attendance links 
+unless a student has documented accommodation approved by the Disability Access Services 
+(DAS) office and their Academic Advisor. If a student requires accommodation for remote 
+participation, they must submit a formal request through the Disability Office and coordinate 
+with their Academic Advisor prior to the course start date. 
+For more information, visit https://disabilityaccessservices.sites.northeastern.edu/  
+ 
+Office of Global Services 
+As an F-1, J-1, or Study Permit student, you must meet certain obligations in order to maintain 
+lawful nonimmigrant status. Maintaining status is necessary in order to retain eligibility for the 
+benefits of F-1 or J-1 status, such as employment authorization and program extension, and can 
+be crucial to a successful application for a change or adjustment of nonimmigrant status in the 
+future. Failure to maintain your nonimmigrant status can result in serious problems with 
+immigration and could lead to deportation from the U.S. or Canada. 
+ 
+Students must maintain on-ground presence throughout the academic term. At Northeastern, 
+there are four different defined instructional methods: Traditional, Hybrid, Live Cast, and Online. 
+Traditional, Hybrid, and Live Cast courses meet the Visas’ on-ground presence requirements. 
+Online courses do not meet the Visas’ on-ground presence requirements. 
+ 
+Students enrolled in Summer courses should adhere to OGS guidelines on maintaining status 
+during the Summer term.
+
+Page | 9 
+ 
+For more information please visit, https://international.northeastern.edu/ogs/current-
+students/understanding-visa-requirements/guidelines-on-maintaining-status/  
+ 
+Library Services  
+The Northeastern University Library is at the hub of campus intellectual life. Resources include 
+over 900,000 print volumes, 206,500 e-books, and 70,225 electronic journals. 
+ 
+For more information and for education specific resources, visit https://library.northeastern.edu 
+Network Campus Library Services: Northeastern University Library Global Campus Portals  
+ 
+24/7 Canvas Technical Help  
+For immediate technical support for Canvas, call 617-373-4357 or email help@northeastern.edu 
+Canvas Student Resources:  https://canvas.northeastern.edu/student-resources/  
+For assistance with my Northeastern e-mail, and basic technical support:  
+Visit ITS at https://its.northeastern.edu  
+Email: help@northeastern.edu  
+ITS Customer Service Desk: 617-373-4357 
+Outreach, Engagement, Belonging 
+Northeastern University is committed to fostering a community of belonging, which is essential 
+to the advancement of Northeastern University’s mission of teaching and research. Our 
+university is stronger as a result of the varied backgrounds, experiences, and perspectives that 
+all members of our global community bring to the pursuit of knowledge. 
+Embracing this pluralism is not the work of one office, department, or academic unit. It is a 
+shared responsibility that spans disciplines and boundaries. By harnessing the power of our 
+differences, we will continue to light the path to bold new ideas and life-changing discoveries.  
+It is my intention that students from all backgrounds and perspectives will be well served by this 
+course, and that the diverse experiences that students bring to this class will be viewed as an 
+asset. I welcome individuals of all ages, backgrounds, beliefs, ethnicities, genders, gender 
+identities, gender expressions, national origins, religious affiliations, sexual orientations, 
+socioeconomic background, family education level, ability – and other visible and nonvisible 
+differences. All members of this class are expected to contribute to a respectful, welcoming and 
+belonging environment for every other member of the class. Your suggestions are encouraged 
+and appreciated. 
+Please visit Belonging at Northeastern – Northeastern Provost for complete information. 
+ 
+Policy on Sexual and Gender-Based Harassment and Title IX
+
+Page | 10 
+ 
+Northeastern University prohibits sex discrimination, sexual harassment, sexual assault, dating 
+violence, domestic violence, stalking, sexual exploitation, gender-based harassment, and 
+retaliation. The Policy on Sexual and Gender-Based Harassment and Title IX 
+(https://policies.northeastern.edu/policy104/) describes how the university responds to reports 
+of this conduct and sets out the rights and responsibilities of everyone involved. It applies to 
+students, faculty, staff, volunteers, guests, alumni, and third parties participating in university 
+programs or activities, including admission and employment. The university can also address 
+conduct that occurs on co-op or in other external work settings when the effects reach a 
+student's education here.  
+All university employees other than designated Confidential Employees, including faculty and 
+teaching assistants, must report information about possible violations to the Office for University 
+Equity and Compliance. Confidential resources are available to students who want to speak with 
+someone who is not required to report. These include University Health and Counseling 
+Services, the Sexual Violence Resource Center, and Confidential Resource Advising, reachable 
+at 617-373-4459 through the Office of Prevention and Education.  
+  
+Students who are pregnant or have a related condition may request reasonable modifications, 
+including schedule changes, extensions on coursework, and rescheduled exams, through the 
+Title IX Coordinator or Disability Access Services.  
+Reports may be made to OUEC at https://ouec.northeastern.edu, ouec@northeastern.edu, or 
+617.373.4644. A full list of reporting options and confidential resources appears at 
+https://ouec.northeastern.edu/resources/. For emergencies, contact NUPD at 617-373-3333.
+

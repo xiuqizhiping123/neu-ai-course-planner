@@ -1,0 +1,525 @@
+INFO 7390: Advances in Data Science and
+Architecture
+
+Data and Context Engineering for Agentic AI
+Spring 2027 | Northeastern University College of Engineering | SEIS
+
+Course Information
+
+Course Number: INFO 7390 | Section: 01 | CRN: 42129
+Official Course Title: Advances in Data Science and Architecture
+Course Subtitle and Book Title: Data and Context Engineering for Agentic AI
+Term: Spring 2027, January 13–May 2
+Course Format: Traditional, on-ground, Boston campus
+Meeting Pattern: Tuesdays and Fridays, 3:25–5:05 p.m., Boston local time
+Room: To Be Assigned; check Banner. Course website and assignment dates: Canvas.
+
+Instructor Information
+
+Professor Nik Bear Brown | ni.brown@neu.edu | Office: 505A Dana Hall
+Office hours: Zoom by appointment, subject to instructor confirmation. Teaching assistant name, email and office
+hours: To Be Assigned.
+
+Course Prerequisites
+
+INFO 6105, as specified in the supplied INFO 7390 syllabus. Students must be able to program and use basic
+statistical learning concepts. An early assessment identifies prerequisite gaps; any official prerequisite or
+enrollment change must be confirmed in Banner.
+
+Course Description
+
+An agent can only work responsibly with the data and context it receives. This course treats “garbage in, garbage
+out” as an engineering problem: acquire evidence, preserve its provenance, detect defects, make justified
+corrections, and assemble the right context for a particular task. Students use agentic tools, scripts and
+reproducible pipelines to inspect, validate, clean, integrate and deliver data rather than relying on an agent to
+make undocumented changes.
+Context engineering is the organizing spine. Students build a traceable path from source records and documents
+to structured, relevant, current and permission-appropriate context. That path includes extraction, schema and
+metadata design, retrieval, memory, context budgets, uncertainty and clear separation between untrusted source
+content and instructions. Every transformation is inspectable, every correction has evidence, and uncertain or
+unsafe cases can be quarantined or escalated instead of silently “fixed.”
+The courses overlap intentionally but answer different primary questions. Prompt Engineering and Agentic AI
+builds agents and their loops. Computational Skepticism evaluates the evidence behind their behavior and
+outputs. INFO 7390 prepares and maintains the data and context those agents use. Statistical balance,
+stratification, leakage, confounding and causality enter later as tests of whether the prepared information supports
+the intended use.
+
+Students extend one bounded project throughout the semester. The final result is a reproducible data-to-context
+pipeline, its quality evidence, and a small consuming agent or test harness that demonstrates why input quality
+matters. Building a large model or a new agent framework is not the primary goal.
+
+Project Tracks
+These are overlapping project emphases, not separate curricula or ranked levels. All students complete
+the shared core, assignments and research requirements under the same grading policy. Every track
+uses inspectable code or scripts and meets the same standards for data quality, provenance, privacy,
+context validation and reproducibility. Students may combine emphases; front end, middle and back
+end describe the focus of the work, not seniority or skill level.
+
+Track 1: Data Visualization and Observability
+For students interested in the front end: making data, context and agentic outputs inspectable. Projects
+emphasize visual encodings, observability dashboards, interpretability, source tracing, uncertainty
+displays and interfaces that help people recognize defects or decide when to intervene. Students show
+what an agent received and produced without presenting a visual explanation as proof of correctness.
+
+Track 2: Agentic Data and Context Workflows
+For students who use agentic systems and need to check the data those systems depend on, without
+necessarily specializing as data analysts. Projects emphasize practical workflows for inspecting
+sources, validating inputs, assembling appropriate context, checking tool results, handling corrections
+and escalating uncertain cases. Students use agentic tools and reproducible scripts to make those
+checks explicit rather than trusting plausible output.
+
+Track 3: Data Analysis and Science
+For students focused primarily on the data itself: analysts and data scientists studying quality, structure
+and the evidence a dataset supports. Projects emphasize profiling, cleaning, exploratory analysis,
+statistical validation, balance, stratification, uncertainty, leakage, confounding and causal assumptions.
+The emphasis is analytical depth and defensible data, not infrastructure administration.
+Related job titles and title families below are drawn from researched postings and include direct and adjacent
+roles. Some roles use transferable skills rather than explicitly focusing on agentic systems. Titles may fit more
+than one track; some require substantial experience or additional qualifications. These are possible career
+directions, not employment guarantees or a statement that the vacancies remain open.
+Jobs related to Track 1: Data Visualization and Observability
+Data Visualization Specialist; Business Intelligence Analyst; Analytics Engineer; Product Analytics Engineer;
+Visualization Tools Engineer; Autonomy Visualization Engineer; Frontend Engineer for AI Observability and
+Evaluation; Full-Stack Engineer for AI Observability and Evaluation; Product Designer for Knowledge Graphs;
+Graphing and Visualization Engineer; Data Analyst; Data Scientist.
+Jobs related to Track 2: Agentic Data and Context Workflows
+CX Knowledge Specialist; Knowledge Management Specialist; Technical Documentation and Knowledge
+Management Specialist; Data Governance Analyst; Data Steward; Data Quality Analyst; Human Data Quality
+Engineer; Data Operations Manager; Human Data Operations Manager; Analytics Engineer; AI Operations
+Engineer; AI Workflow Engineer; AI Implementation Specialist; Knowledge Management Engineer; Knowledge
+Graph Data Engineer; Context Layer Software Engineer; Agentic Context Retrieval and Search Engineer;
+Evaluation Data Analyst for Agentic Search.
+Jobs related to Track 3: Data Analysis and Science
+
+Data Analyst; Data Scientist; Product Data Scientist; Marketing Data Analyst; Marketing Data Scientist; Business
+Analytics Data Scientist; Fraud Data Analyst; Risk Analyst in Data Science and Analytics; Quantitative Analyst;
+Quantitative Researcher; Statistician; Biostatistician; Causal Inference and Experimentation Data Scientist;
+Applied Causal Inference Scientist; Agent Data Scientist; Evaluation Data Analyst for Agentic Search; Analytics
+Engineer; Human Data Quality Engineer; Analytics Engineer Intern; Data Analyst Intern; Data Scientist Intern.
+
+Course Learning Outcomes
+
+     ●    Define a task-specific data and context contract with evidence requirements, schemas, permissions,
+          freshness expectations and acceptance criteria.
+     ●    Acquire and profile structured and unstructured sources while preserving raw evidence, provenance,
+          consent or use restrictions, and reproducible versions.
+     ●    Implement and justify cleaning, validation, deduplication, integration and entity-resolution steps without
+          concealing uncertainty or destroying source evidence.
+     ●    Prepare documents and metadata for retrieval, test extraction and chunk boundaries, and evaluate the
+          quality and coverage of retrieved evidence.
+     ●    Assemble bounded context that distinguishes instructions from evidence, retains source attribution,
+          handles contradictions and missing information, and respects access boundaries.
+     ●    Use agents to propose or carry out bounded data work with deterministic checks, human-review gates,
+          audit trails and rollback.
+     ●    Diagnose balance, sampling, leakage, confounding and causal-interpretation problems relevant to the
+          prepared data and intended task.
+     ●    Build and defend a versioned pipeline with regression fixtures, monitoring, failure handling and
+          measurable improvements to context quality.
+
+Teaching Method
+
+Short lectures, worked examples and hands-on laboratories follow a repeated loop: inspect the source, specify a
+contract, propose a transformation, execute it in a bounded environment, test the result, compare evidence and
+publish or quarantine the artifact. Students inspect code generated by agents and remain responsible for its
+behavior. A successful demonstration is not a substitute for reproducible evidence.
+
+Required Tools and Course Readings
+
+Python, SQL, Git, notebooks and command-line tools support the core exercises. Claude Code or another
+instructor-approved agentic coding tool can assist with profiling, test generation and pipeline implementation.
+Prefer free and open-source local tooling; any optional API or paid service must have a documented local or
+no-cost alternative. Access to a coding assistant does not imply API credits.
+Working book: Data and Context Engineering for Agentic AI. The revised chapters are planned, not yet a
+completed textbook. Weekly readings will identify specific chapters or excerpts in Canvas.
+Existing Art and Science of Data materials supply selected readings and labs in understanding data,
+preprocessing, integration, exploratory analysis, visualization, statistical learning and causal inference. They are a
+teaching archive to review and adapt, not an automatically current reference for model limits or platform behavior.
+Persistent-memory material will be revised around explicit stores, provenance, freshness and reproducibility.
+Students may use Brutalist Art (https://github.com/nikbearbrown/brutalist.art) as an optional production aid for
+explainers; it is not a course prerequisite and no paid account is required for the learning outcomes.
+
+Course Schedule
+
+The sequence contains 14 instructional weeks and an independent final-project block. Weeks are labeled by
+Monday start date for this on-ground class. The semester begins Wednesday, January 13; the first course
+meeting is Friday, January 15. Spring break is March 8–14. The single course exam is Friday, April 23, 2027,
+during the scheduled class time. There is no final exam and no class meeting April 26–May 2. Students use that
+
+period for independent project work; final projects are due Sunday, May 2, 2027. Assignment details will be
+posted in Canvas.
+
+Week 1 | Week of January 11 | Data and Context Contracts: Garbage In, Garbage Out
+
+Specify the consuming agent’s task, required evidence, allowable sources, schema, freshness, permissions and
+failure conditions. Preserve a baseline before improvement.
+Deliver a data/context contract and a deliberately flawed baseline fixture. First class: Friday, January 15 only.
+
+Week 2 | Week of January 18 | Sources, Provenance and Permissions
+
+Acquire APIs, files, tables and documents; record origins, timestamps, licenses or restrictions, and source
+reliability. Keep raw data immutable and separate facts from inferred fields.
+Deliver a source register and reproducible ingestion script with explicit access boundaries.
+
+Week 3 | Week of January 25 | Data Visualization: Marks, Channels and Inspection
+Use marks (points, lines, bars and areas) and channels (position, length, size, color and shape) to
+represent data types and analytical tasks. Examine scales, aggregation, perceptual accuracy,
+uncertainty, accessible color and misleading encodings. Use visual inspection to reveal missingness,
+anomalies and context failures rather than treating a chart as proof.
+Deliver contrasting visual encodings of the same data and a justified inspection view. Read selected
+GIGO and Data Visualization materials on marks, channels, chart choice and visual uncertainty from
+the Art and Science of Data archive.
+
+Week 4 | Week of February 1 | Profiling and Executable Quality Checks
+Profile types, completeness, ranges, distributions, duplicates and inconsistencies. Use visualizations to
+discover defects and convert observations into testable assertions.
+Deliver a profiling report, data dictionary and executable quality suite, including known failing cases.
+
+Week 5 | Week of February 8 | Cleaning, Normalization and Missingness
+Handle parsing, units, encodings, missing values and outliers with documented rules. Compare
+correction, exclusion and quarantine; never invent missing evidence merely to satisfy a schema.
+Deliver a versioned cleaning pipeline and before/after report with rejected or uncertain records.
+
+Week 6 | Week of February 15 | Integration, Entity Resolution and Document Ingestion
+Join sources with cardinality and semantic checks; resolve entities and duplicates while retaining
+provenance and conflicts. Extract text, tables and layout from documents, check OCR/parsing quality,
+and chunk evidence without losing source location or meaning. Use one bounded mixed-source case
+so both structured and document evidence enter the same context pipeline.
+Deliver a small integrated dataset and document corpus, with entity-matching audit, join invariants,
+extraction fixtures and a chunk-quality comparison.
+
+Week 7 | Week of February 22 | Representations, Metadata and Indexes
+
+Design structured representations, vocabularies, identifiers and metadata for retrieval. Compare lexical and
+embedding representations and optional graph relationships; version indexes against their sources.
+Deliver a searchable corpus and metadata contract with traceable source-to-index lineage.
+
+Week 8 | Week of March 1 | Retrieval and Evidence Selection
+
+Compare keyword, vector and hybrid retrieval; inspect ranking, coverage and failure cases. Use a held-out query
+set, relevance judgments and source checks rather than accepting plausible-looking results.
+Deliver a retrieval evaluation and a justified evidence-selection policy.
+
+Spring Break: March 8–14
+
+No class meetings. Classes resume Monday, March 15; this course resumes Tuesday, March 16.
+
+Week 9 | Week of March 15 | Context Assembly, Budgets and Trust Boundaries
+
+Compose task-relevant context within size limits; retain citations, uncertainty and contradictions. Distinguish tool
+results and retrieved text from instructions, and test prompt-injection and unauthorized-data cases.
+Deliver a context builder with budget, attribution and trust-boundary tests.
+
+Week 10 | Week of March 22 | Memory, Freshness and Versioning
+
+Separate working context, durable records, caches and derived summaries. Handle updates, expiry, deletion,
+contradictory versions and stale indexes. Make a run’s context reconstructable.
+Deliver freshness and invalidation rules plus a replayable context snapshot.
+
+Week 11 | Week of March 29 | Agent-Assisted Reproducible Validation Pipelines
+
+Use agents to propose transformations, generate tests and investigate failures inside bounded scripts and
+pipelines. Add approval gates, structured outputs, idempotency, audit trails and rollback.
+Deliver a rerunnable pipeline whose proposed corrections are verified before release.
+
+Week 12 | Week of April 5 | Balance, Stratification and Leakage
+
+Examine coverage and imbalance relative to the task, not an assumed requirement of equal groups. Design
+stratified evaluations, temporal/entity splits and leakage controls; fit learned transforms only on allowed training
+data.
+Deliver a coverage and leakage audit with group-specific quality evidence.
+
+Week 13 | Week of April 12 | Confounding, Causal Assumptions and Synthetic-Data
+Limits
+
+Distinguish association, causal claims and unsupported inference. Use causal diagrams and explicit assumptions
+to expose confounding. Evaluate whether synthetic or augmented data preserves relevant structure without
+contamination or false evidence.
+Deliver an assumptions dossier and controlled comparison of pipeline/context alternatives.
+
+Week 14 | Week of April 19 | Observability, Release Gates and Course Exam
+
+Monitor source changes, schema drift, stale context, quality regressions and access violations. Define release
+thresholds, alerts, quarantine, rollback and accountable human review.
+Tuesday, April 20: release-candidate review, quality dashboard and failure/recovery tests. Friday, April 23: the
+single course exam during the scheduled class time.
+
+Week 15 | Week of April 26 | Independent Final Data-to-Context Pipeline Handoff
+
+Independently complete the reproducible pipeline and its consuming agent/test harness. Document how selected
+outputs trace back through retrieved context, transformations and original evidence; include evidence of a defect
+and safe recovery.
+Final projects, including all final artifacts and evidence, are due Sunday, May 2, 2027. No classes, scheduled
+presentations or final exam take place April 26–May 2; this period is reserved for independent project work.
+
+Final Project Deliverables
+
+    ●    Data/context contract: task, sources, boundaries, quality requirements, freshness and acceptance criteria.
+    ●    Source and transformation record: original evidence, provenance, restrictions, schemas, corrections and
+         version history.
+    ●    Working pipeline: reproducible ingestion, validation, cleaning, integration, retrieval and context assembly
+         with clear execution instructions.
+    ●    Quality dossier: fixtures, held-out evaluations, coverage, statistical limitations, failure cases and
+         before/after comparisons.
+    ●    Context inspection interface or report: show what the agent received, why it was selected, where it came
+         from and what remains uncertain.
+    ●    Operational handoff: monitoring, release gates, quarantine, rollback, human responsibilities and
+         deletion/refresh behavior.
+    ●    Demonstration and defense: a bounded consuming agent or test harness showing both successful use
+         and safe handling of defective inputs.
+
+Learning Assessment and Grading
+
+Learning is assessed through assignments, programming exercises, quizzes, one course exam on Friday, April
+23, 2027, and a final project due Sunday, May 2, 2027. The supplied syllabus values individual tasks at 1–1,000
+points. No new assessment percentages are introduced; the revised labs and project artifacts are content for
+those categories, not a newly approved weighting scheme. There is no final exam.
+The original grading text places students at or above 80% into relative quartiles receiving A, A−, B+ and B. Below
+80%, it lists 78–79: C+; 73–77: C; 70–72: C−; 60–69: D; below 60: F. It also says below-80 students cannot
+receive above B− without defining a B− range. These provisions are retained here as source-policy information for
+instructor resolution, not silently replaced.
+The source additionally assigns a relative AI-quality component worth 20% of assignments valued at 100 points or
+more, with quartile awards of 5, 10, 15 or 20 points. Its interaction with the course-level quartile system must be
+clarified before distribution. Students must receive a single unambiguous grading policy in the final syllabus.
+
+Submission, AI Use and Collaboration
+
+Students may use AI assistance but must identify the tool and its contribution, inspect generated code and explain
+their submitted work. Record important prompts or instructions, proposed corrections, accepted/rejected changes
+and checks. Do not upload restricted, private or personally identifying data to an external service without
+appropriate permission. Discussion and collaboration must be acknowledged; submitted work must satisfy the
+individual/team rules of each assignment.
+Use authorized, public, appropriately de-identified or instructor-provided data. Fixtures and synthetic records must
+be clearly labeled. A synthetic value, inferred entity match or generated summary is not an original observation.
+Keep evidence and instructions distinct when using agents.
+
+Instructor Decisions Required Before Distribution
+
+     ●    Late-work policy confirmed: 10% penalty per day late. This replaces the conflicting 5% rule and blanket
+          no-credit late-submission rules.
+     ●    Confirm assessment points, including the single April 23 course exam, grade thresholds including B−, and
+          whether either or both relative/quartile grading layers remain. No grading weights are changed by this
+          schedule revision.
+     ●    Schedule confirmed: one exam Friday, April 23; no final exam or class meetings April 26–May 2;
+          independent final-project work during that period; final projects due Sunday, May 2, 2027.
+     ●    Confirm office-hour arrangements, teaching assistant details, credit hours and any updated institutional
+          policy links.
+     ●    Review the new context-engineering reading sequence and publish specific readings and assignment
+          dates in Canvas.
+University boilerplate below is retained from the existing Spring 2027 syllabus template. Where that boilerplate
+and the supplied INFO 7390 course rules differ, the instructor must reconcile them before release.
+
+University and College Policies
+
+Incomplete Grades
+
+An incomplete grade may be reported by the instructor when a student has failed to complete a major component
+of a required course, such as homework, a quiz or final examination, a term paper, or a laboratory project.
+Students may make up an incomplete grade by satisfying the requirements of the instructor. Be aware that
+instructors’ policies on the granting of incomplete grades may vary and that the final decision on an incomplete
+grade is up to the instructor. Instructors may deny requests for an incomplete grade. If the missing assignment(s)
+have not been submitted to the instructor within 30 days from the end of the term in which the course was offered,
+or the agreed upon due date, the grade entered will reflect the student’s grade in the course for the work
+completed and the missing assignments receiving no credit toward the final grade.
+
+Attendance/Late Work Policy
+
+Attendance Policy
+
+In each term, students enrolled in on-ground sections are expected to be on campus and attending class
+beginning with the first day of classes. Students in online sections are expected to log in and participate in class
+beginning with the first day of classes.
+Students who join a class after the first day of class during the university add period, or who are approved for late
+registration by the instructor and the Graduate School of Engineering, are responsible for all coursework missed
+prior to enrolling. In the interest of students’ success, the college does not support the arrival of students to class
+after the university add deadline. Enrolled students who do not attend class during the first week of a semester
+risk being dropped from the course.
+In cases where an enrolled student cannot arrive to campus by the first day of class due to circumstances beyond
+their control, it is the student’s responsibility to contact the instructor for approval and notify the Graduate School
+of Engineering.
+Students registered in SEIS courses (INFO, CSYE, and DAMG) are allowed a maximum of 2 absences per
+course, with 3 or more absences resulting in an ‘F’ for that course. Course instructors are not expected to make
+accommodations, and students are expected to inform their instructors of any absences in advance of the class.
+Should a student anticipate being unable to attend 3 or more classes, they should discuss their situation with their
+Academic Advisor to explore other types of leave and accommodations in accordance with the University’s
+academic and global entry expectations. Students may be asked to share communications about class absences
+with their Academic Advisor. If a student is sick long-term or experiences a medical issue that prevents class
+
+attendance, it is strongly encouraged that they speak with their Academic Advisor
+(coe-gradadvising@northeastern.edu) to learn more about the Medical Leave of Absence. International students
+should review the Office of Global Services webpage to understand their visa compliance requirements.
+Teaching Assistants (TAs) or Instructional Assistants (IAs) will be present at each class to collect student
+attendance.
+
+Late Work Policy
+
+Late work incurs a 10% penalty per day late. Students should communicate with the instructor before the deadline
+if they anticipate a late submission. Exceptions for illness or emergencies require instructor approval.
+
+Absence Because of Religious Beliefs
+
+Any student who is unable, because of their religious beliefs, to attend classes or to participate in any
+examination, study, or work requirement will be provided with an opportunity to make up such examination, study,
+or work requirement that they may have missed because of such absence on any particular day, provided that
+such makeup examination or work does not create an unreasonable burden upon the university. Students should
+make appropriate arrangements with the instructor in advance of the absence, preferably at least two weeks
+before the religious observance. The University Policy on Instructional Accommodations for Student Religious
+Observance can be found at: https://policies.northeastern.edu/policy201/
+A student seeking an accommodation under this policy must provide a written request to the student’s faculty
+member: (i) within 14 calendar days from the first day of classes of the academic semester in which the student is
+requesting accommodations and (ii) identifying the specific dates the student requests accommodations.
+If a student is requesting religious accommodations for multiple classes, the student must submit a written request
+to each of their faculty members.
+The faculty member will evaluate and respond to all requests to reasonably accommodate a student and may
+require the student to provide additional information about the request. The faculty member may consult with the
+Dean for Cultural and Spiritual Life or other appropriate University officials in evaluating the student’s
+accommodation request. The faculty member may deny an accommodation request if it results in the fundamental
+alteration of the nature or operation of the academic program or course or creates an undue hardship. The faculty
+member will provide the student with a written decision regarding the accommodation request.
+Appeals Procedures: A student may appeal a decision made by the faculty member under this policy by
+submitting the appeal in writing to the Office of the Dean of the respective school or college of the class the
+student is seeking accommodations no later than five (5) calendars after the faculty member’s decision on the
+requested accommodation. The decision of the Dean or designee will be final.
+
+Course Evaluations
+
+Student feedback on their learning experience is valuable and helps improve future courses. We encourage all
+students to complete the course evaluation surveys when they become available.
+Surveys are distributed at both the midterm mark and the end of the term via email and are completely
+anonymous and confidential. Any questions about the surveys can be directed to
+SEIS-programs@coe.northeastern.edu
+
+SEIS Student Feedback
+
+Students who would like to provide the SEIS unit with anonymous feedback on this particular course, Teaching
+Assistants, Instructional Assistants, professors, or to provide general feedback regarding their program, may do
+so using this survey: https://neu.co1.qualtrics.com/jfe/form/SV_cTIAbH7ZRaaw0Ki
+
+Academic Integrity
+
+A commitment to the principles of academic integrity is essential to the mission of Northeastern University. The
+promotion of independent and original scholarship ensures that students derive the most from their educational
+experience and their pursuit of knowledge. Academic dishonesty violates the most fundamental values of an
+intellectual community and undermines the achievements of the entire University.
+As members of the academic community, students must become familiar with their rights and responsibilities. In
+each course, they are responsible for knowing the requirements and restrictions regarding research and writing,
+examinations of whatever kind, collaborative work, the use of study aids, the appropriateness of assistance, and
+other issues. Students are responsible for learning the conventions of documentation and acknowledgment of
+sources in their fields. Northeastern University expects students to complete all examinations, tests, papers,
+creative projects, and assignments of any kind according to the highest ethical standards, as set forth either
+explicitly or implicitly in this Code or by the direction of instructors.
+The following is a broad overview, but not an all-encompassing definition, of what constitutes a violation of
+academic integrity:
+Cheating: The University defines cheating as using or attempting to use unauthorized materials, information, or
+study aids in any academic exercise. When completing any academic assignment, a student shall rely on their
+own mastery of the subject.
+Fabrication: The University defines fabrication as falsification, misrepresentation, or invention of any information,
+data, or citation in an academic exercise.
+Plagiarism: The University defines plagiarism as using as one’s own the words, ideas, data, code, or other original
+academic material of another without providing proper citation or attribution. Plagiarism can apply to any
+assignment, either final or drafted copies, and it can occur either accidentally or deliberately. Claiming that one
+has “forgotten” to document ideas or material taken from another source does not exempt one from plagiarizing.
+Unauthorized Collaboration: The University defines unauthorized collaboration as instances when students submit
+individual academic works that are substantially similar to one another. While several students may have the
+same source material, any analysis, interpretation, or reporting of data required by an assignment must be each
+individual’s independent work unless the instructor has explicitly granted permission for group work.
+Participation in Academically Dishonest Activities: The University defines participation in academically dishonest
+activities as any action taken by a student with the intention of gaining an unfair advantage over other students.
+Facilitating Academic Dishonesty: The University defines facilitating academic dishonesty as intentionally or
+knowingly helping or contributing to the violation of any provision of this policy.
+Please visit https://osccr.sites.northeastern.edu/academic-integrity-policy/ to access the full academic integrity
+policy.
+
+University Health and Counseling Services
+
+As a student enrolled in this course, you are fully responsible for assignments, work, and course materials as
+outlined in this syllabus and in the classroom. Over the course of the semester if you experience any health
+issues, please contact UHCS.
+For more information, visit https://www.northeastern.edu/uhcs.
+
+Student Accommodations/Disability Access Services (DAS)
+
+Northeastern University and Disability Access Services (DAS) are committed to providing disability services that
+enable students who qualify under Section 504 of the REHABILITATION ACT and THE AMERICANS WITH
+DISABILITIES ACT AMENDMENTS ACT (ADAAA) to participate fully in the activities of the university. To receive
+accommodations through DAS, students must provide documentation of a disability that demonstrates a current
+
+substantial limitation. Accommodations are approved based on a review of the information that is submitted and
+reviews are done on a case-by-case basis.
+If the course is conducted in an on-ground (in-person) format, students are expected to attend class physically as
+scheduled. Professors are not required to provide virtual attendance links unless a student has documented
+accommodation approved by the Disability Access Services (DAS) office and their Academic Advisor. If a student
+requires accommodation for remote participation, they must submit a formal request through the Disability Office
+and coordinate with their Academic Advisor prior to the course start date.
+For more information, visit https://disabilityaccessservices.sites.northeastern.edu/
+
+Office of Global Services
+
+As an F-1, J-1, or Study Permit student, you must meet certain obligations in order to maintain lawful
+nonimmigrant status. Maintaining status is necessary in order to retain eligibility for the benefits of F-1 or J-1
+status, such as employment authorization and program extension, and can be crucial to a successful application
+for a change or adjustment of nonimmigrant status in the future. Failure to maintain your nonimmigrant status can
+result in serious problems with immigration and could lead to deportation from the U.S. or Canada.
+Students must maintain on-ground presence throughout the academic term. At Northeastern, there are four
+different defined instructional methods: Traditional, Hybrid, Live Cast, and Online. Traditional, Hybrid, and Live
+Cast courses meet the Visas’ on-ground presence requirements. Online courses do not meet the Visas’
+on-ground presence requirements.
+Students enrolled in Summer courses should adhere to OGS guidelines on maintaining status during the Summer
+term.
+For more information please visit,
+https://international.northeastern.edu/ogs/current-students/understanding-visa-requirements/guidelines-on-maintai
+ning-status/
+
+Library Services
+
+The Northeastern University Library is at the hub of campus intellectual life. Resources include over 900,000 print
+volumes, 206,500 e-books, and 70,225 electronic journals.
+For more information and for education specific resources, visit https://library.northeastern.edu
+Network Campus Library Services: Northeastern University Library Global Campus Portals
+
+24/7 Canvas Technical Help
+
+For immediate technical support for Canvas, call 617-373-4357 or email help@northeastern.edu
+Canvas Student Resources: https://canvas.northeastern.edu/student-resources/
+For assistance with my Northeastern e-mail, and basic technical support:
+Visit ITS at https://its.northeastern.edu
+Email: help@northeastern.edu
+ITS Customer Service Desk: 617-373-4357
+
+Outreach, Engagement, Belonging
+
+Northeastern University is committed to fostering a community of belonging, which is essential to the
+advancement of Northeastern University’s mission of teaching and research. Our university is stronger as a result
+of the varied backgrounds, experiences, and perspectives that all members of our global community bring to the
+pursuit of knowledge. Embracing this pluralism is not the work of one office, department, or academic unit. It is a
+
+shared responsibility that spans disciplines and boundaries. By harnessing the power of our differences, we will
+continue to light the path to bold new ideas and life-changing discoveries.
+It is my intention that students from all backgrounds and perspectives will be well served by this course, and that
+the diverse experiences that students bring to this class will be viewed as an asset. I welcome individuals of all
+ages, backgrounds, beliefs, ethnicities, genders, gender identities, gender expressions, national origins, religious
+affiliations, sexual orientations, socioeconomic background, family education level, ability – and other visible and
+nonvisible differences. All members of this class are expected to contribute to a respectful, welcoming and
+belonging environment for every other member of the class. Your suggestions are encouraged and appreciated.
+Please visit Belonging at Northeastern – Northeastern Provost for complete information.
+
+Policy on Sexual and Gender-Based Harassment and Title IX
+
+Northeastern University prohibits sex discrimination, sexual harassment, sexual assault, dating violence, domestic
+violence, stalking, sexual exploitation, gender-based harassment, and retaliation. The Policy on Sexual and
+Gender-Based Harassment and Title IX (https://policies.northeastern.edu/policy104/) describes how the university
+responds to reports of this conduct and sets out the rights and responsibilities of everyone involved. It applies to
+students, faculty, staff, volunteers, guests, alumni, and third parties participating in university programs or
+activities, including admission and employment. The university can also address conduct that occurs on co-op or
+in other external work settings when the effects reach a student's education here.
+All university employees other than designated Confidential Employees, including faculty and teaching assistants,
+must report information about possible violations to the Office for University Equity and Compliance. Confidential
+resources are available to students who want to speak with someone who is not required to report. These include
+University Health and Counseling Services, the Sexual Violence Resource Center, and Confidential Resource
+Advising, reachable at 617-373-4459 through the Office of Prevention and Education.
+Students who are pregnant or have a related condition may request reasonable modifications, including schedule
+changes, extensions on coursework, and rescheduled exams, through the Title IX Coordinator or Disability
+Access Services.
+Reports may be made to OUEC at https://ouec.northeastern.edu, ouec@northeastern.edu, or 617.373.4644. A
+full list of reporting options and confidential resources appears at https://ouec.northeastern.edu/resources/. For
+emergencies, contact NUPD at 617-373-3333.
+

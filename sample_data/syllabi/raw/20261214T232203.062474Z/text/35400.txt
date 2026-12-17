@@ -1,0 +1,437 @@
+INFO 5001: Application Modeling and Design
+Spring 2027
+Course Information
+Course Title Application Modeling and Design
+Course Number INFO 5001   |   Section 01
+Term and Year Spring 2027
+Credit Hour 4 SH
+CRN 35400
+Class Meeting Tuesdays, 6:30–9:50 PM ET   |   Live online   |   VTL (virtual campus)
+Course Format Online (Synchronous)
+Instructor Information
+Full Name: Hong Pan, Ph.D., Professor Pan (He/His/Him)
+Email Address: hong.pan@northeastern.edu
+Office Hours: 30 minutes before and after each class meeting; via Teams by appointment
+Instructor Biography
+Hong Pan is an educator and data scientist with deep experience across biomedical research, technology innovation, and the 
+teaching of data science and statistics. Born to a family of educators, he studied Biomedical Engineering at Shanghai Jiao Tong 
+University before joining Purdue University in the United States for his Ph.D. in Electrical and Computer Engineering.
+After his doctorate, Hong joined Weill Cornell Medicine as a faculty member, where he led the technical, analytic, and engineering 
+aspects of human in vivo functional and molecular neuroimaging research and trained multidisciplinary students, research fellows, 
+and clinician scientists. He then moved to Harvard Medical School and Brigham and Women’s Hospital, continuing his invention-to-
+innovation work in data science applications for medical imaging. For more than 25 years he has been a leader in data science, 
+serving as the subject-matter expert on over 20 federally and institutionally funded projects, where his expertise in AI/ML 
+algorithms and advanced statistics has helped develop statistical and data-driven diagnostic tools to guide the treatment of brain 
+disorders. His work has produced four issued U.S. patents and a healthcare-AI spin-out. He has twice received the Mass General 
+Brigham Excellence in Innovation Award, as well as Brigham and Women’s Hospital’s Pillar Award in Research and Innovation. He 
+has published more than 60 peer-reviewed journal articles cited over 5,600 times.
+Hong has also taught the complete undergraduate probability and statistics sequence at Simmons University, a women-centered 
+liberal arts college serving many first-generation and underrepresented-minority students. He currently teaches graduate courses 
+in data science, machine learning, and artificial intelligence at Northeastern University’s College of Engineering and Boston 
+University’s Metropolitan College, where his teaching emphasizes evidence-based pedagogy, a principled understanding of 
+modern ML/AI algorithms, critical thinking, best-practice workflows, and real-world applicability.
+Teaching Assistant Information
+Full Name: To be announced
+Email Address: To be announced
+Office Hours: To be announced on Canvas
+Page | 1
+
+Course Prerequisites
+None. INFO 5001 is designed as a first-term course in the MSIS Bridge program and assumes no prior programming or software 
+engineering background.
+Course Description
+Practices social-technical software engineering methods and tools to solve real-world problems. Explores innovative design and 
+programming techniques to build significant business applications quickly. Studies the process of systematically combining UX 
+techniques, business processes, and complex data models to assemble applications that are user-friendly and meet business 
+requirements. Employs the object-oriented paradigm, visual user interface design principles, and programming languages such as 
+Java, as well as productivity tools, to put together complicated, powerful business applications with ease. Explores the art of how 
+to systematically write software programs to solve any business problem, through practicing simple and smart ways of making 
+software programming enjoyable.
+How this section runs. This section teaches software engineering principles through Python, the friendliest first language for 
+students who are new to programming. Class meetings follow Head First Python chapter by chapter, and every student builds and 
+deploys a real database-backed web application. From midterm on, design patterns from Head First Design Patterns join in, taught 
+side by side with the Python code they organize. The final three weeks introduce Java through the patterns you already know, so 
+that you arrive at INFO 5100 (Application Engineering and Development) ready for its first class meeting. You sit in the driver’s seat 
+of a semester-long capstone project; my role is to mentor, advise, and coach you through it.
+Course Learning Outcomes
+1. Acquire Foundational Programming Skills: Students will develop foundational programming skills to be able to design, 
+develop, and debug applications using core Java programming concepts such as object-oriented programming, data 
+structures, and exception handling.
+2. Obtain the Ability to Assemble Applications: Students will have the ability to systematically combine user experience (UX) 
+techniques, business processes, and complex data models to assemble applications that are both user-friendly and aligned 
+with business objectives.
+3. Apply Social-Technical Software Engineering Techniques: Students will be able to practice and implement social-technical 
+software engineering methods and tools to analyze and solve real-world business problems across various domains.
+How this section meets these outcomes. The section builds the programming foundations in Python, the friendliest first language 
+for new programmers, and carries them into Java in the final weeks. By the end of the course, you will be able to do the following; 
+the course learning outcome each one serves is in brackets.
+a. Write Python programs using the core building blocks of the language: variables, conditionals, loops, functions, modules, and 
+the built-in data structures. [Outcome 1]
+b. Build and deploy a database-backed web application using Flask and SQLite. [Outcome 2]
+c. Acquire, clean, and present data using web scraping, dataframes, and charts. [Outcome 2]
+d. Apply object-oriented concepts (classes, encapsulation, inheritance, composition) and core design principles, including 
+encapsulate what varies, program to an interface, and favor composition over inheritance. [Outcomes 1 and 3]
+e. Recognize and implement fundamental design patterns (Strategy, Observer, Factory, Adapter, Facade, and MVC) in Python, 
+and read the class diagrams that describe them. [Outcome 3]
+f. Read and write introductory Java, and translate familiar patterns from Python to Java, in preparation for INFO 5100. 
+[Outcome 1]
+g. Scope, design, build, document, and present a complete software application as a semester capstone project. [Outcomes 2 
+and 3]
+Required Tools and Course Textbooks
+Textbooks:
+• Barry, Paul. Head First Python: A Learner’s Guide to the Fundamentals of Python Programming, 3rd ed. O’Reilly Media, 
+2023. ISBN 978-1-492-05129-9. [HFP]
+• Freeman, Eric, and Elisabeth Robson. Head First Design Patterns: Building Extensible and Maintainable Object-Oriented 
+Software, 2nd ed. O’Reilly Media, 2021. ISBN 978-1-492-07800-5. [HFDP]
+• Companion code: the Head First Python notebook library at github.com/headfirstpython/third (free); we use it in class 
+from the first class meeting.
+Page | 2
+
+• Optional references, no purchase needed: Valente, Software Engineering: A Modern Approach (open access at 
+softengbook.org); Gomaa, Software Modeling and Design (Cambridge University Press).
+• Customized courseware provided by your instructor on Canvas
+Required Tools
+• Anaconda Distribution   (one free install: Python 3, Jupyter Notebook, and the semester’s libraries)
+• VS Code  , added at Meeting 5 for the webapp weeks (free)
+• A free PythonAnywhere account for webapp deployment
+• OpenJDK for the Java weeks (one conda command, installed together in class; free)
+• A laptop that can run these tools (required)
+Course Schedule / Topics Covered
+The course meets weekly on Tuesdays, 6:30 to 9:50 PM ET, January 19 to April 27 (14 sessions, with no class meeting on March 9, 
+during spring break), online and synchronous, with capstone presentations at the final class meeting. Each meeting follows the 
+same rhythm: a short reading quiz at 6:30, two teaching blocks with live coding, a Live Lab worked in breakout rooms, and studio 
+time at the close to start the week’s problem set with help in the room. The Live Lab notebook and the class handout, filled in by 
+hand, make that week’s In Class Activity, one PDF on Gradescope. Between meetings, the Friday Lock In reviews what the week’s 
+work showed, and the Sunday Boost previews what comes next. Topics, readings, and assignments are subject to change and will 
+be announced in class. Please refer to the University Academic Calendar for term-specific details.
+Wk Date In-Class Topics Reading Deliverables Due
+Module I — Python and the Webapp Arc: from First Program to the Cloud
+W02 Tue 01/19
+Introduction & AI Pact; Why Python; Tooling: 
+Anaconda, Jupyter Notebooks & the Book’s Code 
+Library; First Programs
+HFP ch 0, “Why 
+Python?”; ch 1, “Diving 
+In”
+Welcome Survey; install 
+Anaconda; Pset 1 out 
+(due Tue 01/26)
+W03 Tue 01/26 List Data: Variables, Built-in Methods, For Loops, Slicing; Design Corner: Decomposition HFP ch 1, “Diving In”; ch 2, “Lists of Numbers” RQ 1; Pset 1 due Tue 01/26; Pset 2 out; last day to add/drop (01/26)
+W04 Tue 02/02 Functions, Modules & Files; Design Corner: DRY & Single Responsibility HFP ch 3, “List of Files” RQ 2; Pset 2 due Tue 02/02; Pset 3 out
+W05 Tue 02/09
+Charts from Data; Structuring Data: Dictionaries, 
+Sets & Choosing the Right Structure; Capstone Brief 
+Released
+HFP ch 4, “Formatted 
+String Literals”; ch 5, 
+“Getting Organized”
+RQ 3; Pset 3 due Tue 
+02/09; Pset 4 out
+W06 Tue 02/16 Building a Webapp with Flask; Design Corner: Separation of Concerns HFP ch 6, “Building a Webapp”
+RQ 4; Pset 4 due Tue 
+02/16; Pset 5 out; 
+capstone proposal due 
+Sun 02/21
+W07 Tue 02/23 Deploying to the Cloud with PythonAnywhere; Consolidation Lab: the Whole App, End to End HFP ch 7, “Deployment” RQ 5; Pset 5 due Tue 02/23; Pset 6 out
+Page | 3
+
+Wk Date In-Class Topics Reading Deliverables Due
+Module II — Object Orientation & Design Patterns, in Python
+W08 Tue 03/02
+Object Orientation in Python: Classes, Inheritance 
+vs Composition, Duck Typing; Design Principles & 
+the Strategy Pattern
+HFDP ch 1, “Welcome to 
+Design Patterns”; 
+courseware OO bridge 
+notes
+RQ 6; Pset 6 due Tue 
+03/02; Pset 7 out (due 
+Tue 03/23; its window 
+spans spring break); 
+Midterm Checkpoint 
+opens Wed 03/03, due 
+Sun 03/07
+W09 03/08 to 03/14 Spring break: no class meeting — —
+W10 Tue 03/16 Web Scraping; the Observer Pattern
+HFP ch 8, “Working with 
+HTML”; HFDP ch 2, 
+“Keeping your Objects in 
+the Know”
+RQ 7
+W11 Tue 03/23 Data Wrangling & Dataframes; the Factory Patterns
+HFP ch 9, “Working with 
+Data”; ch 9½, “Working 
+with Dataframes”; HFDP 
+ch 4, “Baking with OO 
+Goodness”
+RQ 8; Pset 7 due Tue 
+03/23; Pset 8 out; 
+capstone milestone 1 due 
+Sun 03/28
+W12 Tue 03/30 Databases with SQLite; Adapter & Facade
+HFP ch 10, “Databases”; 
+HFDP ch 7, “Being 
+Adaptive”
+RQ 9; Pset 8 due Tue 
+03/30; Pset 9 out
+W13 Tue 04/06 Comprehensions & Database Integration; MVC as a Compound Pattern: the Anatomy of Your Webapp
+HFP ch 11, “List 
+Comprehensions”; HFDP 
+ch 12, “Patterns of 
+Patterns”
+RQ 10; Pset 9 due Tue 
+04/06; Pset 10 out (14-
+day window)
+Module III — The Java On-Ramp & Capstone
+W14 Tue 04/13 Java On-Ramp I: Java Syntax by Contrast with Python; Strategy & Observer Revisited in Java
+Courseware Java notes; 
+HFDP ch 1, “Welcome to 
+Design Patterns”, and ch 
+2, “Keeping your Objects 
+in the Know” (Java 
+listings)
+RQ 11; capstone 
+milestone 2 due Sun 
+04/18
+W15 Tue 04/20
+Java On-Ramp II: One Pattern Rebuilt in Java; JDK 
+Setup, Together (One Conda Command); Course 
+Synthesis
+Courseware Java notes; 
+HFDP ch 4, “Baking with 
+OO Goodness” (Java 
+listings)
+RQ 12; Pset 10 due Tue 
+04/20; Final Design 
+Checkpoint opens Wed 
+04/21, due Sun 04/25; 
+capstone final package 
+due Sun 04/25
+W16 Tue 04/27 Capstone Presentations; Where You Go from Here: INFO 5100 Preview — Capstone presentation, in class
+University holidays and breaks: Martin Luther King Jr. Day (Mon 01/18), Presidents’ Day (Mon 02/15), and Patriots’ Day (Mon 04/19) fall 
+on Mondays, so no Tuesday class meeting moves; spring break (Mon 03/08 to Sun 03/14) has no class meeting. Classes begin Wed 01/13, 
+the last day to add or drop is Tue 01/26, and our last class meeting, Tue 04/27, falls in the final exam period (04/26 to 05/02), as the 
+calendar allows for a course without a final exam. In the table, HFP is Head First Python, HFDP is Head First Design Patterns, RQ is Reading 
+Quiz, and Pset is Problem Set. Chapter numbers are the print book’s; go by the chapter name, because the O’Reilly e-book numbers Head 
+First Python’s chapters one higher (9½ is its chapter 11, and 10 to 12 are its 12 to 14). The Pre-Reading Guide on Canvas lists every reading 
+with both numbers. Due times: the In Class Activity is due Wednesday, 11:59 PM PT (Thursday, 2:59 AM ET). A Problem Set’s Part A is due 
+on the Tuesday after it opens (three weeks later for Pset 7, whose window spans spring break, and two weeks later for Pset 10), 2:30 PM PT  
+(5:30 PM ET), one hour before the class meeting; its Part B closes on Khan Academy at 11:59 PM that day, and its revision is due one week 
+after the due time. Capstone items, the Checkpoints and the Welcome Survey are due at 11:59 PM ET on the dates shown.
+Assignment Grading
+• In Class Activities: the class handout and the Live Lab, one PDF each week (12, lowest dropped) — 20%
+• Problem Sets (10 weekly, lowest dropped) — 25%
+Page | 4
+
+• Reflection Journals & AI Pact participation — 5%
+• Reading Quizzes at the start of class (12, lowest dropped) — 5%
+• Midterm Checkpoint (timed, open book, online) — 10%
+• Final Design Checkpoint (timed, open book, online; includes a short section about your own capstone code) — 10%
+• Capstone Project (proposal, two milestones, presentation, final package with written responses & a 3-minute video) — 25%
+Total — 100%. Coursework is split evenly between formative work (In Class Activities, Problem Sets, journals), where you learn by 
+doing, and summative work (Reading Quizzes, the two Checkpoints, and the Capstone), where you show what you can do. An In 
+Class Activity is scored for completion: every blank on the handout and every task in the notebook counts, whether or not the 
+answer is right; a typed handout loses 5 points; the exit ticket and journal earn up to 10 points of extra credit. A Problem Set is Part 
+A (80 points), read with written feedback on the EMRN 4-bin scale (Excellent/Exemplary, Meets Expectations, Revision Needed, 
+Not Assessable), plus Part B (20 points), the week’s Khan Academy set, which counts completing the assigned items and bringing 
+their skills to Proficient. The lowest-score drops are there so that one hard week does not decide your grade.
+Grading Scale
+Percentage Range Letter Grade Grade Point Equivalent
+95.0–100.0% A 4.000
+90.0–94.9% A– 3.667
+87.0–89.9% B+ 3.333
+84.0–86.9% B 3.000
+80.0–83.9% B– 2.667
+77.0–79.9% C+ 2.333
+74.0–76.9% C 2.000
+70.0–73.9% C– 1.667
+69.9% and Below F 0.000
+Incomplete Grades
+An incomplete grade may be reported by the instructor when a student has failed to complete a major component of a required 
+course, such as homework, a quiz or final examination, a term paper, or a laboratory project. Students may make up an incomplete 
+grade by satisfying the requirements of the instructor. Be aware that instructors’ policies on the granting of incomplete grades may 
+vary and that the final decision on an incomplete grade is up to the instructor. Instructors may deny requests for an incomplete 
+grade. If the missing assignment(s) have not been submitted to the instructor within 30 days from the end of the term in which the 
+course was offered, or the agreed upon due date, the grade entered will reflect the student’s grade in the course for the work 
+completed and the missing assignments receiving no credit toward the final grade.
+Generative AI Policy
+This course is AI Restricted, in the terms of the SEIS guidance: generative AI may be used only in the ways our AI Pact allows, and 
+any other use is unauthorized assistance under Northeastern’s Academic Integrity Policy. We draft the Pact together at the first 
+class meeting and revisit it at Meeting 8 (Tue 03/16); the version posted on Canvas is the one that applies. It starts from three 
+zones:
+• Green zone: ask AI to explain a concept, decode an error message, or summarize a reading.
+• Yellow zone: write your code first, then ask AI to review it, and reflect on the difference.
+• Red zone: never submit AI-generated work as your own, and never use AI in Reading Quizzes or the Checkpoints. Live 
+Labs stay in the green zone, so that the code you write in class is your own.
+The Pact covers every AI tool, including the assistant built into your notebook or editor. Each In Class Activity ends with an AI 
+check-in, one line on where you used AI and in which zone (“I did not use AI” counts). Keep your prompts and drafts, since you may 
+be asked to show them or to explain your code. Never paste personal information or a classmate’s work into an AI tool. When an 
+assignment’s instructions differ from this statement, the assignment’s instructions apply. If a question about your use of AI comes 
+up, I will first offer to meet with you to talk through your work, as Northeastern’s procedures require. When in doubt, ask me 
+before you use AI.
+Page | 5
+
+Attendance/Late Work Policy
+Attendance Policy
+In each term, students enrolled in on-ground sections are expected to be on campus and attending class beginning with the first 
+day of classes. Students in online sections are expected to log in and participate in class beginning with the first day of classes.
+Students who join a class after the first day of class during the university add period, or who are approved for late registration by 
+the instructor and the Graduate School of Engineering, are responsible for all coursework missed prior to enrolling. In the interest 
+of students’ success, the college does not support the arrival of students to class after the university add deadline. Enrolled 
+students who do not attend class during the first week of a semester risk being dropped from the course.
+In cases where an enrolled student cannot arrive to campus by the first day of class due to circumstances beyond their control, it is 
+the student’s responsibility to contact the instructor for approval and notify the Graduate School of Engineering.
+Students registered in SEIS courses (INFO, CSYE, and DAMG) are allowed a maximum of 2 absences per course, with 3 or more 
+absences resulting in an ‘F’ for that course. Course instructors are not expected to make accommodations, and students are 
+expected to inform their instructors of any absences in advance of the class. Should a student anticipate being unable to attend 3 
+or more classes, they should discuss their situation with their Academic Advisor to explore other types of leave and 
+accommodations in accordance with the University’s academic and global entry expectations. Students may be asked to share 
+communications about class absences with their Academic Advisor. If a student is sick long-term or experiences a medical issue 
+that prevents class attendance, it is strongly encouraged that they speak with their Academic Advisor (coe-
+gradadvising@northeastern.edu) to learn more about the Medical Leave of Absence. International students should review the 
+Office of Global Services webpage to understand their visa compliance requirements.
+Teaching Assistants (TAs) or Instructional Assistants (IAs) will be present at each class to collect student attendance.
+Late Work Policy
+Students must submit assignments by the deadline in the time zone noted in the syllabus. Students must communicate with the 
+faculty prior to the deadline if they anticipate work will be submitted late. Late work loses 10% of its score for each day, or part of a 
+day, past its due time, and earns zero after two days. A Problem Set revision submitted inside its revision window is not late work; 
+an In Class Activity has no revision. Capstone pieces are due on Sundays at 11:59 PM ET; a late capstone file loses 10% the same 
+way and is accepted only until 5:30 PM ET on the Tuesday after, one hour before our class meeting, and not after.
+Absence Because of Religious Beliefs
+Any student who is unable, because of their religious beliefs, to attend classes or to participate in any examination, study, or work 
+requirement will be provided with an opportunity to make up such examination, study, or work requirement that they may have 
+missed because of such absence on any particular day, provided that such makeup examination or work does not create an 
+unreasonable burden upon the university. Students should make appropriate arrangements with the instructor in advance of the 
+absence, preferably at least two weeks before the religious observance. The University Policy on Instructional Accommodations for 
+Student Religious Observance can be found at: https://policies.northeastern.edu/policy201/
+A student seeking an accommodation under this policy must provide a written request to the student’s faculty member: (i) within 
+14 calendar days from the first day of classes of the academic semester in which the student is requesting accommodations and (ii) 
+identifying the specific dates the student requests accommodations.
+If a student is requesting religious accommodations for multiple classes, the student must submit a written request to each of their 
+faculty members.
+The faculty member will evaluate and respond to all requests to reasonably accommodate a student and may require the student 
+to provide additional information about the request. The faculty member may consult with the Dean for Cultural and Spiritual Life 
+or other appropriate University officials in evaluating the student’s accommodation request. The faculty member may deny an 
+accommodation request if it results in the fundamental alteration of the nature or operation of the academic program or course or 
+creates an undue hardship. The faculty member will provide the student with a written decision regarding the accommodation 
+request.
+Appeals Procedures: A student may appeal a decision made by the faculty member under this policy by submitting the appeal in 
+writing to the Office of the Dean of the respective school or college of the class the student is seeking accommodations no later 
+than five (5) calendars after the faculty member’s decision on the requested accommodation. The decision of the Dean or designee 
+will be final.
+Page | 6
+
+Course Evaluations
+Student feedback on their learning experience is valuable and helps improve future courses. We encourage all students to 
+complete the course evaluation surveys when they become available.
+Surveys are distributed at both the midterm mark and the end of the term via email and are completely anonymous and 
+confidential. Any questions about the surveys can be directed to SEIS-programs@coe.northeastern.edu
+SEIS Student Feedback
+Students who would like to provide the SEIS unit with anonymous feedback on this particular course, Teaching Assistants, 
+Instructional Assistants, professors, or to provide general feedback regarding their program, may do so using this survey: 
+https://neu.co1.qualtrics.com/jfe/form/SV_cTIAbH7ZRaaw0Ki
+Academic Integrity
+A commitment to the principles of academic integrity is essential to the mission of Northeastern University. The promotion of 
+independent and original scholarship ensures that students derive the most from their educational experience and their pursuit of 
+knowledge. Academic dishonesty violates the most fundamental values of an intellectual community and undermines the 
+achievements of the entire University.
+As members of the academic community, students must become familiar with their rights and responsibilities. In each course, they 
+are responsible for knowing the requirements and restrictions regarding research and writing, examinations of whatever kind, 
+collaborative work, the use of study aids, the appropriateness of assistance, and other issues. Students are responsible for learning 
+the conventions of documentation and acknowledgment of sources in their fields. Northeastern University expects students to 
+complete all examinations, tests, papers, creative projects, and assignments of any kind according to the highest ethical standards, 
+as set forth either explicitly or implicitly in this Code or by the direction of instructors.
+The following is a broad overview, but not an all-encompassing definition, of what constitutes a violation of academic integrity:
+Cheating: The University defines cheating as using or attempting to use unauthorized materials, information, or study aids in any 
+academic exercise. When completing any academic assignment, a student shall rely on their own mastery of the subject.
+Fabrication: The University defines fabrication as falsification, misrepresentation, or invention of any information, data, or citation 
+in an academic exercise.
+Plagiarism: The University defines plagiarism as using as one’s own the words, ideas, data, code, or other original academic 
+material of another without providing proper citation or attribution. Plagiarism can apply to any assignment, either final or drafted 
+copies, and it can occur either accidentally or deliberately. Claiming that one has “forgotten” to document ideas or material taken 
+from another source does not exempt one from plagiarizing.
+Unauthorized Collaboration: The University defines unauthorized collaboration as instances when students submit individual 
+academic works that are substantially similar to one another. While several students may have the same source material, any 
+analysis, interpretation, or reporting of data required by an assignment must be each individual’s independent work unless the 
+instructor has explicitly granted permission for group work.
+Participation in Academically Dishonest Activities: The University defines participation in academically dishonest activities as any 
+action taken by a student with the intention of gaining an unfair advantage over other students.
+Facilitating Academic Dishonesty: The University defines facilitating academic dishonesty as intentionally or knowingly helping or 
+contributing to the violation of any provision of this policy.
+Please visit https://osccr.sites.northeastern.edu/academic-integrity-policy/ to access the full academic integrity policy.
+University Health and Counseling Services
+As a student enrolled in this course, you are fully responsible for assignments, work, and course materials as outlined in this 
+syllabus and in the classroom. Over the course of the semester if you experience any health issues, please contact UHCS.
+For more information, visit https://www.northeastern.edu/uhcs.
+Student Accommodations/Disability Access Services (DAS)
+Northeastern University and Disability Access Services (DAS) are committed to providing disability services that enable students 
+who qualify under Section 504 of the REHABILITATION ACT and THE AMERICANS WITH DISABILITIES ACT AMENDMENTS ACT 
+(ADAAA) to participate fully in the activities of the university. To receive accommodations through DAS, students must provide 
+Page | 7
+
+documentation of a disability that demonstrates a current substantial limitation. Accommodations are approved based on a review 
+of the information that is submitted and reviews are done on a case-by-case basis.
+If the course is conducted in an on-ground (in-person) format, students are expected to attend class physically as scheduled. 
+Professors are not required to provide virtual attendance links unless a student has documented accommodation approved by the 
+Disability Access Services (DAS) office and their Academic Advisor. If a student requires accommodation for remote participation, 
+they must submit a formal request through the Disability Office and coordinate with their Academic Advisor prior to the course 
+start date.
+For more information, visit https://disabilityaccessservices.sites.northeastern.edu/
+Office of Global Services
+As an F-1, J-1, or Study Permit student, you must meet certain obligations in order to maintain lawful nonimmigrant status. 
+Maintaining status is necessary in order to retain eligibility for the benefits of F-1 or J-1 status, such as employment authorization 
+and program extension, and can be crucial to a successful application for a change or adjustment of nonimmigrant status in the 
+future. Failure to maintain your nonimmigrant status can result in serious problems with immigration and could lead to 
+deportation from the U.S. or Canada.
+Students must maintain on-ground presence throughout the academic term. At Northeastern, there are four different defined 
+instructional methods: Traditional, Hybrid, Live Cast, and Online. Traditional, Hybrid, and Live Cast courses meet the Visas’ on-
+ground presence requirements. Online courses do not meet the Visas’ on-ground presence requirements.
+Students enrolled in Summer courses should adhere to OGS guidelines on maintaining status during the Summer term.
+For more information please visit, https://international.northeastern.edu/ogs/current-students/understanding-visa-
+requirements/guidelines-on-maintaining-status/
+Library Services
+The Northeastern University Library is at the hub of campus intellectual life. Resources include over 900,000 print volumes, 
+206,500 e-books, and 70,225 electronic journals.
+For more information and for education specific resources, visit https://library.northeastern.edu
+Network Campus Library Services: Northeastern University Library Global Campus Portals
+24/7 Canvas Technical Help
+For immediate technical support for Canvas, call 617-373-4357 or email help@northeastern.edu
+Canvas Student Resources: https://canvas.northeastern.edu/student-resources/
+For assistance with my Northeastern e-mail, and basic technical support: Visit ITS at https://its.northeastern.edu  Email: 
+help@northeastern.edu  ITS Customer Service Desk: 617-373-4357
+Outreach, Engagement, Belonging
+Northeastern University is committed to fostering a community of belonging, which is essential to the advancement of 
+Northeastern University’s mission of teaching and research. Our university is stronger as a result of the varied backgrounds, 
+experiences, and perspectives that all members of our global community bring to the pursuit of knowledge. Embracing this 
+pluralism is not the work of one office, department, or academic unit. It is a shared responsibility that spans disciplines and 
+boundaries. By harnessing the power of our differences, we will continue to light the path to bold new ideas and life-changing 
+discoveries.
+It is my intention that students from all backgrounds and perspectives will be well served by this course, and that the diverse 
+experiences that students bring to this class will be viewed as an asset. I welcome individuals of all ages, backgrounds, beliefs, 
+ethnicities, genders, gender identities, gender expressions, national origins, religious affiliations, sexual orientations, 
+socioeconomic background, family education level, ability – and other visible and nonvisible differences. All members of this class 
+are expected to contribute to a respectful, welcoming and belonging environment for every other member of the class. Your 
+suggestions are encouraged and appreciated.
+Please visit Belonging at Northeastern – Northeastern Provost for complete information.
+Page | 8
+
+Policy on Sexual and Gender-Based Harassment and Title IX
+Northeastern University prohibits sex discrimination, sexual harassment, sexual assault, dating violence, domestic violence, 
+stalking, sexual exploitation, gender-based harassment, and retaliation. The Policy on Sexual and Gender-Based Harassment and 
+Title IX (https://policies.northeastern.edu/policy104/) describes how the university responds to reports of this conduct and sets 
+out the rights and responsibilities of everyone involved. It applies to students, faculty, staff, volunteers, guests, alumni, and third 
+parties participating in university programs or activities, including admission and employment. The university can also address 
+conduct that occurs on co-op or in other external work settings when the effects reach a student's education here.
+All university employees other than designated Confidential Employees, including faculty and teaching assistants, must report 
+information about possible violations to the Office for University Equity and Compliance. Confidential resources are available to 
+students who want to speak with someone who is not required to report. These include University Health and Counseling Services, 
+the Sexual Violence Resource Center, and Confidential Resource Advising, reachable at 617-373-4459 through the Office of 
+Prevention and Education.
+Students who are pregnant or have a related condition may request reasonable modifications, including schedule changes, 
+extensions on coursework, and rescheduled exams, through the Title IX Coordinator or Disability Access Services.
+Reports may be made to OUEC at https://ouec.northeastern.edu, ouec@northeastern.edu, or 617.373.4644. A full list of reporting 
+options and confidential resources appears at https://ouec.northeastern.edu/resources/. For emergencies, contact NUPD at 617-
+373-3333.
+Page | 9
+

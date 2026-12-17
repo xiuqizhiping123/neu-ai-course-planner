@@ -1,0 +1,860 @@
+{
+  "term": "202730",
+  "sections": [
+    {
+      "crn": "35332",
+      "course_code": "CSYE 6200",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35332.pdf?t=1797290522442",
+      "path": "pdf/35332.pdf"
+    },
+    {
+      "crn": "35336",
+      "course_code": "CSYE 6200",
+      "campus": "Arlington",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35336.pdf?t=1797290522442",
+      "path": "pdf/35336.pdf"
+    },
+    {
+      "crn": "40001",
+      "course_code": "CSYE 6200",
+      "campus": "Toronto",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/40001.pdf?t=1797290522442",
+      "path": "pdf/40001.pdf"
+    },
+    {
+      "crn": "35339",
+      "course_code": "CSYE 6220",
+      "campus": "Boston",
+      "status": "failed",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35339.pdf?t=1797290522442"
+    },
+    {
+      "crn": "35340",
+      "course_code": "CSYE 6225",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35340.pdf?t=1797290522442",
+      "path": "pdf/35340.pdf"
+    },
+    {
+      "crn": "35343",
+      "course_code": "CSYE 6225",
+      "campus": "Arlington",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35343.pdf?t=1797290522442",
+      "path": "pdf/35343.pdf"
+    },
+    {
+      "crn": "35344",
+      "course_code": "CSYE 6225",
+      "campus": "Online",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35344.pdf?t=1797290522442",
+      "path": "pdf/35344.pdf"
+    },
+    {
+      "crn": "38984",
+      "course_code": "CSYE 6225",
+      "campus": "Portland",
+      "status": "not_listed"
+    },
+    {
+      "crn": "35345",
+      "course_code": "CSYE 6230",
+      "campus": "Online",
+      "status": "failed",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35345.pdf?t=1797290522442"
+    },
+    {
+      "crn": "37604",
+      "course_code": "CSYE 6300",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/37604.pdf?t=1797290522442",
+      "path": "pdf/37604.pdf"
+    },
+    {
+      "crn": "37605",
+      "course_code": "CSYE 6300",
+      "campus": "Online",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/37605.pdf?t=1797290522442",
+      "path": "pdf/37605.pdf"
+    },
+    {
+      "crn": "35348",
+      "course_code": "CSYE 7105",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35348.pdf?t=1797290522442",
+      "path": "pdf/35348.pdf"
+    },
+    {
+      "crn": "35350",
+      "course_code": "CSYE 7200",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35350.pdf?t=1797290522442",
+      "path": "pdf/35350.pdf"
+    },
+    {
+      "crn": "42560",
+      "course_code": "CSYE 7220",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/42560.pdf?t=1797290522442",
+      "path": "pdf/42560.pdf"
+    },
+    {
+      "crn": "35353",
+      "course_code": "CSYE 7230",
+      "campus": "Online",
+      "status": "failed",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35353.pdf?t=1797290522442"
+    },
+    {
+      "crn": "42173",
+      "course_code": "CSYE 7230",
+      "campus": "Arlington",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/42173.pdf?t=1797290522442",
+      "path": "pdf/42173.pdf"
+    },
+    {
+      "crn": "35356",
+      "course_code": "CSYE 7280",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35356.pdf?t=1797290522442",
+      "path": "pdf/35356.pdf"
+    },
+    {
+      "crn": "35362",
+      "course_code": "CSYE 7374",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35362.pdf?t=1797290522442",
+      "path": "pdf/35362.pdf"
+    },
+    {
+      "crn": "35363",
+      "course_code": "CSYE 7374",
+      "campus": "Silicon Valley",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35363.pdf?t=1797290522442",
+      "path": "pdf/35363.pdf"
+    },
+    {
+      "crn": "37272",
+      "course_code": "CSYE 7374",
+      "campus": "Arlington",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/37272.pdf?t=1797290522442",
+      "path": "pdf/37272.pdf"
+    },
+    {
+      "crn": "42112",
+      "course_code": "CSYE 7374",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/42112.pdf?t=1797290522442",
+      "path": "pdf/42112.pdf"
+    },
+    {
+      "crn": "42114",
+      "course_code": "CSYE 7374",
+      "campus": "Online",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/42114.pdf?t=1797290522442",
+      "path": "pdf/42114.pdf"
+    },
+    {
+      "crn": "35365",
+      "course_code": "CSYE 7380",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35365.pdf?t=1797290522442",
+      "path": "pdf/35365.pdf"
+    },
+    {
+      "crn": "35367",
+      "course_code": "CSYE 7380",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35367.pdf?t=1797290522442",
+      "path": "pdf/35367.pdf"
+    },
+    {
+      "crn": "35369",
+      "course_code": "CSYE 7380",
+      "campus": "Online",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35369.pdf?t=1797290522442",
+      "path": "pdf/35369.pdf"
+    },
+    {
+      "crn": "42115",
+      "course_code": "CSYE 7380",
+      "campus": "Vancouver",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/42115.pdf?t=1797290522442",
+      "path": "pdf/42115.pdf"
+    },
+    {
+      "crn": "35371",
+      "course_code": "DAMG 6105",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35371.pdf?t=1797290522442",
+      "path": "pdf/35371.pdf"
+    },
+    {
+      "crn": "35372",
+      "course_code": "DAMG 6105",
+      "campus": "Seattle",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35372.pdf?t=1797290522442",
+      "path": "pdf/35372.pdf"
+    },
+    {
+      "crn": "40004",
+      "course_code": "DAMG 6105",
+      "campus": "Toronto",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/40004.pdf?t=1797290522442",
+      "path": "pdf/40004.pdf"
+    },
+    {
+      "crn": "35374",
+      "course_code": "DAMG 6210",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35374.pdf?t=1797290522442",
+      "path": "pdf/35374.pdf"
+    },
+    {
+      "crn": "35377",
+      "course_code": "DAMG 6210",
+      "campus": "Online",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35377.pdf?t=1797290522442",
+      "path": "pdf/35377.pdf"
+    },
+    {
+      "crn": "35379",
+      "course_code": "DAMG 6210",
+      "campus": "Boston",
+      "status": "failed",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35379.pdf?t=1797290522442"
+    },
+    {
+      "crn": "35383",
+      "course_code": "DAMG 6210",
+      "campus": "Toronto",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35383.pdf?t=1797290522442",
+      "path": "pdf/35383.pdf"
+    },
+    {
+      "crn": "35387",
+      "course_code": "DAMG 7245",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35387.pdf?t=1797290522442",
+      "path": "pdf/35387.pdf"
+    },
+    {
+      "crn": "35392",
+      "course_code": "DAMG 7250",
+      "campus": "Online",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35392.pdf?t=1797290522442",
+      "path": "pdf/35392.pdf"
+    },
+    {
+      "crn": "35394",
+      "course_code": "DAMG 7370",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35394.pdf?t=1797290522442",
+      "path": "pdf/35394.pdf"
+    },
+    {
+      "crn": "35395",
+      "course_code": "DAMG 7370",
+      "campus": "Toronto",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35395.pdf?t=1797290522442",
+      "path": "pdf/35395.pdf"
+    },
+    {
+      "crn": "35396",
+      "course_code": "DAMG 7370",
+      "campus": "Seattle",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35396.pdf?t=1797290522442",
+      "path": "pdf/35396.pdf"
+    },
+    {
+      "crn": "35400",
+      "course_code": "INFO 5001",
+      "campus": "Online",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35400.pdf?t=1797290522442",
+      "path": "pdf/35400.pdf"
+    },
+    {
+      "crn": "35409",
+      "course_code": "INFO 5100",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35409.pdf?t=1797290522442",
+      "path": "pdf/35409.pdf"
+    },
+    {
+      "crn": "35411",
+      "course_code": "INFO 5100",
+      "campus": "Portland",
+      "status": "not_listed"
+    },
+    {
+      "crn": "35412",
+      "course_code": "INFO 5100",
+      "campus": "Silicon Valley",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35412.pdf?t=1797290522442",
+      "path": "pdf/35412.pdf"
+    },
+    {
+      "crn": "35413",
+      "course_code": "INFO 5100",
+      "campus": "Toronto",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35413.pdf?t=1797290522442",
+      "path": "pdf/35413.pdf"
+    },
+    {
+      "crn": "35414",
+      "course_code": "INFO 5100",
+      "campus": "Arlington",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35414.pdf?t=1797290522442",
+      "path": "pdf/35414.pdf"
+    },
+    {
+      "crn": "35415",
+      "course_code": "INFO 5100",
+      "campus": "Vancouver",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35415.pdf?t=1797290522442",
+      "path": "pdf/35415.pdf"
+    },
+    {
+      "crn": "35417",
+      "course_code": "INFO 5100",
+      "campus": "Miami",
+      "status": "failed",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35417.pdf?t=1797290522442"
+    },
+    {
+      "crn": "35418",
+      "course_code": "INFO 5100",
+      "campus": "Online",
+      "status": "failed",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35418.pdf?t=1797290522442"
+    },
+    {
+      "crn": "35419",
+      "course_code": "INFO 5100",
+      "campus": "Seattle",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35419.pdf?t=1797290522442",
+      "path": "pdf/35419.pdf"
+    },
+    {
+      "crn": "35422",
+      "course_code": "INFO 5101",
+      "campus": "Online",
+      "status": "not_listed"
+    },
+    {
+      "crn": "35424",
+      "course_code": "INFO 5101",
+      "campus": "Portland",
+      "status": "not_listed"
+    },
+    {
+      "crn": "35425",
+      "course_code": "INFO 5101",
+      "campus": "Seattle",
+      "status": "not_listed"
+    },
+    {
+      "crn": "35426",
+      "course_code": "INFO 5101",
+      "campus": "Silicon Valley",
+      "status": "not_listed"
+    },
+    {
+      "crn": "35427",
+      "course_code": "INFO 5101",
+      "campus": "Toronto",
+      "status": "not_listed"
+    },
+    {
+      "crn": "35428",
+      "course_code": "INFO 5101",
+      "campus": "Arlington",
+      "status": "not_listed"
+    },
+    {
+      "crn": "35429",
+      "course_code": "INFO 5101",
+      "campus": "Vancouver",
+      "status": "not_listed"
+    },
+    {
+      "crn": "35430",
+      "course_code": "INFO 5101",
+      "campus": "Miami",
+      "status": "not_listed"
+    },
+    {
+      "crn": "35431",
+      "course_code": "INFO 5101",
+      "campus": "Online",
+      "status": "not_listed"
+    },
+    {
+      "crn": "35433",
+      "course_code": "INFO 6105",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35433.pdf?t=1797290522442",
+      "path": "pdf/35433.pdf"
+    },
+    {
+      "crn": "35437",
+      "course_code": "INFO 6105",
+      "campus": "Seattle",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35437.pdf?t=1797290522442",
+      "path": "pdf/35437.pdf"
+    },
+    {
+      "crn": "35439",
+      "course_code": "INFO 6105",
+      "campus": "Silicon Valley",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35439.pdf?t=1797290522442",
+      "path": "pdf/35439.pdf"
+    },
+    {
+      "crn": "35444",
+      "course_code": "INFO 6105",
+      "campus": "Vancouver",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35444.pdf?t=1797290522442",
+      "path": "pdf/35444.pdf"
+    },
+    {
+      "crn": "42103",
+      "course_code": "INFO 6105",
+      "campus": "Online",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/42103.pdf?t=1797290522442",
+      "path": "pdf/42103.pdf"
+    },
+    {
+      "crn": "35447",
+      "course_code": "INFO 6150",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35447.pdf?t=1797290522442",
+      "path": "pdf/35447.pdf"
+    },
+    {
+      "crn": "35451",
+      "course_code": "INFO 6150",
+      "campus": "Toronto",
+      "status": "failed",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35451.pdf?t=1797290522442"
+    },
+    {
+      "crn": "35452",
+      "course_code": "INFO 6150",
+      "campus": "Vancouver",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35452.pdf?t=1797290522442",
+      "path": "pdf/35452.pdf"
+    },
+    {
+      "crn": "35458",
+      "course_code": "INFO 6205",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35458.pdf?t=1797290522442",
+      "path": "pdf/35458.pdf"
+    },
+    {
+      "crn": "35460",
+      "course_code": "INFO 6205",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35460.pdf?t=1797290522442",
+      "path": "pdf/35460.pdf"
+    },
+    {
+      "crn": "35463",
+      "course_code": "INFO 6205",
+      "campus": "Seattle",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35463.pdf?t=1797290522442",
+      "path": "pdf/35463.pdf"
+    },
+    {
+      "crn": "35464",
+      "course_code": "INFO 6205",
+      "campus": "Online",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35464.pdf?t=1797290522442",
+      "path": "pdf/35464.pdf"
+    },
+    {
+      "crn": "35465",
+      "course_code": "INFO 6205",
+      "campus": "Silicon Valley",
+      "status": "failed",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35465.pdf?t=1797290522442"
+    },
+    {
+      "crn": "35467",
+      "course_code": "INFO 6205",
+      "campus": "Toronto",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35467.pdf?t=1797290522442",
+      "path": "pdf/35467.pdf"
+    },
+    {
+      "crn": "35468",
+      "course_code": "INFO 6205",
+      "campus": "Arlington",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35468.pdf?t=1797290522442",
+      "path": "pdf/35468.pdf"
+    },
+    {
+      "crn": "35475",
+      "course_code": "INFO 6215",
+      "campus": "Vancouver",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35475.pdf?t=1797290522442",
+      "path": "pdf/35475.pdf"
+    },
+    {
+      "crn": "35476",
+      "course_code": "INFO 6215",
+      "campus": "Silicon Valley",
+      "status": "failed",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35476.pdf?t=1797290522442"
+    },
+    {
+      "crn": "35477",
+      "course_code": "INFO 6215",
+      "campus": "Seattle",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35477.pdf?t=1797290522442",
+      "path": "pdf/35477.pdf"
+    },
+    {
+      "crn": "37130",
+      "course_code": "INFO 6215",
+      "campus": "Portland",
+      "status": "not_listed"
+    },
+    {
+      "crn": "40008",
+      "course_code": "INFO 6215",
+      "campus": "Toronto",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/40008.pdf?t=1797290522442",
+      "path": "pdf/40008.pdf"
+    },
+    {
+      "crn": "40009",
+      "course_code": "INFO 6215",
+      "campus": "Arlington",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/40009.pdf?t=1797290522442",
+      "path": "pdf/40009.pdf"
+    },
+    {
+      "crn": "42369",
+      "course_code": "INFO 6245",
+      "campus": "Seattle",
+      "status": "not_listed"
+    },
+    {
+      "crn": "42568",
+      "course_code": "INFO 6245",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/42568.pdf?t=1797290522442",
+      "path": "pdf/42568.pdf"
+    },
+    {
+      "crn": "35496",
+      "course_code": "INFO 6255",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35496.pdf?t=1797290522442",
+      "path": "pdf/35496.pdf"
+    },
+    {
+      "crn": "35497",
+      "course_code": "INFO 6255",
+      "campus": "Online",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35497.pdf?t=1797290522442",
+      "path": "pdf/35497.pdf"
+    },
+    {
+      "crn": "35498",
+      "course_code": "INFO 6255",
+      "campus": "Arlington",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35498.pdf?t=1797290522442",
+      "path": "pdf/35498.pdf"
+    },
+    {
+      "crn": "42675",
+      "course_code": "INFO 6376",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/42675.pdf?t=1797290522442",
+      "path": "pdf/42675.pdf"
+    },
+    {
+      "crn": "35502",
+      "course_code": "INFO 6500",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35502.pdf?t=1797290522442",
+      "path": "pdf/35502.pdf"
+    },
+    {
+      "crn": "35503",
+      "course_code": "INFO 7225",
+      "campus": "Online",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35503.pdf?t=1797290522442",
+      "path": "pdf/35503.pdf"
+    },
+    {
+      "crn": "35512",
+      "course_code": "INFO 7374",
+      "campus": "Silicon Valley",
+      "status": "failed",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35512.pdf?t=1797290522442"
+    },
+    {
+      "crn": "35515",
+      "course_code": "INFO 7374",
+      "campus": "Online",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35515.pdf?t=1797290522442",
+      "path": "pdf/35515.pdf"
+    },
+    {
+      "crn": "37229",
+      "course_code": "INFO 7374",
+      "campus": "Seattle",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/37229.pdf?t=1797290522442",
+      "path": "pdf/37229.pdf"
+    },
+    {
+      "crn": "42124",
+      "course_code": "INFO 7374",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/42124.pdf?t=1797290522442",
+      "path": "pdf/42124.pdf"
+    },
+    {
+      "crn": "42718",
+      "course_code": "INFO 7374",
+      "campus": "Online",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/42718.pdf?t=1797290522442",
+      "path": "pdf/42718.pdf"
+    },
+    {
+      "crn": "35517",
+      "course_code": "INFO 7375",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35517.pdf?t=1797290522442",
+      "path": "pdf/35517.pdf"
+    },
+    {
+      "crn": "35519",
+      "course_code": "INFO 7375",
+      "campus": "Online",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35519.pdf?t=1797290522442",
+      "path": "pdf/35519.pdf"
+    },
+    {
+      "crn": "35521",
+      "course_code": "INFO 7375",
+      "campus": "Online",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35521.pdf?t=1797290522442",
+      "path": "pdf/35521.pdf"
+    },
+    {
+      "crn": "35522",
+      "course_code": "INFO 7375",
+      "campus": "Online",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35522.pdf?t=1797290522442",
+      "path": "pdf/35522.pdf"
+    },
+    {
+      "crn": "35523",
+      "course_code": "INFO 7375",
+      "campus": "Online",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35523.pdf?t=1797290522442",
+      "path": "pdf/35523.pdf"
+    },
+    {
+      "crn": "38699",
+      "course_code": "INFO 7375",
+      "campus": "Seattle",
+      "status": "not_listed"
+    },
+    {
+      "crn": "40011",
+      "course_code": "INFO 7375",
+      "campus": "Silicon Valley",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/40011.pdf?t=1797290522442",
+      "path": "pdf/40011.pdf"
+    },
+    {
+      "crn": "40012",
+      "course_code": "INFO 7375",
+      "campus": "Seattle",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/40012.pdf?t=1797290522442",
+      "path": "pdf/40012.pdf"
+    },
+    {
+      "crn": "40015",
+      "course_code": "INFO 7375",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/40015.pdf?t=1797290522442",
+      "path": "pdf/40015.pdf"
+    },
+    {
+      "crn": "42003",
+      "course_code": "INFO 7375",
+      "campus": "Portland",
+      "status": "not_listed"
+    },
+    {
+      "crn": "42126",
+      "course_code": "INFO 7375",
+      "campus": "Online",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/42126.pdf?t=1797290522442",
+      "path": "pdf/42126.pdf"
+    },
+    {
+      "crn": "42127",
+      "course_code": "INFO 7375",
+      "campus": "Silicon Valley",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/42127.pdf?t=1797290522442",
+      "path": "pdf/42127.pdf"
+    },
+    {
+      "crn": "42128",
+      "course_code": "INFO 7375",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/42128.pdf?t=1797290522442",
+      "path": "pdf/42128.pdf"
+    },
+    {
+      "crn": "42241",
+      "course_code": "INFO 7375",
+      "campus": "Portland",
+      "status": "not_listed"
+    },
+    {
+      "crn": "35526",
+      "course_code": "INFO 7385",
+      "campus": "Online",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35526.pdf?t=1797290522442",
+      "path": "pdf/35526.pdf"
+    },
+    {
+      "crn": "42129",
+      "course_code": "INFO 7390",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/42129.pdf?t=1797290522442",
+      "path": "pdf/42129.pdf"
+    },
+    {
+      "crn": "35529",
+      "course_code": "INFO 7410",
+      "campus": "Boston",
+      "status": "failed",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35529.pdf?t=1797290522442"
+    },
+    {
+      "crn": "42277",
+      "course_code": "INFO 7610",
+      "campus": "Miami",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/42277.pdf?t=1797290522442",
+      "path": "pdf/42277.pdf"
+    },
+    {
+      "crn": "35534",
+      "course_code": "TELE 5350",
+      "campus": "Boston",
+      "status": "downloaded",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/35534.pdf?t=1797290522442",
+      "path": "pdf/35534.pdf"
+    },
+    {
+      "crn": "42612",
+      "course_code": "TELE 6500",
+      "campus": "Boston",
+      "status": "failed",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/42612.pdf?t=1797290522442"
+    },
+    {
+      "crn": "42569",
+      "course_code": "TELE 6530",
+      "campus": "Boston",
+      "status": "failed",
+      "url": "http://newton.neu.edu:8080/syllabusrepo/42569.pdf?t=1797290522442"
+    }
+  ],
+  "unmatched_crns": [
+    "35516",
+    "42130"
+  ]
+}

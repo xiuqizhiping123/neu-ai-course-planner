@@ -9,6 +9,7 @@ from shutil import copyfile
 from tempfile import TemporaryDirectory
 from typing import Any
 
+from course_planner.catalog_data import is_elective
 from scripts.data_cleaning import (
     BANNER_FACULTY,
     BANNER_PAGE,
@@ -146,6 +147,9 @@ def publication_scope(
     required = {row["course_code"] for row in datasets["sections"]}
     for program in datasets["programs"]:
         required.update(course["course_code"] for course in program["required_courses"])
+        electives = program["electives"]
+        required.update(electives.get("included_courses", []))
+        required.update(electives.get("restricted_electives", {}).get("courses", []))
     pending = list(required)
     included: set[str] = set()
     used_external: set[str] = set()
@@ -213,7 +217,7 @@ def prepare(snapshots: list[Path], output: Path) -> None:
     with TemporaryDirectory() as temp:
         merged = Path(temp)
         inputs = overlay_snapshots(snapshots, merged)
-        datasets = clean_snapshot(merged, "Boston")
+        datasets = clean_snapshot(merged)
     datasets["inputs"] = inputs
     datasets["corrections_template"] = correction_template(datasets)
     write_results(output, datasets)
@@ -239,14 +243,21 @@ def publish(draft: Path, corrections_path: Path | None, output: Path) -> Path:
         total = program["total_required_credits"]
         minimum = electives["minimum_credits"]
         subject_requirements = electives["minimum_credits_by_subject"]
+        restricted = electives.get("restricted_electives")
         if (
             not total
             or not program["required_courses"]
             or not minimum
-            or not subject_requirements
-            or not subject_requirements.keys() <= set(electives["subjects"])
+            or not subject_requirements.keys() <= (
+                set(electives["subjects"])
+                | {code.split()[0] for code in electives.get("included_courses", [])}
+            )
             or any(credits <= 0 for credits in subject_requirements.values())
             or sum(subject_requirements.values()) > minimum
+            or restricted is not None and (
+                not restricted["courses"] or subject_requirements
+                or not 0 < restricted["minimum_credits"] <= minimum
+            )
             or program["document"] != PROGRAM_DOCUMENT
             or not datasets[PROGRAM_DOCUMENT].strip()
         ):
@@ -257,8 +268,14 @@ def publish(draft: Path, corrections_path: Path | None, output: Path) -> Path:
             blockers.append(f"{program_id}: core and elective credits do not add up")
     if blockers:
         raise ValueError("Publication blocked:\n  " + "\n  ".join(blockers))
+    # Keep catalog metadata for completed electives even when they do not have a section.
     datasets["courses"] = [
-        row for row in datasets["courses"] if row["course_code"] in included
+        row if row["course_code"] in included else {**row, "catalog_only": True}
+        for row in datasets["courses"]
+        if row["course_code"] in included or any(
+            is_elective(row["course_code"], program["electives"])
+            for program in datasets["programs"]
+        )
     ]
     datasets["external_courses"] = [external[code] for code in sorted(used_external)]
     datasets["publication"] = {

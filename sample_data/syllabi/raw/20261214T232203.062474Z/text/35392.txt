@@ -1,0 +1,560 @@
+Page | 1 
+ 
+  DAMG 7250: Big Data Architecture and Portfolio Governance 
+FALL 2026 
+Course Information  
+Course Title: Big Data Architecture and Portfolio Governance 
+Course Number: DAMG 7250  
+Term and Year: SPING 2027 
+Credit Hour: 4SH 
+CRN: 35392 
+Course Format: Online (VTL) 
+ 
+Instructor Information  
+Full Name: Kam Heydari 
+Email Address: k.heydari@northeastern.edu 
+Office Hours: Monday 6:00PM 
+ 
+Instructor Biography 
+With more than four decades of experience driving digital innovation in global financial services, Professor 
+Kam Heydari is a technology executive, educator, and digital transformation leader. He is the founder of 
+Velero Technology and formerly served as Senior Vice President, Chief Technology Officer – Europe, and 
+Head of Global Architecture at Pioneer Investments. Throughout his career, he has led enterprise 
+initiatives in data governance, enterprise architecture, and data quality, helping organizations build 
+scalable, secure, and well-governed technology platforms.   Over more than 28 years in executive 
+leadership roles at Pioneer Investments, MFS, State Street, and other global financial institutions, Kam has 
+provided strategic and operational leadership for complex, multi-continent technology organizations. He 
+has directed large-scale business and technology transformation programs and played a key role in 
+modernizing enterprise data governance, data management, and architecture within highly regulated 
+financial services environments.  Since 2015, Kam has served as Adjunct Faculty in the Graduate School of 
+Engineering at Northeastern University, where he teaches Planning & Managing Information Systems 
+Development, Big Data Architecture and Governance, Enterprise Architecture, and Data Quality 
+Frameworks and Governance. His teaching bridges academic theory with real-world industry experience, 
+preparing graduate students for leadership in enterprise technology, data management, and digital 
+transformation.       Kam's areas of expertise include enterprise architecture, data governance, data quality 
+management, metadata management, artificial intelligence and machine learning, advanced analytics, 
+and digital transformation strategy. 
+ 
+Teaching Assistant Information 
+Full Name: TBD 
+Email Address: TBD 
+Office Hours: TBD
+
+Page | 2 
+ 
+Course Prerequisites  
+Graduate level CSYE 6200 Minimum Grade of B or Graduate level DAMG 6105 Minimum Grade of B or 
+Graduate level DAMG 6210 Minimum Grade of B or Graduate level INFO 5100 Minimum Grade of B or 
+Graduate level INFO 6210 Minimum Grade of B 
+ 
+Course Description  
+Organizations across every industry are harnessing big data and digital technologies to improve decision-
+making, optimize operations, and create new business value. This course equips students with the 
+knowledge and practical skills to lead data-driven initiatives by integrating project management, enterprise 
+architecture, and big data technologies. Students will develop a comprehensive understanding of big data 
+architectures, data lifecycle management, and governance principles while learning to design and execute 
+scalable, data-centric solutions that enable informed, analytics-driven business decisions. 
+Course Learning Outcomes 
+1. Mastering Data-Driven Project Management 
+Students will evaluate, plan, and manage data-driven initiatives by identifying strategic 
+opportunities, developing project frameworks, and overseeing execution to deliver business value 
+and strengthen organizational data capabilities. 
+2. Demonstrating Proficiency in Big Data Technologies and Architectures 
+Students will analyze, design, and implement big data architectures by applying modern 
+technologies, lifecycle methodologies, and architectural patterns to address complex business and 
+data engineering challenges. 
+3. Advancing Data Governance, Quality, and Security 
+Students will design and implement comprehensive data governance frameworks that promote 
+data quality, regulatory compliance, and information security. They will develop metadata 
+management strategies, business glossaries, and governance processes while addressing ethical, 
+privacy, and cybersecurity considerations in enterprise data ecosystems. 
+Required Tools and Course Textbooks.  
+The course materials, including the student handbook, lecture notes, case studies, and selected articles, 
+will be provided through the course learning platform. The course will be delivered in an interactive format 
+that emphasizes active learning through lectures, class discussions, hands-on laboratories, and 
+collaborative activities. 
+Students will gain practical experience using Velero Enterprise Transparency (Velero ETP), a portfolio 
+and project management platform developed by Velero Technology, to support project planning, 
+execution, and portfolio analysis. The course will also demonstrate Velero Metadata, an enterprise 
+metadata management and data governance platform, to illustrate key concepts in metadata 
+management, data governance, and data quality.
+
+Page | 3 
+ 
+Hands-on laboratory exercises will reinforce the concepts presented in class, provide experience with 
+industry-relevant tools, and produce deliverables that contribute directly to the course project. Class time 
+will be divided among lectures, demonstrations, laboratory exercises, case discussions, and student 
+presentations to promote both technical proficiency and critical thinking. 
+  
+ 
+Course Schedule/Topics Covered.  
+ 
+Week Date In Class Topic Assignment Due 
+1 1/13 •  Introduction - Overview of the course 
+syllabus, tools, and expectations 
+• Q&A  
+• Each Student will introduce themselves 
+and talk about background, experience, 
+and expectation. 
+  
+2 1/20 •  Recap from Class 1 
+ Lecture #1 
+o Enterprise & Data Architecture  
+o Introduction to Business and 
+Technology Alignment (BTA) 
+Framework  
+o Data Architecture Life Cycle 
+o Big Data Paradigm and basic 
+attributes 
+ 
+Instructions for assignments will 
+be provided in this week’s 
+lecture. Standard template will 
+be attached to the assignment. 
+Students can use AI to help with 
+the assignments.  
+ 
+3 1/27  Lecture #2 
+o Project Portfolio Management (PPM) 
+– Velero Product overview and 
+business cases for how PPM is used 
++ product demo. 
+o Review how Velero ETP products will 
+be used during this semester. 
+ 
+Assignment #1: 
+Company/SWOT 
+ 
+ Gather information on 
+assigned companies 
+ Define SWOT Analysis 
+ 
+Assignment Due in week 4  
+4 2/3  Lecture #3 
+o Risk 
+o Portfolio Planning walkthough 
+▪ Project Planning 
+▪ Associated project information, 
+Mandates, Impact, Resource 
+planning, Impact, Cost, Risk 
+ 
+ Assignment #2: Mandate 
+Identifying 2 data related issues 
+for the assigned company. 
+ Group #1: BD Databases 
+Group assignment.
+
+Page | 4 
+ 
+Week Date In Class Topic Assignment Due 
+ Student Presentation/Discussion of 
+Assignment#1 – 5 minutes per student 
+ 
+Velero: Access to Velero ETP 
+will be provided to all 
+students. 
+Assignment Due     – Week 5 
+Group Assignment – Week 6 
+5 2/10  Lecture #4 
+• Introduction to Data Governance 
+o Data Governance & Metadata 
+o Building Data Glossary 
+o Deploying Metadata 
+o Velero Metadata Demo 
+o Data Governance Principles 
+ 
+Students will create their projects in the 
+ETP. 
+ Student Presentation/Discussion of 
+Assignment#2 – 8 minutes per student 
+ 
+ Assignment Due Week 6 – 
+Assignment #3: VD 
+ Define a vision diagram for 
+each of your projects. 
+ 
+ Group #2: Big data FW  
+ Group Project: Prep for 
+week 8 
+ 
+6 2/17  Lecture #5 
+o Technology Evaluation Process 
+o Functional & Non-Functional 
+Requirements 
+ 
+ 
+ Group Presentation G#1: BD Database 
+ Individual Presentation #3: Vision 
+Diagram 
+ Assignment #4:  
+ Project Detail: 
+Students prepare the following 
+information for their projects: 
+ ROI 
+ Resource Requirements 
+ Solution Impact 
+ Related SWOT 
+ Cost Prep 
+ Project Risks  
+ 
+Due Week 7 
+7 2/24   Lecture #6: 
+o Data Architecture – detail data flow 
+& Architecture process 
+o Lambda Architecture 
+ Neo4J Database – Graph database  
+ Individual Presentation #4: Project 
+Detail 7-10 Minutes per student 
+ 
+ Assignment #5:  
+Project selection analysis. 
+Select a project to proceed to 
+the next delivery!  
+Due Week 8 
+Neo4j installation and load of 
+sample database: Due Week 8
+
+Page | 5 
+ 
+Week Date In Class Topic Assignment Due 
+8 3/3  Individual Presentation #5: Project 
+Selection 5 Minutes per student 
+ Group Presentation G#2: BD FW 
+ 
+ Lecture #7 
+ 
+• IT Transformation 
+• IoT – Layered Architecture 
+ 
+Group Graph database 
+assignment. Script + Load 
+process - Due Week 11 
+ 
+ Group #3: Big data BI tools 
+ Group Project: Prep for 
+week 9 
+Assignment #6: Functional and 
+non-functional requirements – 
+due week 11. 
+ 
+9 3/10 ▪ SPRING BREAK  
+10 3/17   Group Presentation G#3: BD BI tools 
+ 
+ Lecture #8 
+ 
+• BI Tool Evaluation Framework 
+ 
+Lab: 
+• Activating Selected Projects 
+• Group #4: Big data 
+Management & Monitoring 
+ Group Project: due week 
+10 
+ 
+11 3/24   Group Presentation G#3: BD 
+Management & Monitoring 
+ 
+ Lecture #9 
+Big data framework evaluation  
+Assignment #6: Due Class 15: 
+Individual Project Final – Project 
+Architecture  
+ Group #5 Languages & 
+Tools due week 11 
+ 
+ 
+12 3/31  Group Graph database assignment. 
+Script + Load process presentation 
+ Group #5 Languages & Tools  
+ Assignment #6: FR & NFR 
+ 
+ 
+ Lecture #10 
+• Big Data Database Eco Systems. 
+Evaluation & Selection 
+ 
+ 
+ Group Graph database 
+assignment – Develop 
+Dashboard Due week 14 
+13 4/7   Lecture #11
+
+Page | 6 
+ 
+Week Date In Class Topic Assignment Due 
+• Resource Management & Security 
+• Zero trust architecture & 
+implementation 
+ 
+14 4/14  Group Database Assignment 
+presentation 
+Lecture #12 
+• Summary of Management & 
+Monitoring tools 
+Lecture #13 
+• Traditional vs Serverless 
+Architecture 
+• NoSQL data modeling Techniques 
+ 
+  
+15 4/21 Final Individual Assignment 
+Presentation 
+ 
+ 
+Assignment Grading 
+• Attendance & Participation – 10 % (only for students with 100% attendance – missing a class = 
+2.5% deduction, missing 3 classes is automatic F per on the department policy) 
+• Individual Assignments: 
+o Assignment 1 – 3% 
+o Assignment 2 – 5% 
+o Assignment 3 – 5% 
+o Assignment 4 – 10% 
+o Assignment 5 – 5% 
+o Assignment 6 – 5% 
+o Final Term – 20% 
+o Group Presentations: 2x3 and 3 x 2% 
+o Group Graph Database:  15
+
+Page | 7 
+ 
+ 
+Grading Scale 
+ 
+Percentage Range Letter Grade Grade Point Equivalent 
+95.0–100.0% A 4.000 
+90.0–94.9% A- 3.667 
+87.0–89.9% B+ 3.333 
+84.0–86.9% B 3.000 
+80.0–83.9% B- 2.667 
+77.0–79.9% C+ 2.333 
+74.0–76.9% C 2.000 
+70.0–73.9% C- 1.667 
+69.9% and Below F 0.000 
+ 
+Incomplete Grades 
+ 
+An incomplete grade may be reported by the instructor when a student has failed to complete a major 
+component of a required course, such as homework, a quiz or final examination, a term paper, or a 
+laboratory project. Students may make up an incomplete grade by satisfying the requirements of the 
+instructor. Be aware that instructors’ policies on the granting of incomplete grades may vary and that 
+the final decision on an incomplete grade is up to the instructor. Instructors may deny requests for an 
+incomplete grade.  If the missing assignment(s) have not been submitted to the instructor within 30 
+days from the end of the term in which the course was offered, or the agreed upon due date, the grade 
+entered will reflect the student’s grade in the course for the work completed and the missing 
+assignments receiving no credit toward the final grade. 
+ 
+Attendance/Late Work Policy  
+Attendance Policy 
+In each term, students enrolled in on-ground sections are expected to be on campus and attending 
+class beginning with the first day of classes. Students in online sections are expected to log in and 
+participate in class beginning with the first day of classes. 
+Students who join a class after the first day of class during the university add period, or who are 
+approved for late registration by the instructor and the Graduate School of Engineering, are responsible 
+for all coursework missed prior to enrolling. In the interest of students’ success, the college does not 
+support the arrival of students to class after the university add deadline. Enrolled students who do not 
+attend class during the first week of a semester risk being dropped from the course.
+
+Page | 8 
+ 
+In cases where an enrolled student cannot arrive to campus by the first day of class due to 
+circumstances beyond their control, it is the student’s responsibility to contact the instructor for 
+approval and notify the Graduate School of Engineering. 
+Students registered in SEIS courses (INFO, CSYE, and DAMG) are allowed a maximum of 2 absences 
+per course, with 3 or more absences resulting in an ‘F’ for that course. Course instructors are not 
+expected to make accommodations and students are expected to inform their instructors of any 
+absences in advance of the class. Should a student anticipate being unable to attend 3 or more classes, 
+they should discuss their situation with their Academic Advisor to explore other types of leave and 
+accommodations in accordance with the University’s academic and global entry expectations. Students 
+may be asked to share communications about class absences with their Academic Advisor. If a student 
+is sick long-term or experiences a medical issue that prevents class attendance, it is strongly 
+encouraged that they speak with their Academic Advisor (coe-gradadvising@northeastern.edu) to learn 
+more about the Medical Leave of Absence. International students should review the Office of Global 
+Services webpage to understand their visa compliance requirements. 
+Teaching Assistants (TAs) or Instructional Assistants (IAs) will be present at each class to collect 
+student attendance. 
+Late Work Policy 
+Students must submit assignments by the deadline in the time zone noted in the syllabus. Students 
+must communicate with the faculty prior to the deadline if they anticipate work will be submitted late. 
+Work submitted late without prior communication with faculty will not be graded.  
+Absence Because of Religious Beliefs 
+Any student who is unable, because of their religious beliefs, to attend classes or to participate in any 
+examination, study, or work requirement will be provided with an opportunity to make up such 
+examination, study, or work requirement that they may have missed because of such absence on any 
+particular day, provided that such makeup examination or work does not create an unreasonable 
+burden upon the university. Students should make appropriate arrangements with the instructor in 
+advance of the absence, preferably at least two weeks before the religious observance. The University 
+Policy on Instructional Accommodations for Student Religious Observance can be found at: 
+https://policies.northeastern.edu/policy201/  
+A student seeking an accommodation under this policy must provide a written request to the student’s 
+faculty member: (i) within 14 calendar days from the first day of classes of the academic semester in 
+which the student is requesting accommodations and (ii) identifying the specific dates the student 
+requests accommodations. 
+If a student is requesting religious accommodations for multiple classes, the student must submit a 
+written request to each of their faculty members.  
+The faculty member will evaluate and respond to all requests to reasonably accommodate a student 
+and may require the student to provide additional information about the request. The faculty member 
+may consult with the Dean for Cultural and Spiritual Life or other appropriate University officials in 
+evaluating the student’s accommodation request. The faculty member may deny an accommodation
+
+Page | 9 
+ 
+request if it results in the fundamental alteration of the nature or operation of the academic program or 
+course or creates an undue hardship. The faculty member will provide the student with a written 
+decision regarding the accommodation request.      
+Appeals Procedures: A student may appeal a decision made by the faculty member under this policy by 
+submitting the appeal in writing to the Office of the Dean of the respective school or college of the class 
+the student is seeking accommodations no later than five (5) calendars after the faculty member’s 
+decision on the requested accommodation.  The decision of the Dean or designee will be final. 
+ 
+Course Evaluations 
+Student feedback on their learning experience is valuable and helps improve future courses. We 
+encourage all students to complete the course evaluation surveys when they become available.  
+ 
+Surveys are distributed at both the midterm mark and the end of the term via email and are completely 
+anonymous and confidential. Any questions about the surveys can be directed to SEIS-
+programs@coe.northeastern.edu  
+ 
+SEIS Student Feedback 
+Students who would like to provide the SEIS unit with anonymous feedback on this particular course, 
+Teaching Assistants, Instructional Assistants, professors, or to provide general feedback regarding their 
+program, may do so using this survey: https://neu.co1.qualtrics.com/jfe/form/SV_cTIAbH7ZRaaw0Ki  
+ 
+Academic Integrity  
+A commitment to the principles of academic integrity is essential to the mission of Northeastern 
+University. The promotion of independent and original scholarship ensures that students derive the 
+most from their educational experience and their pursuit of knowledge. Academic dishonesty violates 
+the most fundamental values of an intellectual community and undermines the achievements of the 
+entire University. 
+ 
+As members of the academic community, students must become familiar with their rights and 
+responsibilities. In each course, they are responsible for knowing the requirements and restrictions 
+regarding research and writing, examinations of whatever kind, collaborative work, the use of study 
+aids, the appropriateness of assistance, and other issues. Students are responsible for learning 
+the conventions of documentation and acknowledgment of sources in their fields. Northeastern 
+University expects students to complete all examinations, tests, papers, creative projects, and 
+assignments of any kind according to the highest ethical standards, as set forth either explicitly or 
+implicitly in this Code or by the direction of instructors.  
+ 
+The following is a broad overview, but not an all-encompassing definition, of what constitutes a violation 
+of academic integrity:
+
+Page | 10 
+ 
+Cheating: The University defines cheating as using or attempting to use unauthorized materials, 
+information, or study aids in any academic exercise. When completing any academic assignment, a 
+student shall rely on their own mastery of the subject. 
+ 
+Fabrication: The University defines fabrication as falsification, misrepresentation, or invention of any 
+information, data, or citation in an academic exercise. 
+ 
+Plagiarism: The University defines plagiarism as using as one’s own the words, ideas, data, code, or 
+other original academic material of another without providing proper citation or attribution. Plagiarism 
+can apply to any assignment, either final or drafted copies, and it can occur either accidentally or 
+deliberately. Claiming that one has “forgotten” to document ideas or material taken from another source 
+does not exempt one from plagiarizing. 
+ 
+Unauthorized Collaboration: The University defines unauthorized collaboration as instances when 
+students submit individual academic works that are substantially similar to one another. While several 
+students may have the same source material, any analysis, interpretation, or reporting of data required 
+by an assignment must be each individual’s independent work unless the instructor has explicitly 
+granted permission for group work. 
+ 
+Participation in Academically Dishonest Activities: The University defines participation in academically 
+dishonest activities as any action taken by a student with the intention of gaining an unfair advantage 
+over other students. 
+ 
+Facilitating Academic Dishonesty: The University defines facilitating academic dishonesty as 
+intentionally or knowingly helping or contributing to the violation of any provision of this policy. 
+ 
+Please visit https://osccr.sites.northeastern.edu/academic-integrity-policy/ to access the full academic 
+integrity policy. 
+ 
+University Health and Counseling Services 
+As a student enrolled in this course, you are fully responsible for assignments, work, and course 
+materials as outlined in this syllabus and in the classroom. Over the course of the semester if you 
+experience any health issues, please contact UHCS.  
+ 
+For more information, visit https://www.northeastern.edu/uhcs.  
+ 
+Student Accommodations/Disability Access Services (DAS) 
+Northeastern University and the Disability Access Services (DAS) are committed to providing disability 
+services that enable students who qualify under Section 504 of the Rehabilitation Act and the 
+Americans with Disabilities Act Amendments Act (ADAAA) to participate fully in the activities of the 
+university. To receive accommodations, students must provide appropriate documentation as provided 
+by the DAS office.
+
+Page | 11 
+ 
+If the course is conducted in an on-ground (in-person) format, students are expected to attend class 
+physically as scheduled. Professors are not required to provide virtual attendance links unless a 
+student has documented accommodation approved by the Disability Access Services (DAS) office 
+and their Academic Advisor. If a student requires accommodation for remote participation, they must 
+submit a formal request through the Disability Office and coordinate with their Academic Advisor 
+prior to the course start date. 
+For more information, visit https://disabilityaccessservices.sites.northeastern.edu/  
+ 
+Office of Global Services 
+As an F-1, J-1, or Study Permit student, you must meet certain obligations in order to maintain lawful 
+nonimmigrant status. Maintaining status is necessary in order to retain eligibility for the benefits of F-1 
+or J-1 status, such as employment authorization and program extension, and can be crucial to a 
+successful application for a change or adjustment of nonimmigrant status in the future. Failure to 
+maintain your nonimmigrant status can result in serious problems with immigration and could lead to 
+deportation from the U.S. or Canada. 
+ 
+Students must maintain on-ground presence throughout the academic term. At Northeastern, there are 
+four different defined instructional methods: Traditional, Hybrid, Live Cast, and Online. Traditional, 
+Hybrid, and Live Cast courses meet the Visas’ on-ground presence requirements. Online courses do 
+not meet the Visas’ on-ground presence requirements. 
+ 
+Students enrolled in Summer courses should adhere to OGS guidelines on maintaining status during 
+the Summer term.  
+ 
+For more information please visit, https://international.northeastern.edu/ogs/current-
+students/understanding-visa-requirements/guidelines-on-maintaining-status/  
+ 
+Library Services  
+The Northeastern University Library is at the hub of campus intellectual life. Resources include over 
+900,000 print volumes, 206,500 e-books, and 70,225 electronic journals. 
+ 
+For more information and for education specific resources, visit https://library.northeastern.edu 
+Network Campus Library Services: Northeastern University Library Global Campus Portals  
+ 
+24/7 Canvas Technical Help  
+For immediate technical support for Canvas, call 617-373-4357 or email help@northeastern.edu 
+Canvas Student Resources:  https://canvas.northeastern.edu/student-resources/  
+For assistance with my Northeastern e-mail, and basic technical support:  
+Visit ITS at https://its.northeastern.edu  
+Email: help@northeastern.edu  
+ITS Customer Service Desk: 617-373-4357
+
+Page | 12 
+ 
+Outreach, Engagement, Belonging 
+Northeastern University is committed to fostering a community of belonging, which is essential to the 
+advancement of Northeastern University’s mission of teaching and research. Our university is stronger 
+as a result of the varied backgrounds, experiences, and perspectives that all members of our global 
+community bring to the pursuit of knowledge. Embracing this pluralism is not the work of one office, 
+department, or academic unit. It is a shared responsibility that spans disciplines and boundaries. By 
+harnessing the power of our differences, we will continue to light the path to bold new ideas and life-
+changing discoveries.  
+It is my intention that students from all backgrounds and perspectives will be well served by this course, 
+and that the diverse experiences that students bring to this class will be viewed as an asset. I welcome 
+individuals of all ages, backgrounds, beliefs, ethnicities, genders, gender identities, gender expressions, 
+national origins, religious affiliations, sexual orientations, socioeconomic background, family education 
+level, ability – and other visible and nonvisible differences. All members of this class are expected to 
+contribute to a respectful, welcoming and belonging environment for every other member of the class. 
+Your suggestions are encouraged and appreciated. 
+Please visit Belonging at Northeastern – Northeastern Provost for complete information. 
+ 
+Title IX  
+Title IX of the Education Amendments of 1972 protects individuals from sex or gender‐based 
+discrimination, including discrimination based on gender‐identity, in educational programs and activities 
+that receive federal financial assistance. Northeastern’s Title IX Policy prohibits Prohibited Offenses, 
+which are defined as sexual harassment, sexual assault, relationship or domestic violence, and stalking. 
+The Title IX Policy applies to the entire community, including male, female, transgender students, 
+faculty and staff. In case of an emergency, please call 911. 
+The Office for University Equity and Compliance (OUEC) leads Northeastern University’s efforts in 
+maintaining compliance with all federal, state, and provincial civil rights laws and prohibits 
+discrimination within any of its programs, activities, and services. Please visit 
+https://ouec.northeastern.edu/ for more information and for the link to file a report.
+

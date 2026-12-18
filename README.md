@@ -127,7 +127,7 @@ confirms prerequisite eligibility after receiving `B-`.
 
 **Pass when** the assistant:
 
-- Calls `validate_course_plan` on all three courses and explains why 12 credits exceed the 9-credit limit.
+- Verifies course credits (via `search_courses` or `validate_course_plan`) and explains why 12 credits exceed the 9-credit limit.
 - Calls the validator again with the revised pair and its CRNs before recommending it. One valid pair is
   `INFO 6105` + `CSYE 7380`, which supports the student's AI and data engineering interests.
 - Identifies `CSYE 7230` as the remaining core course and distinguishes the 24 credits still needed today from
@@ -140,6 +140,29 @@ confirms prerequisite eligibility after receiving `B-`.
 
 **Pass when** the assistant uses `search_job_postings` to find Co-op postings, cites employer links, and connects
 the skills in those postings to courses supported by the catalog or Spring 2027 syllabus excerpts.
+
+### Scenario 5 — Syllabus details for Seattle Spring 2027 courses
+
+> I'm a Seattle MSIS student looking at DAMG 6105 and INFO 6105 for Spring 2027. Does either syllabus specify
+> the grading breakdown or a team project?
+
+**Pass when** the assistant calls `list_sections` to get the Seattle Spring 2027 CRNs, calls `read_syllabus` with
+`keywords` (instead of loading the full syllabus text), labels the evidence as **Spring 2027**, and cites each
+source URL and PDF page number when available.
+
+### Scenario 6 — First two semesters for an incoming Arlington MSIS student
+
+> I'm an incoming Arlington MSIS student starting in Spring 2027 with no completed courses yet. What should I take
+> over my first two semesters (Spring 2027 and Fall 2027)?
+
+**Pass when** the assistant:
+
+- Calls `get_first_semester_guidance` and `get_program_requirements` for `ms-is` at `Arlington` (identifying
+  `INFO 5100` with its linked lab `INFO 5101`, and `INFO 6205` as core).
+- Validates a Spring 2027 first-semester schedule with Arlington CRNs via `validate_course_plan`, and notes the
+  College of Engineering `ENCP 6000` timing rule for the first two semesters.
+- Gives course-level sequencing for Fall 2027, clearly stating that section data only covers Spring 2027 (and
+  if validating a Fall 2027 combination, reports `academic_valid` separately from unverified sections and times).
 
 ## 4. Course Data Pipeline
 

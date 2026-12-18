@@ -649,8 +649,9 @@ def validate_course_plan(
         ``academic_valid`` reports the course and credit checks. ``schedule_status``
         is 'complete', 'incomplete', or 'term_unavailable'. When the target term
         is unavailable, ``valid`` and ``schedule_complete`` are false, and credit
-        totals use catalog ranges. Graduation progress requires a confirmed degree
-        option and a published target term.
+        totals use catalog ranges. Graduation progress requires a published
+        target term and is keyed by degree option (all published options when
+        ``degree_option`` is omitted, or only the confirmed option).
     """
     if not proposed_courses:
         raise ValueError("proposed_courses must contain at least one course code.")
@@ -752,8 +753,11 @@ def validate_course_plan(
         "credits_min": low,
         "credits_max": high,
         "graduation_progress": (
-            _degree_progress(first, courses, transcript, planned)
-            if student_profile.degree_option is not None and term_code is not None else None
+            {
+                option: _degree_progress(row, courses, transcript, planned)
+                for option, row in degree_options.items()
+            }
+            if term_code is not None else None
         ),
     }
 

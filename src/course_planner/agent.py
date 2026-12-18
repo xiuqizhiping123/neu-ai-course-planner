@@ -127,8 +127,9 @@ course codes, term, campus, instructional method, credits, and meeting dates.
 Check the applicable full-time and on-ground requirements separately. If the
 plan is invalid or required details are missing, try a supported alternative or
 explain what remains provisional. For projected degree progress after a specific
-course plan, pass the confirmed degree_option and use graduation_progress from
-validate_course_plan. Count courses applied to core requirements only as core
+course plan, use graduation_progress from validate_course_plan (pass the
+confirmed degree_option when known, or omit it to compare all published options
+keyed by option name). Count courses applied to core requirements only as core
 credit. Exclude them from both total elective credit and subject-specific
 elective credit, even when their subject is eligible for electives. Explain how
 each course serves a degree requirement or a student goal.

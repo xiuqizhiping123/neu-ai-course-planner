@@ -189,7 +189,7 @@ def test_plan_finds_online_corequisite_without_conflicts(catalog: dict[str, Any]
     assert result["schedule_status"] == "complete"
     assert [row["crn"] for row in result["sections"]] == ["10001", "10003", "10005"]
     assert result["credits_max"] == 8
-    assert result["graduation_progress"]["remaining_total_credits"] == 24
+    assert result["graduation_progress"]["coursework"]["remaining_total_credits"] == 24
     assert not validate({**request, "student_profile": {**BOSTON_SES, "max_credits": 7}})["valid"]
     conflict = validate({**request, "section_crns": {"INFO 5101": "10002"}})
     assert conflict["valid"] is False
@@ -202,7 +202,7 @@ def test_plan_finds_online_corequisite_without_conflicts(catalog: dict[str, Any]
     ]
 
 
-def test_plan_validates_only_the_target_term_and_leaves_degree_progress_unset(catalog):
+def test_plan_validates_only_the_target_term_and_computes_progress_when_published(catalog):
     request = {
         "student_profile": BOSTON_SES, "proposed_courses": ["CSYE 6200"],
         "target_term": "Fall 2027", "section_crns": {"CSYE 6200": "10005"},
@@ -227,7 +227,8 @@ def test_plan_validates_only_the_target_term_and_leaves_degree_progress_unset(ca
     result = validate({**request, "section_crns": {"CSYE 6200": "20005"}})
     assert result["valid"] is True
     assert result["target_term"] == "202810"
-    assert result["graduation_progress"] is None
+    assert set(result["graduation_progress"]) == {"coursework"}
+    assert result["graduation_progress"]["coursework"]["remaining_total_credits"] == 28
 
 
 def test_unpublished_term_checks_requirements_and_catalog_credit_range(catalog):
@@ -328,7 +329,7 @@ def test_msis_sections_and_electives_follow_program_campus(catalog: dict[str, An
         result = validate({**request, "student_profile": profile})
         assert result["valid"]
         assert result["sections"][0]["crn"] == expected_crn
-        progress = result["graduation_progress"]
+        progress = result["graduation_progress"]["coursework"]
         assert progress["remaining_elective_credits"] == 24
         assert progress["remaining_elective_credits_by_subject"] == {"INFO": remaining_info}
         for unavailable in (other_crn, "10007"):
@@ -381,7 +382,52 @@ def test_toronto_ses_project_does_not_double_count_restricted_credits(catalog: d
             "target_term": "202730",
         })
         assert result["valid"]
-        progress = result["graduation_progress"]
+        progress = result["graduation_progress"]["project"]
         assert progress["remaining_elective_credits"] == remaining
         assert progress["remaining_total_credits"] == remaining
         assert progress["remaining_restricted_elective_credits"] == restricted
+
+
+def test_plan_computes_graduation_progress_for_all_options_when_unconfirmed(
+    catalog: dict[str, Any],
+):
+    course = next(row for row in catalog["courses"] if row["course_code"] == "CSYE 6200")
+    catalog["courses"].extend({**course, "course_code": code} for code in (
+        "CSYE 7945", "CSYE 7990",
+    ))
+    base = catalog["programs"][0]
+    catalog["programs"].extend([
+        {
+            **base, "program_id": "ms-ses-boston-project", "option": "project",
+            "required_courses": [*base["required_courses"], {"course_code": "CSYE 7945", "credits": 4}],
+            "electives": {**base["electives"], "minimum_credits": 24},
+        },
+        {
+            **base, "program_id": "ms-ses-boston-thesis", "option": "thesis",
+            "required_courses": [*base["required_courses"], {"course_code": "CSYE 7990", "credits": 4}],
+            "electives": {**base["electives"], "minimum_credits": 24, "minimum_credits_by_subject": {}},
+        },
+    ])
+    validate = planning_tools.validate_course_plan.invoke
+    result = validate({
+        "student_profile": BOSTON_SES,
+        "proposed_courses": ["CSYE 6200"],
+        "target_term": "202730",
+    })
+    assert result["valid"]
+    progress = result["graduation_progress"]
+    assert set(progress) == {"coursework", "project", "thesis"}
+    assert progress["coursework"]["missing_core_courses"] == []
+    assert progress["coursework"]["remaining_total_credits"] == 28
+    assert progress["coursework"]["remaining_elective_credits"] == 28
+    assert progress["project"]["missing_core_courses"] == ["CSYE 7945"]
+    assert progress["project"]["remaining_elective_credits"] == 24
+    assert progress["thesis"]["missing_core_courses"] == ["CSYE 7990"]
+    assert progress["thesis"]["remaining_elective_credits_by_subject"] == {}
+
+    confirmed = validate({
+        "student_profile": {**BOSTON_SES, "degree_option": "project"},
+        "proposed_courses": ["CSYE 6200"],
+        "target_term": "202730",
+    })
+    assert set(confirmed["graduation_progress"]) == {"project"}
